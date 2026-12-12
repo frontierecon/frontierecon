@@ -1,0 +1,336 @@
+{
+  "task_id": "women_managers_bangladesh",
+  "files": [
+    {
+      "path": "data/apm_bl.dta",
+      "bytes": 137085,
+      "sha256": "55ed55c5c912de472bdc67e723455e723065b52f4af14a295a123dc421c8bb88",
+      "rows": 45,
+      "columns": 153,
+      "description": "Main trial baseline floor production manager questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/BetterWork_wCustoms.dta",
+      "bytes": 26867,
+      "sha256": "a1254b1d361820188e8d8220173ac2fc945e90a961ad510e969939868457b17d",
+      "rows": 584,
+      "columns": 11,
+      "description": "Factory-year supervisor and worker composition and fields prepared for anonymous customs matching",
+      "layer": "author_standardized_measurements"
+    },
+    {
+      "path": "data/customs_exports.dta",
+      "bytes": 30679963,
+      "sha256": "23912b24af437fa4ed4b737ae09c8050f0b7c77eee08fc2e823a7b5157dc4c27",
+      "rows": 547778,
+      "columns": 6,
+      "description": "Anonymous pre-period export observations, value and weight",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/harmonized_otpii.dta",
+      "bytes": 47820035,
+      "sha256": "e7497afd9d0b363430f112f5fa1d14a41348a76f0ba226222fc0cfa893415a21",
+      "rows": 188180,
+      "columns": 34,
+      "description": "Harmonized main trial production-line daily output, labor inputs, quality and absence rates",
+      "layer": "author_standardized_measurements"
+    },
+    {
+      "path": "data/hrm_bl.dta",
+      "bytes": 69019,
+      "sha256": "15280e6860ed4ef82cab4bbb1e9eaf8bb15491afcd3d21090a8d0b316fc15932",
+      "rows": 24,
+      "columns": 88,
+      "description": "Main trial baseline human resources manager questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/iat.dta",
+      "bytes": 420874,
+      "sha256": "ef40ea41f311a1e899c1970af25324fa3ba76e8a33ffd51636a8892009aa9689",
+      "rows": 400,
+      "columns": 176,
+      "description": "Source-released role and implicit association task measures",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/lc_bl.dta",
+      "bytes": 459681,
+      "sha256": "be194758c167ec352037fca04fca552eaddfd869b72bf282df5a2e3a2b83404c",
+      "rows": 166,
+      "columns": 271,
+      "description": "Main trial baseline line chief questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/lo_bl.dta",
+      "bytes": 318065,
+      "sha256": "fa801682aaf4de27936bc2cd45db75ac0f8035b4af28b3670a920e8441dcf23c",
+      "rows": 430,
+      "columns": 95,
+      "description": "Main trial baseline non-trainee worker questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/lo_ml.dta",
+      "bytes": 209893,
+      "sha256": "b01efcdeed05cfb508832d774128fe7b3f3eee40ae1358797823a1dee451ef45",
+      "rows": 469,
+      "columns": 124,
+      "description": "Main trial post-trial-assignment non-trainee worker questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/ls_bl.dta",
+      "bytes": 179607,
+      "sha256": "7a02fcda76e77969bb946947130afb55b1a205fa2a0b066963bca92e007dfba0",
+      "rows": 234,
+      "columns": 105,
+      "description": "Main trial baseline non-trainee line supervisor questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/ls_ml.dta",
+      "bytes": 217591,
+      "sha256": "ba274532cf573fbeacc822b3fb56058b5c9d188c03c86617d580ac89481e11a3",
+      "rows": 207,
+      "columns": 136,
+      "description": "Main trial post-trial-assignment non-trainee line supervisor questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Manager_FU1_Pilot.dta",
+      "bytes": 58492,
+      "sha256": "4c5e0231fb39e426919ea0e96182281bf9f73de873666522f270c41b7cabb198",
+      "rows": 447,
+      "columns": 13,
+      "description": "Pilot first manager follow-up records",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Manager_FU2_Pilot.dta",
+      "bytes": 72675,
+      "sha256": "411e6cabc27f557c2c1d297ae4a7386d3f2de51bc1196000b8956276bd6bea22",
+      "rows": 455,
+      "columns": 16,
+      "description": "Pilot second manager follow-up records",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Master_ParticipantList.dta",
+      "bytes": 162680,
+      "sha256": "15a08d91f5b98d65d218a232032dd75fa6aabe403e52743093cfd64dddfea2fd",
+      "rows": 315,
+      "columns": 53,
+      "description": "Candidates, course attendance, cohorts, randomized line assignment and actual trial lines",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/match_extension.dta",
+      "bytes": 6277,
+      "sha256": "d3233da0daabb8dda1adbd3f77e7a47145a3e9049989ad56a69c31da414fd394",
+      "rows": 186,
+      "columns": 4,
+      "description": "Factory program status and anonymous Better Work matching",
+      "layer": "author_standardized_measurements"
+    },
+    {
+      "path": "data/mentor_apt.dta",
+      "bytes": 316252,
+      "sha256": "d626cf7b1886d61feb9a712b590457db2b0929c6cb7680f3d207bfb5d5a0fb8c",
+      "rows": 113,
+      "columns": 404,
+      "description": "Mentor and supervisor assessments",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/pay_osh_index.dta",
+      "bytes": 5375,
+      "sha256": "acd0bfda2f0c1367bb7444b2caba12fd082549cf0724be334e203c53072eb19a",
+      "rows": 290,
+      "columns": 3,
+      "description": "Upstream-constructed occupational health and safety and payment reliability indicators",
+      "layer": "author_standardized_measurements"
+    },
+    {
+      "path": "data/pm_bl.dta",
+      "bytes": 136099,
+      "sha256": "8b4370659b5ad1f1115e5e3bb754769c726f8e1d62aef7aa65067f157c6e74a7",
+      "rows": 26,
+      "columns": 171,
+      "description": "Main trial baseline production manager questionnaire",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/ProductionData_Pilot.dta",
+      "bytes": 48393264,
+      "sha256": "02faf9463afb93461aeae77d27606c88ff75e7909f9a29ebbee39eec47f94214",
+      "rows": 179801,
+      "columns": 41,
+      "description": "Pilot production-line output, labor input, timing and position linkage entry point",
+      "layer": "author_standardized_measurements"
+    },
+    {
+      "path": "data/RMG_HR_forGIZFemII.dta",
+      "bytes": 99053057,
+      "sha256": "2d0b677e4cc3e7ad792b830db145b8373d717142039ba3256a79b56abd8d77bf",
+      "rows": 1737627,
+      "columns": 9,
+      "description": "Anonymous monthly employee personnel and payroll records",
+      "layer": "author_standardized_measurements"
+    },
+    {
+      "path": "data/Trainee_BL.dta",
+      "bytes": 1013398,
+      "sha256": "b52a4478b36403105667a7e83d62930e54e97f9bb2a332c5b94daf7db2872268",
+      "rows": 199,
+      "columns": 440,
+      "description": "Main trial trainee baseline item-level measurements",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_BL_Pilot.dta",
+      "bytes": 2003141,
+      "sha256": "b1de0b999150751386a389f0f080a2d659c8f0fcb31a6b8357a7a78a01e36b9c",
+      "rows": 826,
+      "columns": 279,
+      "description": "Pilot baseline candidate and control records",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_FU1.dta",
+      "bytes": 544014,
+      "sha256": "1c6193f03934841fe7a54b6a23a049b7ad84cc64777e0699abe41c7eae419246",
+      "rows": 128,
+      "columns": 317,
+      "description": "Main trial trainee first follow-up, positions and dates",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_FU1_Pilot.dta",
+      "bytes": 63634,
+      "sha256": "f06ab7a89fe2419e7ac1cc775ed1a07a5dfc3847666859eaaf31094d0ee7db3d",
+      "rows": 337,
+      "columns": 45,
+      "description": "Pilot trainee first follow-up",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_FU2.dta",
+      "bytes": 149815,
+      "sha256": "5c607bdeda4becc913e2984770f9aab81ba9659af5505bf337570559e695dd7f",
+      "rows": 121,
+      "columns": 87,
+      "description": "Main trial trainee second follow-up, positions and dates",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/trainee_FU2_ext_exerpt.dta",
+      "bytes": 20976,
+      "sha256": "d11fe1f73097cd08318dcc26a0f56ac87b8d433a9a295a6bc8d52b99a7427e42",
+      "rows": 412,
+      "columns": 4,
+      "description": "Extension program second-round excerpts and sample status",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_FU2_Pilot.dta",
+      "bytes": 34617,
+      "sha256": "522401ba6d18692684f9de16f483c8f1795c4ebf5e46214de3d6008f57f26d02",
+      "rows": 222,
+      "columns": 39,
+      "description": "Pilot trainee second follow-up",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/trainee_FU_ext_exerpt.dta",
+      "bytes": 27356,
+      "sha256": "e5e7c2bce3b520aa1e76e9d31f5f7a3550fd57b6e1bf9712b9ffb5860a3939e2",
+      "rows": 1078,
+      "columns": 5,
+      "description": "Limited promotion and response excerpts from the extension program",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/trainee_logbook.dta",
+      "bytes": 377607,
+      "sha256": "d99ed8d6b1dd521cd91bc7219bf30878b38252090f90fe29b055c0c62a2fb06d",
+      "rows": 3524,
+      "columns": 22,
+      "description": "Daily trainee records of trial-assignment activities",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_ML.dta",
+      "bytes": 615525,
+      "sha256": "22ed61c8c03ff2008f619fe609cfe1d65559497f6e0f0f3155dff76fb9af8165",
+      "rows": 146,
+      "columns": 333,
+      "description": "Main trial trainee midline measures",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/trainee_phone3 r1.dta",
+      "bytes": 19238,
+      "sha256": "74388c353f694591e8db3d2f7c7a4b7fd0d6b3985ed968ac66639949dbfcc953",
+      "rows": 146,
+      "columns": 17,
+      "description": "Main trial subsequent phone follow-up round 1",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/trainee_phone3 r2.dta",
+      "bytes": 18946,
+      "sha256": "1231a73a11bd95568a74eab138c9b2b11731d65328d800e09ed1f1136f758217",
+      "rows": 146,
+      "columns": 17,
+      "description": "Main trial subsequent phone follow-up round 2",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/trainee_phone3 r3.dta",
+      "bytes": 18946,
+      "sha256": "aa0ded56ecc242f61690c4f1005c028c191c8438d3c3a7606f48fd0f04179eb4",
+      "rows": 146,
+      "columns": 17,
+      "description": "Main trial subsequent phone follow-up round 3",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Trainee_weekly_ext_excerpt.dta",
+      "bytes": 32256,
+      "sha256": "6f74fca3d6c228c3b17c362236deb1e75f690c2fe86832b9cdeaddb739a161fe",
+      "rows": 2546,
+      "columns": 3,
+      "description": "Limited excerpts of extension program trial-assignment activities",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/Training_attendance_Pilot.dta",
+      "bytes": 59641,
+      "sha256": "0b8d86d1955b8b71658515b4e1e40b26ba70096c1cbd24089079cbdceff802ec",
+      "rows": 299,
+      "columns": 44,
+      "description": "Pilot daily training attendance records",
+      "layer": "original_release_observations"
+    },
+    {
+      "path": "data/assignment_timing.dta",
+      "bytes": 1576875,
+      "sha256": "3ab97ff5427d2e71f71789154264d82f5e17e20e1d790b77a8abe2cafa643aeb",
+      "rows": 65520,
+      "columns": 6,
+      "description": "Author-prepared original assignment-day time frame, retaining only timing, cohort and assignment identifiers",
+      "layer": "author_administrative_timing_projection"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "b6299278fbe6ff1496cb9b36b1662bfb95ce7989f6c68e8526676ac4c64b8241",
+      "bytes": 629968
+    }
+  ]
+}

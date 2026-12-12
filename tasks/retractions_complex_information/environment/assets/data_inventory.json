@@ -1,0 +1,106 @@
+{
+  "track": "raw-experiment-records-v1",
+  "files": [
+    {
+      "path": "data/PageTimes-2021.05.13-22.csv",
+      "bytes": 12724691,
+      "sha256": "eaac8a38a0a15425d6cc90be0fc1f6fdc7fa4e91cf95cadd111ea9155bdd03c6",
+      "rows": 203517,
+      "columns": 10
+    },
+    {
+      "path": "data/PageTimes-2024-01-13.csv",
+      "bytes": 5730121,
+      "sha256": "622f5387da0ebfda0058fa995de8a3f82a6c3902f472b719d5bb6c1d3a4bed52",
+      "rows": 92332,
+      "columns": 10
+    },
+    {
+      "path": "data/PageTimes-2024-02-02.csv",
+      "bytes": 1115643,
+      "sha256": "4cba39f73282ca9ac8fd143e0ee824a0741309e9350cef608718b359bac59dc4",
+      "rows": 18184,
+      "columns": 10
+    },
+    {
+      "path": "data/TimeSpent (accessed 2020-06-18).csv",
+      "bytes": 4152666,
+      "sha256": "6831aab4b566766667133c4cc8cce455e45c831b99f7219c435d547d2062f2bd",
+      "rows": 67911,
+      "columns": 10
+    },
+    {
+      "path": "data/questionnaire_2020-06-18.csv",
+      "bytes": 279271,
+      "sha256": "01f1703e1cb5317b4a3c81fa2bc0ad61888f42fcced86e5b6bb99a951a64c24b",
+      "rows": 948,
+      "columns": 35
+    },
+    {
+      "path": "data/questionnaire_2021.05.13-22.csv",
+      "bytes": 650727,
+      "sha256": "e21ee8e8abfb28041984f8132074bcea81d472f080c008cac8cec2c8787c65ea",
+      "rows": 2016,
+      "columns": 35
+    },
+    {
+      "path": "data/questionnaire_2024-01-13.csv",
+      "bytes": 235066,
+      "sha256": "6b5831202f5672255401c801239cea05cc72dc8cce8c6d08394098a120e3efe8",
+      "rows": 764,
+      "columns": 38
+    },
+    {
+      "path": "data/questionnaire_2024-02-02.csv",
+      "bytes": 80323,
+      "sha256": "2e9d30ebb2ad6ff580f8ab985e7fd82c1c239483a16b2f033471c4b451ea762a",
+      "rows": 308,
+      "columns": 38
+    },
+    {
+      "path": "data/signals_2020-06-18.xlsx",
+      "bytes": 4581721,
+      "sha256": "772e7367be28dda7edfcbf24e8c2f4a6a1c2d6d93fdba2f3c87f0fdfe8ad948a",
+      "rows": 32776,
+      "columns": 57
+    },
+    {
+      "path": "data/signals_2021.05.13-22.csv",
+      "bytes": 3470756,
+      "sha256": "f8f70040937a7e2d35e9d92de59b80ee340b24101714c6cff7197f22c0cd7b76",
+      "rows": 11424,
+      "columns": 59
+    },
+    {
+      "path": "data/signals_2024-01-13.csv",
+      "bytes": 8427285,
+      "sha256": "b7fbd803a00fdc2ca0cd68bb2c9e49d4a0ef580a131fa0414781b8cc4b6e3913",
+      "rows": 25976,
+      "columns": 70
+    },
+    {
+      "path": "data/signals_2024-02-02.csv",
+      "bytes": 2174634,
+      "sha256": "c47c06c4cfee8190fa394def7fc619efa7faaabfba14a1e35c4af0c5b7a350c5",
+      "rows": 10472,
+      "columns": 48
+    }
+  ],
+  "preparation": "Filenames restored and only one A questionnaire CSV retained; bytes of the 12 files unchanged, without sample selection or derived indicators.",
+  "missing_materials": [
+    "Complete original preregistration",
+    "Unmeasured period or batch indicators cannot be recovered"
+  ],
+  "local_supplements": [
+    {
+      "path": "EXPERIMENT_PROTOCOL.md",
+      "sha256": "2c7fd5e7ae443b70d1a1ff14a55cd0a39a5790bcca9fe1b608479b6bbe16ed69",
+      "bytes": 6153
+    },
+    {
+      "path": "FIELD_DICTIONARY.json",
+      "sha256": "eb6db365afe8f3d9ee2819d98c80d3c5c77150d4d8be64d553139c3347714509",
+      "bytes": 97613
+    }
+  ]
+}

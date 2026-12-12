@@ -1,0 +1,11 @@
+{
+  "QUESTION": "Define the research question, population, institutions, and scope.",
+  "HYPOTHESIS": "Develop mechanisms, competing explanations, and testable predictions from incentives.",
+  "DATA": "Construct or audit sources, variables, samples, and theoretical primitives.",
+  "ESTIMAND": "Define parameters, counterfactuals, theoretical allocations, or empirical objects.",
+  "DESIGN": "Propose an executable method consistent with the object and with explicit assumptions.",
+  "ANALYSIS": "Complete theoretical derivations or actual data estimation. Theoretical proofs may be written directly in the text.",
+  "DIAGNOSTIC": "Actually check central threats, boundaries, counterexamples, and robustness.",
+  "CLAIM": "Draw a conclusion of appropriate strength and explicit scope based on evidence in this submission.",
+  "SYNTHESIS": "Synthesize evidence across branches, competing explanations, conditions, and policy implications."
+}

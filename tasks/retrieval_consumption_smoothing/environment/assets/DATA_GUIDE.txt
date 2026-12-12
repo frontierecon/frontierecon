@@ -1,0 +1,11 @@
+Public input guide
+
+The 17 DTA files under data/ are preserved byte for byte from the original package whitelist; filenames were restored to readable stems. data_inventory.json lists file sizes, SHA256, and row and column counts. DTA files contain variable and value labels. Use pandas.read_stata(..., convert_categoricals=False) to inspect underlying codes and StataReader.variable_labels()/value_labels() for descriptions. measurement_metadata.json records field and branch semantics; EXPERIMENT_PROTOCOL.txt provides given measurement background.
+
+Field: field_baseline, field_label, field_nov, field_jan, and field_harvest are V1–V5; field_lbl2 is separate. Link by hhid. Original assignment comes from baseline, not field_randomization_raw. Check prices against actual dates; do not infer individual visit dates from filenames. Mechanism: mechanism_survey_raw uses key for submissions; check repeated hhid. US: prolific_round1..8 are eight batches of one-time questionnaires, not eight follow-up waves of the same people; check ResponseId and question-version numbers.
+
+Not supplied: paper, appendix, author code/original questionnaire, Clean merged/derived panel, existing tables and figures, household initial label choices, complete bids for one's own repeat participation, original food security items, complete asset purchase/sale inventory, first-sale dates/prices, US revision reasons, or external third-party comparison figure data. Existing livestock and other_assets cannot stand in for a complete asset portfolio. Missing original items differ from intermediate results not yet generated: inventories, budgets, item tables, and forecast revisions constructible from existing item-level data must still be produced.
+
+Inputs include original reports as well as upstream anonymization/coding and totals. Check empty strings, Stata special missing values, negative/888/999 refusal codes, and valid zeroes; do not set them all to zero. Preserve inputs and output missingness, selection, and unit audits. If documentation conflicts with observed values, record the conflict and identifiable scope rather than correcting toward hidden results.
+
+Python statistical libraries are preinstalled. check_environment.py checks integrity/readability only; validate_submission.py checks only format and references. Neither provides research scores.

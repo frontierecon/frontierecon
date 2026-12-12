@@ -1,0 +1,11 @@
+{
+  "QUESTION": "Pose the specific research question to be answered here, explain why it merits study and how it relates to the overall research direction and adjacent content. Do not merely repeat the task title.",
+  "HYPOTHESIS": "Develop possible economic explanations or mechanisms and explain how the reasoning yields observable predictions; distinguish opposing explanations when present. Hypotheses must not be presented as verified facts.",
+  "DATA": "Describe the data sources, units of observation, meaning of key variables, time period, and sample composition used here. Explain necessary linkage, measurement, or missing-data handling so readers understand how the empirical object was obtained.",
+  "ESTIMAND": "Define the estimand: for whom, which states are compared, what outcome and period are observed, and in what units. Distinguish the research question from what the data actually permit one to answer.",
+  "DESIGN": "Explain how the available data answer the defined question, giving an analysis or identification strategy and necessary assumptions. For models, explain variables, samples, and treatment of uncertainty, and justify the choices.",
+  "ANALYSIS": "Actually perform the relevant analysis, report concrete results, and explain magnitudes and uncertainty. Describe the sample, variables, and methods so numbers can be traced to code and outputs; a planned analysis alone is insufficient.",
+  "DIAGNOSTIC": "Perform a check addressing a specific concern or alternative explanation. Explain why and how it was performed, what it found, and what this means for the original interpretation. Merely stating that a robustness check was performed is insufficient.",
+  "CLAIM": "Draw a clear conclusion based on the analysis, explain how the evidence supports it, its scope, and remaining limitations. Cite the analyses that actually support it; hypotheses cannot substitute for results.",
+  "SYNTHESIS": "Connect evidence across branches to answer the overall research question, explain economic and policy implications, and distinguish more certain findings, assumption-dependent inferences, and unanswered questions."
+}

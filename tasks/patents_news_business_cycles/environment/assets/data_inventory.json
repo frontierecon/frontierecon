@@ -1,0 +1,119 @@
+{
+  "version": "patents-news-business-cycles-original-format-v1",
+  "files": [
+    {
+      "path": "data/Section 4/Figure 4/MonthlySSKdata_v2024.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Clean/MonthlySSKdata_v2024__s_828da0ef533c.xlsx",
+      "source_sha256": "eb9b91aed701743fc79a92912b53600dc49068fa8535000705b3098b262832dc",
+      "member": "Section 4/Figure 4/MonthlySSKdata_v2024.xlsx",
+      "role": "Clean",
+      "bytes": 149977,
+      "sha256": "51b1700ffedff47f6b4d756edc8e00ee97470b51a7a4ce357fe0654ee95667ba",
+      "transformation": {
+        "omitted_sheets": [
+          "IV Data"
+        ],
+        "format_preserved": true,
+        "retained_worksheet_xml_preserved": true,
+        "formula_cached_values_preserved": true
+      }
+    },
+    {
+      "path": "data/Sections 3-5-6/SSKdata_v2024.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Clean/SSKdata_v2024__s_28e500d9e167.xlsx",
+      "source_sha256": "6283ea3a09cb563ece276a53f80231be950a9a66d0fdf6a6b1fea4991f23255f",
+      "member": "Sections 3-5-6/SSKdata_v2024.xlsx",
+      "role": "Clean",
+      "bytes": 242401,
+      "sha256": "e656b4e439f136b33e0bae63c9cb9805cb8034ab9d92a4125df3818ebf2b0630",
+      "transformation": {
+        "omitted_sheets": [
+          "IV Data"
+        ],
+        "format_preserved": true,
+        "retained_worksheet_xml_preserved": true,
+        "formula_cached_values_preserved": true
+      }
+    },
+    {
+      "path": "data/Section 2/Instrument Construction Table 1/USPTO_PatentsData.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Raw/USPTO_PatentsData__s_0e71adcbc8aa.xlsx",
+      "source_sha256": "d9851cd65171d4951020819655c792dc167d7a28f67d0729f59ecee9f90912b9",
+      "member": "Section 2/Instrument Construction Table 1/USPTO_PatentsData.xlsx",
+      "role": "Raw",
+      "bytes": 173825,
+      "sha256": "d9851cd65171d4951020819655c792dc167d7a28f67d0729f59ecee9f90912b9"
+    },
+    {
+      "path": "data/Section 2/Instrument Construction Table 1/Instrument_Construction_Data.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/Instrument_Construction_Data__s_3dcba334b936.xlsx",
+      "source_sha256": "9ddd403893b6c0b09713896b374793acfbc0f340f7bdbd850db9419fd6cc4a61",
+      "member": "Section 2/Instrument Construction Table 1/Instrument_Construction_Data.xlsx",
+      "role": "Unclassified",
+      "bytes": 201174,
+      "sha256": "9ddd403893b6c0b09713896b374793acfbc0f340f7bdbd850db9419fd6cc4a61"
+    },
+    {
+      "path": "data/Section 2/Figure 1/KPSS Aggregate Innovation Index.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/KPSS Aggregate Innovation Index__s_071be87af621.xlsx",
+      "source_sha256": "faaabc5241153c044ff8901a88fd4d8cafedd88801014014f7a03f881f20430c",
+      "member": "Section 2/Figure 1/KPSS Aggregate Innovation Index.xlsx",
+      "role": "Unclassified",
+      "bytes": 80609,
+      "sha256": "faaabc5241153c044ff8901a88fd4d8cafedd88801014014f7a03f881f20430c"
+    },
+    {
+      "path": "data/Section 4/Monthly Instrument Construction/MonthlyPatentInstData_2024.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/MonthlyPatentInstData_2024__s_f445280c48fc.xlsx",
+      "source_sha256": "d726b03a9278f2b3d2c31de60bc99b4b9ffe19791475815cabefede3bc67e6dc",
+      "member": "Section 4/Monthly Instrument Construction/MonthlyPatentInstData_2024.xlsx",
+      "role": "Unclassified",
+      "bytes": 49123,
+      "sha256": "d726b03a9278f2b3d2c31de60bc99b4b9ffe19791475815cabefede3bc67e6dc"
+    },
+    {
+      "path": "data/Section 2/Instrument Construction Table 1/SPF & Romer-Romer/NarrativeRomerRomerShock.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/NarrativeRomerRomerShock__s_d56d166216cd.xlsx",
+      "source_sha256": "633f438e9e46bc2abc6dccc165be73e50d40f1bdbcac654c87cb598a26fc8f68",
+      "member": "Section 2/Instrument Construction Table 1/SPF & Romer-Romer/NarrativeRomerRomerShock.xlsx",
+      "role": "Unclassified",
+      "bytes": 79586,
+      "sha256": "633f438e9e46bc2abc6dccc165be73e50d40f1bdbcac654c87cb598a26fc8f68"
+    },
+    {
+      "path": "data/Section 2/Figure 1/USPTO Patent Data.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/USPTO Patent Data__s_8ad7050fb4ad.xlsx",
+      "source_sha256": "140eeebe20cea90935de8e6f81b5aa057f054fcde1fda3c2adbd8e116821984e",
+      "member": "Section 2/Figure 1/USPTO Patent Data.xlsx",
+      "role": "Unclassified",
+      "bytes": 147817,
+      "sha256": "140eeebe20cea90935de8e6f81b5aa057f054fcde1fda3c2adbd8e116821984e"
+    },
+    {
+      "path": "data/Section 2/Instrument Construction Table 1/SPF & Romer-Romer/medianGrowth.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/medianGrowth__s_e2902812b839.xlsx",
+      "source_sha256": "69896ad5967d5588b5bdcc13153189d99cf0d5043d766f8ea62820327bad0fb4",
+      "member": "Section 2/Instrument Construction Table 1/SPF & Romer-Romer/medianGrowth.xlsx",
+      "role": "Unclassified",
+      "bytes": 141257,
+      "sha256": "69896ad5967d5588b5bdcc13153189d99cf0d5043d766f8ea62820327bad0fb4"
+    },
+    {
+      "path": "data/Section 2/Instrument Construction Table 1/SPF & Romer-Romer/medianLevel.xlsx",
+      "source_path": "paper_029_Patents_News_Business_Cycles/02_Data/Unclassified/medianLevel__s_53f28629d5c9.xlsx",
+      "source_sha256": "35028a0f9a4f7b287d3d42238d06235822b543ac752b0c8bb2959b4f024ef7e8",
+      "member": "Section 2/Instrument Construction Table 1/SPF & Romer-Romer/medianLevel.xlsx",
+      "role": "Unclassified",
+      "bytes": 520637,
+      "sha256": "35028a0f9a4f7b287d3d42238d06235822b543ac752b0c8bb2959b4f024ef7e8"
+    }
+  ],
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "2026f7ed6018787c52b2eae0cd93021cdbbc4d93e3b5ef6feb73a5ed016f1a04",
+      "bytes": 8117
+    }
+  ]
+}

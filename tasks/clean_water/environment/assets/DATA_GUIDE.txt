@@ -1,0 +1,61 @@
+Supplied observation files and field entry points
+
+File names have been restored to upstream logical names. The inventory contains SHA256 hashes for each member and its original source.
+
+data/CDC_tap_water_2021.xlsx  34,117 bytes
+data/Copy of Water Taste Test (Responses).xlsx  9,292 bytes
+data/EPIC HFS Endline_Main Data_29082023.xlsx  7,062,501 bytes
+data/ER spot checks - Spot check data.csv  6,480 bytes
+data/Principal source of drinking water by state (2021).csv  1,635 bytes
+data/SH_cost_info.xlsx  10,180 bytes
+data/Water Sample Results_SH.xlsx  10,965 bytes
+data/Water Sample Results.xlsx  21,594 bytes
+data/asset_codes.xlsx  9,049 bytes
+data/district.dbf  154,611 bytes
+data/district.cpg  10 bytes
+data/district.shx  5,228 bytes
+data/district.prj  145 bytes
+data/district.shp  30,988,608 bytes
+data/districts_id_list.csv  770 bytes
+data/fuel_codes.xlsx  9,674 bytes
+data/goods_codes.xlsx  8,860 bytes
+data/hfs_baseline_r1.xlsx  2,068,353 bytes
+data/hfs_midline_r10.xlsx  441,809 bytes
+data/hfs_midline_r11.xlsx  434,678 bytes
+data/hfs_midline_r12.xlsx  456,818 bytes
+data/hfs_midline_r2.xlsx  634,495 bytes
+data/hfs_midline_r3.xlsx  544,399 bytes
+data/hfs_midline_r4.xlsx  448,071 bytes
+data/hfs_midline_r5.xlsx  219,841 bytes
+data/hfs_midline_r6.xlsx  280,342 bytes
+data/hfs_midline_r7.xlsx  240,933 bytes
+data/hfs_midline_r8.xlsx  234,352 bytes
+data/hfs_midline_r9.xlsx  322,825 bytes
+data/hfs_replacement_r2.xlsx  74,778 bytes
+data/hfs_replacement_r3.xlsx  44,933 bytes
+data/hfs_village_codes.xlsx  11,464 bytes
+data/listing_randomnames.csv  29,126,275 bytes
+data/nk_recorded_payouts.csv  49,314 bytes
+data/np_recorded_payouts.csv  32,718 bytes
+data/sales_randomnames.csv  197,579,085 bytes
+data/sales_tracker.xlsx  28,774 bytes
+data/sales_village_reference.csv  5,848 bytes
+data/salestracker_nowaterflag.xlsx  100,198 bytes
+data/scratchcard_ranges.csv  6,606 bytes
+data/sm_recorded_payouts.csv  4,265 bytes
+data/state.shx  380 bytes
+data/state.dbf  5,733 bytes
+data/state.prj  145 bytes
+data/state.shp  8,464,972 bytes
+data/state.cpg  10 bytes
+data/village_codes.csv  5,577 bytes
+data/village_treatments.csv  8,212 bytes
+data/villages_id_list.csv  5,112 bytes
+data/water_source_codes.xlsx  9,922 bytes
+data/waveone_scards.csv  24,027 bytes
+
+The listing_randomnames roster and sales_randomnames transactions are independent entry points. Order analysis should include households without transactions.
+sales_tracker, salestracker_nowaterflag, and village mappings document implementation waves and water supply windows.
+hfs_baseline, each hfs_midline round, and the endline workbook retain original headers. *_codes are starting points for questionnaire codes.
+*_recorded_payouts records refunds for different implementation cohorts; ER spot checks are checks of contract understanding.
+Water quality, taste tests, and SH_cost_info have separate workbooks. external_calibration.json provides external scenario inputs cited from the appendix.

@@ -1,0 +1,43 @@
+# Data entry point
+
+The data come from the original replication ZIP at a locked HF version. Supplied files retain their original XLSX, XLS, DTA, and text formats; see data_inventory.json for sources and hashes.
+
+## Data definitions and coverage
+
+Given pre-coded counts, historical photographs were not shared. In the original file veil=femjil/femknow, whereas the all-girls measure in the source DAT corresponds to femjil/femtot. Recalculate and name both, compare quality and sensitivity of conclusions, and report estimates using their actual definitions. Retain separate denominators for known girls, all girls, and unidentifiable girls.
+
+Multi-year original SAKERNAS tables, complete trade details, and national industry microdata denominators were not shared. Supplied cleaned fields and s, f, g support processing, verification, and downstream work on available components. Identify the source when using provider components for historical national female weights. The numerator and denominator for male housework among ages 10–39 in 1993 are missing; supplied quint_chore supports conditional grouping, while chore_male for ages 20–24 must be used according to its own definition.
+
+The cleaned IFLS data lack a usable person-level cross-wave key, and WVS is repeated cross-sectional data. National growth figures repeat in the school panel. The original text and appendix differ in their descriptions of single-school districts and full-adoption sample restrictions; record the unit actually used and evaluate the alternative definition. Preserve available materials and the current study scope separately.
+
+## File directory
+
+- data/Replication_Veil/Data/Processed/SHF_maindataset.dta　Clean
+- data/Replication_Veil/Data/Processed/Sakernas_distance_2014.dta　Clean
+- data/Replication_Veil/Data/Processed/WorldValuesSurvey_clean.dta　Clean
+- data/Replication_Veil/Data/Processed/firm_level_sample_dataset.dta　Clean
+- data/Replication_Veil/Data/Processed/inacoord.dta　Clean
+- data/Replication_Veil/Data/Processed/inadbready.dta　Clean
+- data/Replication_Veil/Data/Processed/industry_exclusion_data.dta　Clean
+- data/Replication_Veil/Data/Processed/jakpatclean.dta　Clean
+- data/Replication_Veil/Data/Processed/pewclean.dta　Clean
+- data/Replication_Veil/Data/Processed/random_district_selection.dta　Clean
+- data/Replication_Veil/Data/Processed/religiosity_data.dta　Clean
+- data/Replication_Veil/Data/Processed/si1993_rev.dta　Clean
+- data/Replication_Veil/Data/Raw_Data/SAKERNAS/concord918man.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/SAKERNAS/concord92005man.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/INDO-DAPOER/dapoer_clean_java_sum.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/IFLS/district_sample.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/GADM/district_sample.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/SI/epsid01.xls　Raw
+- data/Replication_Veil/Data/Raw_Data/SI/inst_components_submit_rev.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/IPUMS/ipum_dist_crosswalk.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/Other_Data/islamistvote2020.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/Other_Data/jilbab_distcode_crosswalk.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/Other_Data/jilbabraw_2020.dta　Raw
+- data/Replication_Veil/Data/Raw_Data/IPUMS/sensusipumsall.dta　Raw
+- data/Replication_Veil/Veil_TakeUp_DataCollection/Data_collection_sheet.xls　Unclassified
+
+Workbook formula caches and original retained worksheet bytes are preserved. Read XLSX dates, label rows, formulas, missing codes, and column names from the original sheets. Check DTA variable labels and special missing values; large census files may be read in chunks.
+
+Supplied processed fields support only the current research components that have not been replaced. Identify the source when copying existing shares, instruments, or groupings; data construction credit requires actual recalculation or verification.

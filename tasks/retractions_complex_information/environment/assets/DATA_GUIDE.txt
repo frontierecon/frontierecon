@@ -1,0 +1,13 @@
+Raw experiment records version raw-experiment-records-v1
+
+Each batch under /app/data/ has signals, questionnaire, and timing logs. A signals are XLSX, the others CSV; one questionnaire per batch is supplied, with A's CSV selected instead of duplicating the same XLSX content. Only original filenames were restored for the 12 files; bytes are unchanged. No author-cleaned panel, code, paper, appendix, result figures/tables, or source index is supplied.
+
+EXPERIMENT_PROTOCOL.md explains implemented rules; FIELD_DICTIONARY.json explains fields and lists columns and nonmissing coverage by file; data_inventory.json provides dimensions, byte counts, and SHA-256. These are background and data descriptions, not estimation plans or reference results.
+
+Signals typically have one row per participant × round, with multiple periods in wide form; not every row/column has an actual report. player.practice, player.played, participant._index_in_pages, and current page are retained for auditing. Questionnaires and page logs may cover more incomplete participants than signals; do not count participants by file rows or blindly inner join. participant.code is a key only within batch; namespace it when combining experiments. Timing key participant__code in A and participant_code in B/C/D correspond to participant.code in belief files.
+
+Color 0=blue, 1=yellow; source 0=Noise, 1=Truth. A player.signal_k value of -1 or missing is not blue; interpret alongside validation and whether the period was reached. validation_k_period records the position of the verified prior event (starting at 1), validation_k_box the disclosed source, and validation_k_signal the original verified color. Latent theta and box_k do not equal information visible at the time. Handle missing flags/questionnaire fields faithfully.
+
+Raw reports retain endpoints. Save transformations, exclusions, and color-flip correction (if used) separately, reporting reasons and sensitivity. No cleaning rule requires matching hidden sample sizes or coefficients. Submit results for actually calculable objects; audit support where measurement or common support is absent, without inventing period-0 reports, timing, variance, or confidence in unmeasured batches.
+
+Treat inputs as read-only; put copies and intermediates in /app/work and final artifacts in /app/submission. Do not infer undisclosed author results from field names.

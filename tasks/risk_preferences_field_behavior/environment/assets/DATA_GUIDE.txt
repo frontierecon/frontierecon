@@ -1,0 +1,22 @@
+Risk preferences and field behavior: experimental choice and questionnaire input v1
+
+/app/data/observations.csv: 658 rows, 147 columns. Source CSV bytes are unchanged; only renamed. Preference intensities, author code, paper, appendix, and ready-made tables/figures are not supplied.
+
+First read EXPERIMENT_PROTOCOL.txt and variable_dictionary.json: without lottery endpoints, choice directions, and questionnaire options, meanings cannot be inferred from column names alone. The dictionary extracts experimental questions and options, not author indicator formulas, aggregation schemes, regression designs, or conclusions. German questions may be translated independently.
+
+participantcode, sessioncode, sessionconfigschool, and sessionconfiggrade are individual, session, school-related, and session-grade keys. CEPoint* includes 18 choices and the updated offer-interval midpoint after each; each three steps correspond to one lottery. Urn* are three separate four-outcome lottery choices. Time_Preference4playersolutio and Results_points_Cog_A/B are experiment-export summaries. Svy_* are questionnaire fields on background, money, health and addiction, saving and borrowing, investment and insurance, prevention and environment, planning, competitive-income preferences, general risk tolerance, and scenario risk questions.
+
+Although this CSV comes from the source Raw directory, it contains upstream processing: age in months, BMI, number of siblings, migration-background binary, grades and relative grades, etc. Complete generation logs for height, weight, and these fields are unavailable; do not claim independent reconstruction from underlying responses. Use actual file support; column or raw row counts are not valid regression sample sizes.
+
+Dictionary options come from the experimental instrument and do not guarantee full consistency with paper versions, skips, cleaning, or text-to-number coding. In particular:
+- German school grades usually range from 1 best to 6 worst; the upstream denominator of relative grades cannot be confirmed from its name.
+- sessionconfigschool has only two exported values and cannot fully identify the four schools in the background. One branch of lottery group 4 reverses endpoint updates; see the protocol. Reconstructing records does not establish the usual interval interpretation of CE.
+- Instrument options for regularAmountSideJob and influenceRegularAmountSideJo define only 0/1/2; CSV also contains 3, which cannot be assumed a valid ordered level.
+- Insurance answers of unknown and individual/family coverage differ; missing does not mean uninsured.
+- useOverdraftCredit asks about borrowing from parents in the current instrument; do not infer bank overdraft from the name.
+- Some items were not asked of lower grades; audit coverage using wording, protocol, and missingness. Full historical skip and manual cleaning logs are unavailable.
+- Numerical export mappings of text options are not fully certified. The dictionary flags these limits; do not silently assume string option order equals numerical coding.
+
+Existing fields can support explicitly labeled limited analyses or alternative definitions for uncertain codes. The author recovery package, original evidence for the external truth-recovery study, standard diagnostic/full-text evidence packages, independent individual probability-weight measures, and author SimulationMeasurementError derived simulation file are unavailable. No further package is forthcoming. Audit missing-material goals specifically and provide feasible checks and conditional plans; do not invent receipt of original methods or reference results.
+
+See data_inventory.json for paths, bytes, dimensions, and SHA-256. Keep inputs unchanged, processing copies in work, and deliverables in submission.

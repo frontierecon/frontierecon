@@ -1,0 +1,132 @@
+{
+  "track": "historical-banking-upstream-2026-10",
+  "files": [
+    {
+      "path": "data/rates/GFD/policyrates.xlsx",
+      "bytes": 29472,
+      "sha256": "2c15188b227efda174d90c2f47f4fcc8ac83f0c91fa51845bd6f0293e9af6af2"
+    },
+    {
+      "path": "data/events/banking_crises.dta",
+      "bytes": 24470,
+      "sha256": "cd53a9407c0e3541bbf8c090d2942d94ce7edc316038b47604c11f1addf59f3a"
+    },
+    {
+      "path": "data/events/interventions.dta",
+      "bytes": 20070,
+      "sha256": "983886fac004b34daac4996c1938dd05d04a107d0514f0488634b13aad055e3f"
+    },
+    {
+      "path": "data/events/market_chronology.dta",
+      "bytes": 151363,
+      "sha256": "34c03474bb0f704e7bcd52d34f92a173c4fcf578ab124f5908ad9a64f37dadcf"
+    },
+    {
+      "path": "data/institutions/insurance.xlsx",
+      "bytes": 24674,
+      "sha256": "2a48d7fb0c7757f33b602b3af1891f14d4c74dfc3a814d2d08f7e9730dece919"
+    },
+    {
+      "path": "data/institutions/independence.xlsx",
+      "bytes": 197617,
+      "sha256": "963f9bba7ae57804622cad14c4d62c3a81c51d8b604e062f923835dadfa05ac0"
+    },
+    {
+      "path": "data/institutions/reserve_rules.xlsx",
+      "bytes": 413942,
+      "sha256": "5468c2ad6ab7fd8652c289597d87bc6ac17fa0bfaf0916eba959c2d1a062dcd9"
+    },
+    {
+      "path": "data/macro/banking.dta",
+      "bytes": 128319,
+      "sha256": "28862d9cc627ac220f5f08fe8645fe2bdaded96fd51b4c377ebbea96b976b252"
+    },
+    {
+      "path": "data/macro/annual.dta",
+      "bytes": 1209701,
+      "sha256": "a7d982201404af7a99d51a67fc929d306e84ab9a4d7542ce9427a315065a1dd9"
+    },
+    {
+      "path": "data/macro/fiscal.xlsx",
+      "bytes": 724248,
+      "sha256": "180c223f99e53dc42d2d9b0f8b4625f33b07ec47e43c97449abcb4a90651f555"
+    },
+    {
+      "path": "data/historical/coverage.xlsx",
+      "bytes": 27400,
+      "sha256": "801baa90c35d94de1a8204bc9419e6af9ced6ccf64e60bf4f95754ae0df3d853"
+    },
+    {
+      "path": "data/historical/central_bank.dta",
+      "bytes": 247937,
+      "sha256": "1ce8cfa658c7efaffa05d11210f90ae1774ae69471ba97a9080373f48966ae8c"
+    },
+    {
+      "path": "data/historical/early_banks.dta",
+      "bytes": 345407,
+      "sha256": "e9fcc9cddb1f0803e6b6c17ae45c36a454efbf70e14857095c8b54f997168588"
+    },
+    {
+      "path": "data/events/event_labels.xlsx",
+      "bytes": 18273,
+      "sha256": "bd0b4f7079b38b2d67974e44cd2040808ace2ba2485d1e88f52883693b3a0c7b"
+    },
+    {
+      "path": "data/leadership/biographies.xlsx",
+      "bytes": 9185,
+      "sha256": "390d1a4edc47780e9c87ed954ded2f7cb9d06415fd3a84ab4c2f9733b6602c69"
+    },
+    {
+      "path": "data/leadership/terms.xlsx",
+      "bytes": 14388,
+      "sha256": "44ba5256b2a3502934846ac06cd765fb4fc83d45aa2cc1995dcfac27fbdebe20"
+    },
+    {
+      "path": "data/leadership/classification_gpt35.csv",
+      "bytes": 31427,
+      "sha256": "c22fcfe165dd07daf9b2581146a730aecef6f3db9cb6947237c3287172468935"
+    },
+    {
+      "path": "data/leadership/classification_gpt40.csv",
+      "bytes": 43096,
+      "sha256": "f97802503eb1317bcd2e62c2c1c51d9220e05126e212429326df950c535d9738"
+    },
+    {
+      "path": "data/historical/spain.xlsx",
+      "bytes": 17617,
+      "sha256": "6bbf7c0e3ce4de7cd6997e5ec2aa032add151eb72550c617f2bc0add3a59b646"
+    },
+    {
+      "path": "data/events/chronology.xlsx",
+      "bytes": 55995,
+      "sha256": "c41c9c417bd568252f4a57906473430647fc7988212cab688bda4204c43ac37e"
+    },
+    {
+      "path": "data/macro/BIS/credit.xlsx",
+      "bytes": 7186,
+      "sha256": "f22d0e12ac6b164e887fb3ce0aadedcf6cdfd6ec4b598d4592f3a5212b4e11e5"
+    },
+    {
+      "path": "data/macro/IMF/national_accounts.xlsx",
+      "bytes": 7461,
+      "sha256": "e829d73f1fc06de5ca2e715f6a76b975ccc987dd48343d93c4778b8c15c79281"
+    },
+    {
+      "path": "data/macro/IMF/outlook.xlsx",
+      "bytes": 3468446,
+      "sha256": "e37980cf4b0dd3d60f4d4678544406de37e14c3e74a8ece3dfd0cec1750f393e"
+    },
+    {
+      "path": "data/weekly/bank_of_england.xlsx",
+      "bytes": 6928614,
+      "sha256": "5bf887ac6a8c3c53b07457786f41bb0a21b2d23e6f82e956c4f7d707e0e6491a"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "ae0b1587645e7f0ad2a863ec0d8b20e76903c00921f7c3835e50e2f3256cf1d9",
+      "bytes": 13385
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "track": "ordinal-social-choice-v1",
+  "files": [
+    {
+      "path": "data/main/data.tsv",
+      "bytes": 21630654,
+      "sha256": "163916f27d66772360a2fd7aba67df63f84a05b7e4d4fbffa8f6133affc4d0a7",
+      "rows": 427,
+      "columns": 1169,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/main/ethAdminData.dta",
+      "bytes": 11309,
+      "sha256": "326d0f9dbcc0b2f2b3eb561bf44d65e344788aa6be777a30a8b37b7ff75b56f2",
+      "rows": 454,
+      "columns": 9
+    },
+    {
+      "path": "data/main/prefProfiles3opt.csv",
+      "bytes": 1040,
+      "sha256": "6e448b039b76112a7b27285fbf96ef49f5389e45b41c37e63b4f44e87b977102",
+      "rows": 26,
+      "columns": 16,
+      "encoding": "utf-8-sig",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 0
+    },
+    {
+      "path": "data/main/prefProfiles4opt.csv",
+      "bytes": 686,
+      "sha256": "508bdde02add3bdcc45cd742f49d10c542d89fa9497db9f374fb95ff09d69e2d",
+      "rows": 11,
+      "columns": 21,
+      "encoding": "utf-8-sig",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 0
+    },
+    {
+      "path": "data/money/dataSession3.tsv",
+      "bytes": 707882,
+      "sha256": "9b653bea336d5724ca62768d49f9a6683c519a46c6095d3a9b1862e7d6f4f916",
+      "rows": 35,
+      "columns": 820,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/dataSession4.tsv",
+      "bytes": 725692,
+      "sha256": "fa22b7122487cdde1daa8c964c7289cf9bb8a81dac288068c574fa870eff9684",
+      "rows": 35,
+      "columns": 820,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/dataSession5.tsv",
+      "bytes": 745736,
+      "sha256": "d933fe4e48c28c5e5442f8775f414c787db6664cb6420497f686b740a830d1ae",
+      "rows": 36,
+      "columns": 820,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/dataSessions1_2.tsv",
+      "bytes": 1448704,
+      "sha256": "f947ec32843a16ecf8f9fb0d924c371f1f292a77192c0ab27c27b07d0461135d",
+      "rows": 72,
+      "columns": 820,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp1session1.tsv",
+      "bytes": 727388,
+      "sha256": "141f240f3c8e6bdef1dc3a839e8cd0f51d5b7b500a5bfb8e002acf5520315276",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp1session2.tsv",
+      "bytes": 732902,
+      "sha256": "155df6eae6234702db6da49dbaefa49a695644910d24ff95885a805b445eb622",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp1session3.tsv",
+      "bytes": 729940,
+      "sha256": "0ffb4cef0d9dd55876da82b04c0eb05b1881fff6da01fe272d4afc0f2cfe567c",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp1session4.tsv",
+      "bytes": 768058,
+      "sha256": "370c9c4c64f947a408ae2e69c1453633a31a7a43e382ffa57f5fb85ef054b1ef",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp1session5.tsv",
+      "bytes": 730130,
+      "sha256": "cffb0d24c9ce33c738b3aa282fee74f6986f2279871cc482956b35cd10b1384f",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp1session6.tsv",
+      "bytes": 727278,
+      "sha256": "7772679014984f8b1f5c0c4072b76c0055ee856150204a04f2e40c444433b2ad",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp2session1.tsv",
+      "bytes": 1076654,
+      "sha256": "36e7bb447565c38f00f017d17f0a1c71dd95d00775ed8fdf8af770be5c49af5f",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp2session2.tsv",
+      "bytes": 972418,
+      "sha256": "709165da97e2f4d5b24b6bbbf35a6d2bfa60ac4fa0df4e08ad5920d0846cb2e5",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp2session3.tsv",
+      "bytes": 1035566,
+      "sha256": "fd90da011b222554c0fc2b5a4d6c7d6f1453054b5d5855f35140d3e8e99a5245",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp2session4.tsv",
+      "bytes": 1008230,
+      "sha256": "805f66b3a47c1964450f861e6e2928b3b056d4ca615b69fe4001a77e6dfb947c",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp2session5.tsv",
+      "bytes": 997190,
+      "sha256": "1886697ad5222fb0af65a36c12396ecc3744fe4018926b4d4739436b0ee417a5",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/money/disp2session6.tsv",
+      "bytes": 1017792,
+      "sha256": "c618e09e6f77e424a59ce556f87045f59fd5a370482212076dd4b838858e9012",
+      "rows": 35,
+      "columns": 796,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/population/dataSweden.tsv",
+      "bytes": 66529856,
+      "sha256": "ba721f7d79c4dbca4f872c7c1a1b8f1a8494f91b1fe8e4332d6f2f5d0252ccb0",
+      "rows": 3399,
+      "columns": 767,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/population/dataUS.tsv",
+      "bytes": 79357148,
+      "sha256": "f5971384f8d2482786c9d959ba9516d61db5077503e50afc251d7dd5c4c3921e",
+      "rows": 4141,
+      "columns": 767,
+      "encoding": "utf-16",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 2
+    },
+    {
+      "path": "data/population/prefProfiles3opt.csv",
+      "bytes": 392,
+      "sha256": "6ed6d5ef7c3ac7de3f27292be4eefb9b9f1b9c6df1ca4c1ecce1f0985d1e5123",
+      "rows": 7,
+      "columns": 16,
+      "encoding": "utf-8-sig",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 0
+    },
+    {
+      "path": "data/population/prefProfiles4opt.csv",
+      "bytes": 380,
+      "sha256": "aa14d295794f917a77e7041ea46ab62aa035ba4af4064c412c9cb98be7bf3a48",
+      "rows": 4,
+      "columns": 21,
+      "encoding": "utf-8-sig",
+      "header_rows": 1,
+      "qualtrics_metadata_rows": 0
+    }
+  ],
+  "missing_materials": [
+    "Original GSS 2016–2020 Panel Release1a files and complete verification of external population sources",
+    "Full text of the externally cited strategy manipulability theorem and verified excerpts of its conditions",
+    "Author-confirmed final monetary experiment session list and standard retained anonymous sample",
+    "Externally hosted questionnaire images, complete historical page runtime environment and upstream recruitment records"
+  ],
+  "preparation": "All 24 response/admin/profile source files byte preserved; restored study directories and filenames only. TSV row counts after the header include two Qualtrics metadata records, tests and incomplete responses; not final participant counts. Static instrument metadata is a separate curated projection.",
+  "local_supplements": [
+    {
+      "path": "EXPERIMENT_PROTOCOL.txt",
+      "sha256": "37de335f26e1fbbadbd3bf4cf553eab7d1ff2e29da9ef194693118c2c0aa4cdb",
+      "bytes": 4269
+    },
+    {
+      "path": "instrument_metadata.json",
+      "sha256": "7071137202a3b80305f5d64a017a0af1f464a8d93b9705dc29642d0672ed6382",
+      "bytes": 517611
+    },
+    {
+      "path": "population_margins.json",
+      "sha256": "28b65dc2605d28bc77e396767837265f4308c737d5abe8e1a1e691ebada7e210",
+      "bytes": 1715
+    }
+  ]
+}

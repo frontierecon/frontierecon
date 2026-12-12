@@ -1,0 +1,23 @@
+Supplied observation files and field entry points
+
+File names have been restored to upstream logical names. The inventory contains SHA256 hashes for each member and its original source.
+
+data/geography/cb_2018_us_state_500k.prj  165 bytes
+data/geography/cb_2018_us_state_500k.dbf  9,058 bytes
+data/geography/cb_2018_us_state_500k.cpg  5 bytes
+data/geography/cb_2018_us_state_500k.shp  4,721,868 bytes
+data/geography/cb_2018_us_state_500k.shx  548 bytes
+data/ipums_usa_1970_county_group_composition.xls  462,848 bytes
+data/geography/mex_admbnda_adm0_govmex_20210618.prj  145 bytes
+data/geography/mex_admbnda_adm0_govmex_20210618.CPG  5 bytes
+data/geography/mex_admbnda_adm0_govmex_20210618.dbf  667 bytes
+data/geography/mex_admbnda_adm0_govmex_20210618.shx  108 bytes
+data/geography/mex_admbnda_adm0_govmex_20210618.shp  5,891,412 bytes
+data/usa_00156.dat  3,181,751,430 bytes
+data/usa_00158.dat  523,008,449 bytes
+
+The two DAT files contain IPUMS fixed-width microdata; field positions are one-based and inclusive.
+usa_00156.dat records are 109 bytes wide and usa_00158.dat records are 60 bytes wide, excluding line endings.
+Divide the raw cpi99 field by 1000 and perwt by 100. Verify special variable codes, sample selection, and price conversions against the dictionary.
+Read in chunks to accommodate the complete population sample. Explain wage-analysis weights and population weights for skill supply separately.
+Geographic boundaries and historical county-group codes are separate inputs; use same-named boundary components together as complete logical file sets.

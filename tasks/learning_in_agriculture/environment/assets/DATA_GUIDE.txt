@@ -1,0 +1,36 @@
+Data guide: agricultural technology learning, raw-survey-administrative-v1
+
+Six survey-wave DTA files and an original survey dictionary are supplied. Wide tables contain many repeated plot/subplot questions; identify variables using labels and the dictionary, then select columns when reading rather than loading every wide table at once.
+  data/raw/R1_hh_SR13.dta: 2013 short rains, 960 rows, 3005 columns; household key hh_bq1a.
+  data/raw/R2_hh_LR14.dta: 2014 long rains, 960 rows, 13173 columns; key bq1a.
+  data/raw/R3_hh_SR14.dta: 2014 short rains, 960 rows, 25019 columns; key bq1a.
+  data/raw/R4_hh_LR15.dta: 2015 long rains, 960 rows, 25269 columns; key bq1a.
+  data/raw/R5_hh_SR15.dta: 2015 short rains, 1441 rows, 10131 columns; key bq1a.
+  data/raw/R6_hh_LR16.dta: 2016 long rains, 1357 rows, 9472 columns; key bq1a.
+  data/raw/Questionary Dictiorany.xlsx: 95 sheets with questions, choices, crop codes, waves, and network/expectations/WTP modules.
+File spellings follow the source; DTA and XLSX bytes are unchanged. R5/R6 include extra respondents, replacements, or missing observations; not all belong to the main analysis roster. Some later question wording retains older season text, so do not infer timing solely from a filename or single label; compare dictionary waves and actual questions.
+Example reading (not an analysis plan):
+  import pandas as pd
+  with pd.io.stata.StataReader('/app/data/raw/R3_hh_SR14.dta', convert_categoricals=False) as r:
+      labels = r.variable_labels()
+  ids = pd.read_stata('/app/data/raw/R3_hh_SR14.dta', columns=['bq1a'], convert_categoricals=False)
+Stata special missing values, skip patterns, refusals, and “don't know” may use different codes; do not uniformly fill them with zero. Check links for network rosters, crop/input names, and plot suffixes. Household keys do not imply valid responses in every season.
+
+Administrative auxiliary input: data/design/assignment.csv
+Only administrative fields were extracted from an intermediate source-package panel and assignment recovered; no outcome variables are provided. There are 1438 households, one per row: 960 main sample and 478 on the extra roster (not the original design's 480), with extra households from 95 villages. Roster households are not guaranteed to be found each wave.
+hhid: household key; vlgid: village; bq7: sublocation randomization stratum (missing values for 20 households filled using the unique nonmissing value in the same village); strata: main sample 0=community selected, 1–5=the five pre-treatment CHW groups; cluster: original administrative stratification code; com_sel: community-selection indicator, potentially missing for extra households; spill: 0 main, 1 extra sample.
+assigned_village: whether the entire village was assigned opportunity treatment; start_seas: calendar index 1 or 2 for treatment start, blank for controls. Calendar seas=0,1,2,3,4,5 correspond to sr13,lr14,sr14,lr15,sr15,lr16. Calculate exposure duration from calendar and start; do not treat control blanks as treated.
+treat_maize/treat_soya/treat_intercrop: actual main-sample crop assignment indicators; all zero for controls, missing for the extra sample rather than assigned zero crops. In treated villages 192/144/144 households were assigned maize/soy/intercropping respectively.
+In the source panel treat changes by season and is zero for all at baseline. Here assigned_village was recovered from main-sample households in the same village over the observation period, start from the first effective season, and extra households inherit their village assignment. Village randomization stratification uses bq7; cluster retains the original field and must not automatically be treated as sublocation. These administrative data are supplied by the task, not independently reconstructed by the agent.
+
+Baseline auxiliary input: data/baseline/baseline_measurements.csv
+Only household keys, existing soil-test fields, and pre-treatment CHW ratings were extracted from Trial_full; 960 households, one per row, CSV converted to nine significant digits, missing values blank. Test fields retain original names pH/EC/Ca/Mg/K/Na/ExchAcidity/Zn/Cu/Mn/Fe/OrgC/TotalN/CN/BrayP/Mehlich3P/TotalP/MehlichP/ExchangeableAcicdity/OlsenP/CEC. Units and methods are not fully documented in this slice; do not invent units, arbitrarily combine phosphorus methods, or interpret tests as objective soil-fertility changes over seasons.
+CHW_wealth/CHW_cog/CHW_noncog/CHW_tech are retained upstream pre-treatment ratings; verify actual values and missingness. They differ from the two-visit detailed cognitive/noncognitive/agronomic knowledge tests and are not follow-up knowledge gains. Author detailed composite skill, median groups, and IRT/factor parameters are unavailable. Transparent pre-treatment proxies can be used for heterogeneity, but measurement differences must be acknowledged.
+
+Unavailable materials and feasible scope:
+No author-cleaned panel, profit, intermediate output/cost tables, IRT, combination/adjustment indices, ML inputs, or tables and figures are supplied. Construct auditable measures from the questionnaire; full upstream author pricing/scoring/standardization inputs have not been located, so exact replication cannot be required. Questionnaire unit values and the like can form explicit alternative scales, but report quantity units, price sources, and common samples; do not call them the original author measures.
+Complete two-visit baseline skill tests and scoring parameters are missing; CHW or post-treatment knowledge cannot stand in for detailed baseline skill. Complete independent agronomic literature or recommendation criteria are unavailable; provide verifiable grounds for combination “errors,” or state conditional assumptions and report raw choices and sensitivity.
+Complete plot monitoring/treatment mapping and author cumulative return ranks are missing. Trial production or participation questions remain readable, but are not automatically agronomic monitoring. Do not construct author trial signals from ordinary farm plot yields or set control missingness to zero. Separate feasible limited analysis from conditional plans.
+The complete original price database is missing; complete welfare also lacks family labor shadow costs, intertemporal value, and pecuniary externalities. Profit definitions, prices, and missing-item treatment must be transparent; observed farm returns do not directly equal social returns.
+
+See /app/data_inventory.json for the full input list, metadata, and SHA-256. The paper, appendix, author programs, README, source index, ready-made outputs, and Oracle contents are not in the agent environment.

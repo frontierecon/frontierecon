@@ -1,0 +1,147 @@
+{
+  "task_id": "income_inequality_job_creation",
+  "files": [
+    {
+      "path": "data/inequ_sy.dta",
+      "bytes": 170564,
+      "sha256": "61ac3094452630f209d482f57ff247be135702baebc83bf93f34e261f2c58b66",
+      "rows": 1833,
+      "columns": 22,
+      "description": "State-year income concentration series and constructed leave-one-out instrument",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/Frank_WID_2015.dta",
+      "bytes": 567368,
+      "sha256": "6e7781c7623cb22429808b166a561cc0c7abec81f0ecfb2eac27e19ce6c83dd3",
+      "rows": 5064,
+      "columns": 21,
+      "description": "Historical state and national income shares and total income",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/ssy_master.dta",
+      "bytes": 5361341,
+      "sha256": "ef598834de110c90b5392944ff79bf0b7983b11fa932c9ba1cf902ebbdd9b0c0",
+      "rows": 16435,
+      "columns": 80,
+      "description": "State-size-year firm panel with prelinked controls and instruments",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/ssiy_master.dta",
+      "bytes": 67790097,
+      "sha256": "fbec0b8a79e1f6c62c3e168f66b88c861306ac61b2b7adecb82af1f19493debf",
+      "rows": 192968,
+      "columns": 88,
+      "description": "State-industry-size-year firm panel with industry bank-dependence proxies and controls",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/say_master.dta",
+      "bytes": 378441,
+      "sha256": "cf2c307f9518c605a12f3e8653af5b3d331f75498defb4547844cf1a33e97762",
+      "rows": 3290,
+      "columns": 29,
+      "description": "State-firm-age-year job flows panel",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/BDS_sy_empsize.dta",
+      "bytes": 1837487,
+      "sha256": "61aa26a0b8edee83b024d3fd2d79ec98690c007b8a25702594b4ee4ec2f4e0cc",
+      "rows": 21910,
+      "columns": 24,
+      "description": "Upstream public data on employment, firms, and job flows by size, state, and year",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/BDS_ini_firmsize_80.dta",
+      "bytes": 11296,
+      "sha256": "534cb4566d65f6f9eb907cffdcdf380008e699ff681bdba4f207606ec51a677e",
+      "rows": 51,
+      "columns": 5,
+      "description": "Firm size composition in the 1980 base year",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/bds_entry_exit_sy_size.dta",
+      "bytes": 4405265,
+      "sha256": "702c3af74a0d344a22ffbf66582f7232108fb5c49900cfae4d0d2c532b2583db",
+      "rows": 25194,
+      "columns": 29,
+      "description": "Upstream job birth, exit, and continuing flows by state, size, and year",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/by_master.dta",
+      "bytes": 27621519,
+      "sha256": "845567c4b7ac6a2c087dd93667648a17a29120b9a9ae10f68f2b86ac4b25b4ee",
+      "rows": 281599,
+      "columns": 25,
+      "description": "Bank-year prices, quantities, size, and prelinked local income exposure",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/callreports.dta",
+      "bytes": 25334980,
+      "sha256": "9241e93fa0af6252882d920723293f8b251730334b407d6253f8a2b6d90ef97d",
+      "rows": 817095,
+      "columns": 7,
+      "description": "Selected assets, liabilities, and deposit fields from quarterly bank reports",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/fdic_sdi_bank_master.dta",
+      "bytes": 5562031,
+      "sha256": "e6a1866e8fb811eb8d3aac4c140e00aefa27b6c9f2549de43200f4bc32907802",
+      "rows": 154361,
+      "columns": 7,
+      "description": "Loans, assets, and fiscal years at FDIC certificate level",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/iy_scf.dta",
+      "bytes": 19959915,
+      "sha256": "163264597a69e8bd4261b05d57ffa9bdb0f279cba62856d69489290dcc64288d",
+      "rows": 129440,
+      "columns": 40,
+      "description": "SCF year, household income, asset holdings, deposits, and sample weights",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/FRED.dta",
+      "bytes": 5986,
+      "sha256": "a5902a3e073639ae4f4f636225227690d0ee072570e2dbc745bf94e80bbe301e",
+      "rows": 3,
+      "columns": 8,
+      "description": "Source summary for macroeconomic aggregate ratios",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/fdic_sod.dta",
+      "bytes": 90492631,
+      "sha256": "61120c737a972ecf7f8c5e1ea4688bf04e6e62ec0456ffe1c56d3db98ac43976",
+      "rows": 1967066,
+      "columns": 11,
+      "description": "Branch-year locations, headquarters proxies, and deposits for calculating bank geography",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/p98i6.dta",
+      "bytes": 346875,
+      "sha256": "95f2621405874f6056bf9d5e3c431c082c4bf4f99763f02968b0634b5f98d0ad",
+      "rows": 21525,
+      "columns": 3,
+      "description": "Three source variables—income, expected savings, and survey weights—from independent early SCF interviews",
+      "layer": "author_linked_source"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "76fb1781a9dbd3320d207fcf3b826107859c222b348d0d93fda0a37e3824c1fe",
+      "bytes": 44992
+    }
+  ]
+}

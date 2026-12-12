@@ -1,0 +1,68 @@
+Input track: narratives-raw-surveys-v1
+
+19 source DTA files retain every raw observation value, variable label and value
+label. Administrative identities embedded in Stata characteristics are masked with
+equal-length bytes; observation records and file offsets are unchanged. No author cleaning,
+regression, graph classifications, clustering, prediction or numerical-model output
+is released. inventory SHA256 and dimensions describe inputs, not analysis samples.
+
+household_descriptive_{nov21,dec21,jan22,march22,may22}.dta:
+  Five repeated cross sections. story_open is the open explanation when present;
+  infl12months_prob_* and infl60months_prob_* are probability-bin answers.
+  Labels/options and horizons must be checked against survey_dictionary.json.
+expert_survey.dta, expert_demo.dta:
+  Expert raw responses and limited demographic metadata. Actual keys and nonresponse
+  require audit. No external publication/citation profile supplied.
+test_retest_wave{1,2}.dta, robustness_structured.dta:
+  Separate measurement samples, not additional descriptive waves or experimental arms.
+dag_wave{1,2}.dta, mp_dag_wave{1,2}.dta:
+  April and June explanation-material experiments and follow-ups. Check actual
+  assignment fields, materials, timestamps and links against questionnaire metadata.
+  Follow-up story is independently elicited adoption; q58/q46 are immediate
+  treatment restatements. con_understanding measures understanding confidence;
+  confidence/con_prediction concern prediction confidence and are different constructs.
+dag_updating_govspend.dta:
+  Crossed explanation and fiscal forecast messages. Spending increase/decline are
+  separate routed answers; the increase field includes negative responses. Audit
+  routing, sign anomalies and overlapping answers rather than assuming all are
+  nonnegative. Do not assume identical coding to the inflation point forecast.
+media_wave{1,2,3}.dta:
+  News task, selection/readout, and follow-up. q172/q173/article and respondent IDs
+  may support reading links; audit their actual meanings and missingness. The
+  three files have different coverage. Assignment is exported in wave2, not for
+  every baseline recruit. Conditional linked-sample contrasts need explicit entry
+  and follow-up selection assumptions; a full-recruit ITT cannot be asserted solely
+  from this incomplete assignment ledger. Actual historical article full text is absent.
+attention_experiment.dta:
+  Context-prompt experiment. Audit assignment, story, forecast and available
+  purpose/hypothesis responses yourself; purpose_* author classifications excluded.
+news/newspapers_1_{A,C,H}.csv:
+  NID/link/correct_link projection only. Coder overlap exists; these are not three
+  independent samples or article full texts. All semantic codes/comments removed.
+
+Survey dictionary contains wording/options, question tags, recodes, question-block
+links and declarative assignment paths extracted from 18 QSF snapshots. HTML and
+scripts and administrative researcher/contact identity cues are removed. No full QSF, analysis plan, author semantic vocabulary or
+results are supplied. Question IDs and export variable names can differ; verify
+against DTA labels and observed support. Metadata routing does not certify realized
+randomization, historical versions, sample exclusions or text-to-number cleaning.
+Some labels/wording include structured factors as measurement stimuli. These are
+respondent questions, not permission to import author classifications of open text.
+
+scenario_inputs.json contains given illustrative quarterly calibration primitives,
+state values and their meaning. No equilibrium formula, solved share, fitted
+coefficient or plot target is supplied. Derive a coherent model; explicitly state
+normalizations and any alternative assumptions. Parameter provenance is kept by
+the builder. No need to identify the hidden paper or search external calibration.
+
+Known unavailable inputs: independent June policy-awareness small survey; historical
+news article full texts; pre-adjudication author coding; external expert profiles,
+NYFed SCE, observed consumption/pricing/social diffusion. Do not claim these have
+been reconstructed. Own independent coding/validation of supplied responses is
+possible. A missing article input does not block personal task effect estimation.
+
+Raw exports contain screening/testing flags, incomplete entries, routing missingness,
+provider fields and pseudonymous links. Do not assume all rows eligible, a single
+ID definition across samples, unique IDs without audit, or missing numeric = zero.
+Read pandas.read_stata(..., convert_categoricals=False) and inspect Stata labels.
+Keep actual filtering/join/missingness and coding decisions in submitted artifacts.

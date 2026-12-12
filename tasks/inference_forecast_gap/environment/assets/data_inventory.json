@@ -1,0 +1,497 @@
+{
+  "files": [
+    {
+      "path": "data/CPI.xlsx",
+      "bytes": 352583,
+      "sha256": "d295d1b88adf8ccef37e711efd6751e8e2f756e31345505db5d254ba5afd72d4",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/CPI__s_e07700eb3e7e.xlsx",
+      "source_sha256": "d295d1b88adf8ccef37e711efd6751e8e2f756e31345505db5d254ba5afd72d4",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Individual_CPI.xlsx",
+      "bytes": 420959,
+      "sha256": "56ab127168d64b6d652218c176113e41b0edc62628f90da42d9074f07d60cc7c",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/Individual_CPI__s_ee929fa050ff.xlsx",
+      "source_sha256": "56ab127168d64b6d652218c176113e41b0edc62628f90da42d9074f07d60cc7c",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Individual_PGDP.xlsx",
+      "bytes": 576194,
+      "sha256": "cb36d573e8eee693bbbcf5bdb767dbfb26cc653d7a145618b66d714dbdc7cef8",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/Individual_PGDP__s_fcf6cc69cba4.xlsx",
+      "source_sha256": "cb36d573e8eee693bbbcf5bdb767dbfb26cc653d7a145618b66d714dbdc7cef8",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Individual_RGDP.xlsx",
+      "bytes": 784607,
+      "sha256": "d53c26e1409c2ffc981aa864f68490522be5bf7b8f1f483582f58a13bad9860c",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/Individual_RGDP__s_e52ad2b726c7.xlsx",
+      "source_sha256": "d53c26e1409c2ffc981aa864f68490522be5bf7b8f1f483582f58a13bad9860c",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Individual_UNEMP.xlsx",
+      "bytes": 608395,
+      "sha256": "fb0cea1a0cde027e2b7c1f610b3476d22642f601e1a80c7cdc2125869eb8173c",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/Individual_UNEMP__s_7b73f5c85eee.xlsx",
+      "source_sha256": "fb0cea1a0cde027e2b7c1f610b3476d22642f601e1a80c7cdc2125869eb8173c",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/PGDP.xlsx",
+      "bytes": 270176,
+      "sha256": "c0147714f6538fa8709a4d71436ded2211b9fb1062b7f7b85060ffa5a09fdf3f",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/PGDP__s_2e642cc040e3.xlsx",
+      "source_sha256": "c0147714f6538fa8709a4d71436ded2211b9fb1062b7f7b85060ffa5a09fdf3f",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/RGDP.xlsx",
+      "bytes": 257597,
+      "sha256": "c2384c6aa0ee4110f49339bdfb583a57d05476fb4c4a7b19466e4f682014c2ad",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/RGDP__s_27c4bc2de871.xlsx",
+      "source_sha256": "c2384c6aa0ee4110f49339bdfb583a57d05476fb4c4a7b19466e4f682014c2ad",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/UNEMP.xlsx",
+      "bytes": 630203,
+      "sha256": "4187f6480ebab2d26d8b3e4328ef4e49139430043314863d247dec9ff00e5189",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/UNEMP__s_d39a4dbcc162.xlsx",
+      "source_sha256": "4187f6480ebab2d26d8b3e4328ef4e49139430043314863d247dec9ff00e5189",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/baseline_wave1.xlsx",
+      "bytes": 921865,
+      "sha256": "66ae9fdb114cd57d5398726f6f693d19dbc70b4efe16b004eafcf49d9e7809ed",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/baseline_wave1__s_75f4d15d258f.xlsx",
+      "source_sha256": "83659b390c0860f400a8035a3e9a6a580c7ee939666d3f3fc3e9fbd369b1aa28",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 8000,
+        "columns": 72,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/baseline_wave2.xlsx",
+      "bytes": 317690,
+      "sha256": "0f7b42a1a9fabc2439b451eba3d1c706ed625fed0a9b48da7d99810cd3d9ff77",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/baseline_wave2__s_64a5393bdd2c.xlsx",
+      "source_sha256": "8d0cd580357ee597310dc7b7f018c73e7177d14d852a4ffafbad4d33605698b3",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 2760,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/baseline_wave3.xlsx",
+      "bytes": 654243,
+      "sha256": "cb890e04cf9db0d9a21b9321f59a8afea5be2bf4920b9deb9995e6d6e86eb19b",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/baseline_wave3__s_ecd37f37c38c.xlsx",
+      "source_sha256": "42a28347988712c19175ac64d13c3bb9dadf30e27f9e44b6eec7063354045305",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 5600,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/baseline_wave4.csv",
+      "bytes": 4786404,
+      "sha256": "171c31049f6adce5cad5e7fa11fb3e3c53af2d38419cabe119e65dda3ee840c2",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/baseline_wave4__s_62d353be2633.csv",
+      "source_sha256": "ab2c9e748253e86c0139c232c02d3318a382937a6a6cec99019d0cb7ff4f4904",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "source_hash_verified": true,
+        "rows": 22720,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/binary_signal_wave1.xlsx",
+      "bytes": 442041,
+      "sha256": "178d06cd2602700bd43ebfa7bdea47106210ff7b0d48d60fd341da1ba9164e54",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/binary_signal_wave1__s_eaf253469705.xlsx",
+      "source_sha256": "569fa8fe075dc5f08fcfaf1a20c53d3a09e5b601b3df8d44a85b6428e2c365aa",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 3560,
+        "columns": 80,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/binary_signal_wave2.xlsx",
+      "bytes": 979357,
+      "sha256": "8c2a33efc689eabc7bb7899b16d34c8f1cd71cb70b2670d96bb3095773e26e3d",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/binary_signal_wave2__s_26570095b3e3.xlsx",
+      "source_sha256": "68e2d421386b418e59ca5c494fa4100149c16ab6d4c6b1d95a8bf426e557b67a",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 8000,
+        "columns": 80,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/deterministic_outcome.xlsx",
+      "bytes": 916575,
+      "sha256": "b9a8439a987569d044601d6268e846cd7173d21e1f894fbf9db22d04dac864df",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/deterministic_outcome__s_71ee73b1e354.xlsx",
+      "source_sha256": "a26c8f05e9cb5373fe4a93c7cc17b7d686dd8930bd708148a2eceaabbed1e48e",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 8000,
+        "columns": 72,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/less_similar_wave1.xlsx",
+      "bytes": 289597,
+      "sha256": "7e9ffabc001c103d08b7ada90b86b8e0e2f033f87fd8647e91829a55aaa8a933",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/less_similar_wave1__s_60a7dd7a1d6d.xlsx",
+      "source_sha256": "63657d491959f5327c41ea5efaab843a53552448f44f4613ea8a8e11bf649dca",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 2400,
+        "columns": 72,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/less_similar_wave2.xlsx",
+      "bytes": 377431,
+      "sha256": "1c3ccebcf602c8ba66973280acb15553ffe1ea3bb6ba4086f975845adf02bda3",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/less_similar_wave2__s_e14b4771d71f.xlsx",
+      "source_sha256": "a995848e4b9ee61bd3f52e3cf3c1149f2c7b795842b54f00d8ed921c51fd716f",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "rows": 3200,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "data_rev_prob_new",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/marketret_q.dta",
+      "bytes": 49914,
+      "sha256": "7c8c1b2fac132d1819cfc5a3be813e3ed914d261a6816367072fbc6d1ed8bc75",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/marketret_q__s_b1dc7451f866.dta",
+      "source_sha256": "7c8c1b2fac132d1819cfc5a3be813e3ed914d261a6816367072fbc6d1ed8bc75",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/more_similar_wave1.xlsx",
+      "bytes": 420913,
+      "sha256": "05b3a5b11b5dbabc615eae0a5d2bb47c632df90f659f38c402ede547368279db",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/more_similar_wave1__s_45b3f2eb0889.xlsx",
+      "source_sha256": "612957eed72a02bd40c57cd35067bae6b6394caf112d6bd79757bed014fac9b3",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "rows": 3560,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "data_profitability",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/more_similar_wave2.xlsx",
+      "bytes": 384763,
+      "sha256": "588344a6f7c22aab8dd88be5640a47499c54e0f7c92a37ae5621c0b90905f69a",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/more_similar_wave2__s_0a28a7253ce4.xlsx",
+      "source_sha256": "54b959211fa36c9d5af8c14707b5a3d31c8a0a1954d98cf47ae4d1f887c64ef3",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "rows": 3200,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "data_profitability_new",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/more_similar_wave3.csv",
+      "bytes": 1076769,
+      "sha256": "3950ae46c9fb3a84f17474c48a79b6e74070424ae8cb7203e5dfae74ab334872",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/more_similar_wave3__s_8284b324bfb1.csv",
+      "source_sha256": "f2aaa82d5e51e10fb4f4701ca59772ae0e261578d3c103d840d074a692251831",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "source_hash_verified": true,
+        "rows": 5160,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/nudge.xlsx",
+      "bytes": 537932,
+      "sha256": "c88fb55b0beb5d42e2741d6b520fe03008c2dcf606a7101c4048fec85ad0ca98",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/nudge__s_abf14c32ae74.xlsx",
+      "source_sha256": "b6fa994ea61fe10d66bae9c6e132cd1abdf7138a7706cfd380b58dc9bcfed861",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp",
+          "player.payoff"
+        ],
+        "rows": 4800,
+        "columns": 73,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true,
+        "method": "Worksheet column removal and unused shared-string removal; retained value XML preserved",
+        "source_sheet": "Sheet1",
+        "source_hash_verified": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/timing_wave1.csv",
+      "bytes": 864449,
+      "sha256": "3928e0ce5ba33a391b0bab11fce6211ec4fb58ff731a89a54556429da7055fe0",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/timing_wave1__s_6e93a9779609.csv",
+      "source_sha256": "02c1dfcf0e64545a8a1697fb64660545eb86757e75902bb12aedc774dfb1944b",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "source_hash_verified": true,
+        "rows": 4800,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/timing_wave2.csv",
+      "bytes": 160091,
+      "sha256": "4479539b65e40ecedbf2ed8ac8a2a6b4af641d5a37359436ad4cc035b635b9aa",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/timing_wave2__s_87693193cb1e.csv",
+      "source_sha256": "9fcbe289fc3221f46182562d7430b7bc4a3a7795bf3962b0e50ea4000baff3d0",
+      "byte_preserved": false,
+      "transformation": {
+        "removed_columns": [
+          "participant.payoff",
+          "player.payoff",
+          "player.correct_infer",
+          "player.correct_extrapol",
+          "player.correct_comp"
+        ],
+        "source_hash_verified": true,
+        "rows": 800,
+        "columns": 74,
+        "row_count_preserved": true,
+        "format_preserved": true,
+        "retained_cell_values_preserved": true
+      },
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/ubs.txt",
+      "bytes": 3215247,
+      "sha256": "d4159b97af391785dc199f998806e909852b96af7a00bc5248a3abad939444a3",
+      "source_path": "paper_013_Inference_Forecast_Gap/02_Data/Raw/ubs__s_4679283a5bd2.txt",
+      "source_sha256": "d4159b97af391785dc199f998806e909852b96af7a00bc5248a3abad939444a3",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    }
+  ],
+  "total_uncompressed_bytes": 20295995,
+  "preparation": "Bundled observations.zip. Source extensions and retained cell values preserved. Backend answer columns isolated.",
+  "readiness": "input_bytes_verified_domain_and_runtime_review_pending",
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "6dc64274a724e7ef988eccfd163c730f73e7f0ce2382a7055025458be38716ae",
+      "bytes": 70996
+    }
+  ]
+}

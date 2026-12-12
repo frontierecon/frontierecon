@@ -1,0 +1,171 @@
+{
+  "version": "political-pressure-fed-original-format-v1",
+  "files": [
+    {
+      "path": "data/Data_macro/macro_data_construction.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Clean/macro_data_construction__s_de8e735dd405.xlsx",
+      "source_sha256": "10074cc1a9898897b261f465bb9ebceec9b3486140803cd65d091197d99a2886",
+      "member": "Data_macro/macro_data_construction.xlsx",
+      "role": "Clean",
+      "bytes": 664786,
+      "sha256": "10074cc1a9898897b261f465bb9ebceec9b3486140803cd65d091197d99a2886"
+    },
+    {
+      "path": "data/Data_macro/oil_data_spliced_construction.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Clean/oil_data_spliced_construction__s_2872f2e468e0.xlsx",
+      "source_sha256": "cfb6f4110b5a7acb7fb538af66b560f5be9ed8630b8929236f2ffce358d1d290",
+      "member": "Data_macro/oil_data_spliced_construction.xlsx",
+      "role": "Clean",
+      "bytes": 511339,
+      "sha256": "cfb6f4110b5a7acb7fb538af66b560f5be9ed8630b8929236f2ffce358d1d290"
+    },
+    {
+      "path": "data/Data_macro/unemployment_rate_data_construction.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Clean/unemployment_rate_data_construction__s_e182ed06f5f2.xlsx",
+      "source_sha256": "9017697c8d39948d9ef4487072d4273739ca2054f1fda6a1cf6a96fdf7c02622",
+      "member": "Data_macro/unemployment_rate_data_construction.xlsx",
+      "role": "Clean",
+      "bytes": 235487,
+      "sha256": "9017697c8d39948d9ef4487072d4273739ca2054f1fda6a1cf6a96fdf7c02622"
+    },
+    {
+      "path": "data/Data_calendars/data_calendars_full.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Raw/data_calendars_full__s_769e164248b2.xlsx",
+      "source_sha256": "102cfcda97eff1fb066bdd17b230d6e2ca1f8c46d564e3e3351eba442a350afa",
+      "member": "Data_calendars/data_calendars_full.xlsx",
+      "role": "Raw",
+      "bytes": 57973,
+      "sha256": "102cfcda97eff1fb066bdd17b230d6e2ca1f8c46d564e3e3351eba442a350afa"
+    },
+    {
+      "path": "data/Data_narrative/FOMC_Dissents_Data_Thornton-Wheelock.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/FOMC_Dissents_Data_Thornton-Wheelock__s_7efa37e29302.xlsx",
+      "source_sha256": "844c418d19768f36f120add5af770cee0e9f94507d2cd01ec35caa2a04aebbb2",
+      "member": "Data_narrative/FOMC_Dissents_Data_Thornton-Wheelock.xlsx",
+      "role": "Unclassified",
+      "bytes": 66672,
+      "sha256": "844c418d19768f36f120add5af770cee0e9f94507d2cd01ec35caa2a04aebbb2"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results/ProQuestDocuments-2024-08-12 - query1 - part 1 1000.xls",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/ProQuestDocuments-2024-08-12 - query1 - part 1 1000__s_c3e561ad54d1.xls",
+      "source_sha256": "29993a0dccae272badf497821c9a4f774864e950abd57113e140e0a1f46243dc",
+      "member": "Data_newspapers/ProQuest_query_results/ProQuestDocuments-2024-08-12 - query1 - part 1 1000.xls",
+      "role": "Unclassified",
+      "bytes": 1528320,
+      "sha256": "29993a0dccae272badf497821c9a4f774864e950abd57113e140e0a1f46243dc"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results/ProQuestDocuments-2024-08-12 - query1 - part 2 890.xls",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/ProQuestDocuments-2024-08-12 - query1 - part 2 890__s_df972fad5f36.xls",
+      "source_sha256": "9f22e7f0be51cb7f28a2a87e251bb20d6607bf929405faa32816dc7e4da37942",
+      "member": "Data_newspapers/ProQuest_query_results/ProQuestDocuments-2024-08-12 - query1 - part 2 890.xls",
+      "role": "Unclassified",
+      "bytes": 1269760,
+      "sha256": "9f22e7f0be51cb7f28a2a87e251bb20d6607bf929405faa32816dc7e4da37942"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results/ProQuestDocuments-2025-06-02 - query2.xls",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/ProQuestDocuments-2025-06-02 - query2__s_399246ef0aba.xls",
+      "source_sha256": "4539cd86481e6511f1f4cd32ec713a8b75ed66a6eac12e6d83d12660482b46ae",
+      "member": "Data_newspapers/ProQuest_query_results/ProQuestDocuments-2025-06-02 - query2.xls",
+      "role": "Unclassified",
+      "bytes": 757248,
+      "sha256": "4539cd86481e6511f1f4cd32ec713a8b75ed66a6eac12e6d83d12660482b46ae"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results/ProQuest_query1.txt",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/ProQuest_query1__s_b8a09225e0b7.txt",
+      "source_sha256": "965d73c6145a83f8f10edbb534cae4e78743b6b28a89d89579a17aed50ae7b04",
+      "member": "Data_newspapers/ProQuest_query_results/ProQuest_query1.txt",
+      "role": "Unclassified",
+      "bytes": 675,
+      "sha256": "965d73c6145a83f8f10edbb534cae4e78743b6b28a89d89579a17aed50ae7b04"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results/ProQuest_query2.txt",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/ProQuest_query2__s_d60493bb1edb.txt",
+      "source_sha256": "03164d286d9462cfc57e2b70faf48b63dca6e3c28285ef9c7358395e78498e72",
+      "member": "Data_newspapers/ProQuest_query_results/ProQuest_query2.txt",
+      "role": "Unclassified",
+      "bytes": 909,
+      "sha256": "03164d286d9462cfc57e2b70faf48b63dca6e3c28285ef9c7358395e78498e72"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results_normalization/ProQuest_query_for_all_articles.txt",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/ProQuest_query_for_all_articles__s_27fb081f30d5.txt",
+      "source_sha256": "92e5b775cc89850e955a719869fb6a4ab8fe04547976be6b69e48b8327935f6b",
+      "member": "Data_newspapers/ProQuest_query_results_normalization/ProQuest_query_for_all_articles.txt",
+      "role": "Unclassified",
+      "bytes": 359,
+      "sha256": "92e5b775cc89850e955a719869fb6a4ab8fe04547976be6b69e48b8327935f6b"
+    },
+    {
+      "path": "data/Table_D1/MP_shocks_prepared/RR_shocks_original.dta",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/RR_shocks_original__s_87ad2e5098ba.dta",
+      "source_sha256": "bc0de28cf1fd96915c9988688aeba6f204c965d598af448c8831e9b3b8e58d67",
+      "member": "Table_D1/MP_shocks_prepared/RR_shocks_original.dta",
+      "role": "Unclassified",
+      "bytes": 4267,
+      "sha256": "bc0de28cf1fd96915c9988688aeba6f204c965d598af448c8831e9b3b8e58d67"
+    },
+    {
+      "path": "data/Data_macro/RZDAT.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/RZDAT__s_e14c971858f8.xlsx",
+      "source_sha256": "b2d850872e566ebc6b95a1e057dac2226ef18b58d5a21548594f5ba86c8c6120",
+      "member": "Data_macro/RZDAT.xlsx",
+      "role": "Unclassified",
+      "bytes": 184891,
+      "sha256": "b2d850872e566ebc6b95a1e057dac2226ef18b58d5a21548594f5ba86c8c6120"
+    },
+    {
+      "path": "data/Data_narrative/RomerandRomerDataAppendix.xls",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/RomerandRomerDataAppendix__s_d3310d7253eb.xls",
+      "source_sha256": "1eadb556ee14e2c12ec1501fe494fd294927fc6bca3c9ccbf472b14188e2984f",
+      "member": "Data_narrative/RomerandRomerDataAppendix.xls",
+      "role": "Unclassified",
+      "bytes": 176640,
+      "sha256": "1eadb556ee14e2c12ec1501fe494fd294927fc6bca3c9ccbf472b14188e2984f"
+    },
+    {
+      "path": "data/Data_surveys/data_LP_Livingston.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/data_LP_Livingston__s_f0413219c457.xlsx",
+      "source_sha256": "35ab1f4c96b7dbb39e876dda43c3b5cc6d690cfa101fe42ccbc709c452ff6c95",
+      "member": "Data_surveys/data_LP_Livingston.xlsx",
+      "role": "Unclassified",
+      "bytes": 57527,
+      "sha256": "35ab1f4c96b7dbb39e876dda43c3b5cc6d690cfa101fe42ccbc709c452ff6c95"
+    },
+    {
+      "path": "data/Data_newspapers/ProQuest_query_results_normalization/normalize_counts.dta",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/normalize_counts__s_735a5ec8f343.dta",
+      "source_sha256": "7f4d94462c2d4e61d26f006aeadaf2dd5d56eca09662b48d834da346e035fe6b",
+      "member": "Data_newspapers/ProQuest_query_results_normalization/normalize_counts.dta",
+      "role": "Unclassified",
+      "bytes": 2399,
+      "sha256": "7f4d94462c2d4e61d26f006aeadaf2dd5d56eca09662b48d834da346e035fe6b"
+    },
+    {
+      "path": "data/Figure_E1/polling_data_for_plot.xlsx",
+      "source_path": "paper_031_Political_Pressure_Fed/02_Data/Unclassified/polling_data_for_plot__s_d6bdceeeac61.xlsx",
+      "source_sha256": "c05e592c304f006d0b6310a2e7b7d98067ab2a323f52ba44364880bf56c12b7b",
+      "member": "Figure_E1/polling_data_for_plot.xlsx",
+      "role": "Unclassified",
+      "bytes": 16789,
+      "sha256": "c05e592c304f006d0b6310a2e7b7d98067ab2a323f52ba44364880bf56c12b7b"
+    }
+  ],
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "HISTORICAL_BACKGROUND.md",
+      "sha256": "e528afe4e67ead5c3be77c7780b0bc417ec7eb352b26c1357b592e6280049140",
+      "bytes": 1597
+    },
+    {
+      "path": "data_dictionary.json",
+      "sha256": "dddd2d60ad4b8632a5c082998f1b099bdb2b06aacf4fc3d689bddd5933b6f57b",
+      "bytes": 5036
+    }
+  ]
+}

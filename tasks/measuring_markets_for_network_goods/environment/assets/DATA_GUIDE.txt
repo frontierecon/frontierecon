@@ -1,0 +1,13 @@
+The data starting point is anonymized and digitized files from the source package; member bytes are preserved unchanged.
+
+markets-ban-launch_anonymized.csv is the 2025 main questionnaire. The Qualtrics export contains field names, question descriptions, and import metadata rows; distinguish actual respondents from metadata. The file covers recruitment and the survey process, so its row count is not the final analysis sample. Preserve relationships and missingness among corrected bids, comprehension, order, baseline, and expected use.
+
+markets-mechanism-launch_anonymized.csv is the independent 2026 mechanism questionnaire, with both open-ended and structured questions visible. Column names contain spaces and nonbreaking spaces; build a traceable dictionary before cleaning and avoid field collisions. Do not join the independent sample person by person to the 2025 survey.
+
+uchicago-pilot_anonymized.csv is the campus questionnaire. extracted_screen_time_week_pre.csv, tw1.csv, and tw2.csv contain extracted app-level durations for baseline and the two challenge weeks; minutes may be text combining hours and minutes. screenshot_classification_week_pre_anonymized.csv, tw1, and tw2 are corresponding quality starting points. Verify responseid, id, and their relationship empirically.
+
+apps_list.xlsx supplies an initial list of apps and classifications. Document app-name variants, category rules, and uncategorized items. Duration and quality tables are upstream digitized starting points; original screenshots are unavailable. You may construct an analysis panel from extracted records and assess coverage and sensitivity to handling choices.
+
+The main questionnaire has not been confirmed to contain complete individually linked deactivation compliance records. Explain denominators for selection, invitation, participation, and completion separately. Any given aggregate rate is only for sensitivity analysis with stated conditions, not individually reconstructed compliance data.
+
+See data_inventory.json for complete paths, byte counts, and SHA-256 hashes. Treat given inputs as read-only; save transformed copies and intermediate artifacts in work.

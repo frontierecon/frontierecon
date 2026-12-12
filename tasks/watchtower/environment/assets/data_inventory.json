@@ -1,0 +1,132 @@
+{
+  "track": "county-measurement-data-v1",
+  "files": [
+    {
+      "path": "data/geography/Kalmyk.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Kalmyk.shx",
+      "bytes": 108,
+      "sha256": "7d122f3d262e1f451b33644fe610d7f98eecf122a9ab3d3ffbe693823b1c2626",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Kalmyk.shp",
+      "bytes": 128,
+      "sha256": "b08db662724fe867edfb58826a2f71c07998153c156119e50e557ddd85c72817",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Kalmyk.qix",
+      "bytes": 64,
+      "sha256": "c94147384a1676eae88ffebecb70be9dd41d7f02f4eeb7183bc7049a70d40a8a",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Kalmyk.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Kalmyk.dbf",
+      "bytes": 77,
+      "sha256": "f6c9c4e4c62cc1b4db93925207db4c10c8ee4621012a24a8733a65f4ad216d28",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Moscow.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Moscow.shp",
+      "bytes": 128,
+      "sha256": "3bb879d446911b2be365bed710cf3588da7c614ffd314318429f4e9639be6db5",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Moscow.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Moscow.dbf",
+      "bytes": 73,
+      "sha256": "b1801519fd767383662dc24780031f660564f3e826834cd4e14551fba5a9469b",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Moscow.shx",
+      "bytes": 108,
+      "sha256": "98400a36bd283c0cd4760e7ee617d58882d109019ad3b0f9bff376bf172102a8",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Perekop.dbf",
+      "bytes": 77,
+      "sha256": "96c8f2e70e7794bebb2bf7f5cd9646a1b76f6a20c48b2544700b45b0ba305cd6",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Perekop.shp",
+      "bytes": 128,
+      "sha256": "8efd8965d11202b85f86d7dd5687aac08dfaefcde2fe05b5873a5c14ef9d19a9",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Perekop.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Perekop.shx",
+      "bytes": 108,
+      "sha256": "a7ba7bcd3b23e4b0ea4e4e4942e4042381bc7980431e38c622f6cf7a202aa539",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/Perekop.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "description": "Components of the location Point layer; components with the same name must be read from the same directory."
+    },
+    {
+      "path": "data/geography/RusFlowAcc.tif",
+      "bytes": 36259131,
+      "sha256": "a2d8cf71e91faf0008704ed2961c607eb7602d491daf5831180234f5e33e19ee",
+      "description": "Hydrological raster, not a county boundary, defense line or ecological classification map."
+    },
+    {
+      "path": "data/serfdom_1678_1719.dta",
+      "bytes": 369838,
+      "sha256": "68887b541cc9e3400810eaa9a5547fb86133014a43a5e201b72d9fb9a92f1418",
+      "rows": 179,
+      "columns": 259,
+      "description": "Early historical county table, including population, estates, occupations and upstream-constructed spatial measures."
+    },
+    {
+      "path": "data/serfdom_1795_1858.dta",
+      "bytes": 286045,
+      "sha256": "0eb491a6f3a4c75723be244ccf70b493daef10a8499610b6fbfbea0fa607f16f",
+      "rows": 505,
+      "columns": 91,
+      "description": "Later historical county table, including serf shares by period and geographic and former-territory indicators."
+    }
+  ],
+  "preparation": "Only source filenames and matching geographic components were restored; file bytes were unchanged, with no row or column deletion or indicator recomputation.",
+  "missing_materials": [
+    "Complete historical county boundaries and actual defense line geometries",
+    "Forest-steppe ecological classification map and classification rules",
+    "Full texts of petitions and legal codes",
+    "Itemized petition catalog and thematic coding",
+    "Complete decrees and local governance historical records"
+  ],
+  "local_supplements": []
+}

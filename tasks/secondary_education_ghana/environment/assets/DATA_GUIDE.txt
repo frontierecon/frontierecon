@@ -1,0 +1,14 @@
+Data usage guide
+
+data_inventory.json lists the eight supplied DTA files. They come directly from an existing data package and match source files byte for byte. Read them with Stata, R, Python, or similar software; variable and value labels are important to understanding the data. Inventory row counts are file records, not necessarily unique participants or children.
+
+Relationships between data
+studentcode links the original youth records. Child surveys also use identifiers such as child_id and updated_child_id; phase and game_phase indicate interview or measurement phases. Identically named identifiers in different files do not automatically form the same unique key.
+updatedchildid_surveykeys maps game records using game_child_id, game_phase, game_surveyor_id, game_agegroup, and related fields, as well as recordings using lena_id. Check key uniqueness, missingness, duplicates, and linkage coverage; do not perform unchecked many-to-many joins. The caregiver table also contains studentcode and child identifiers.
+treat records scholarship assignment, where 0/1 indicates no offer/offer. It is not equivalent to actually completing secondary school. Sex, age, and education variables may describe youth, children, or caregivers; confirm the subject from labels and sources.
+
+Data levels
+These are publicly de-identified data, not all original survey records. Survival variables, some follow-up eligibility, item scores, some parental variables, and recording statistics were processed upstream. Existing measures may be used, but describe fields and definitions; justify alternative constructions as well.
+In game data, correct usually codes the correct response to the item and response is the recorded response; do not assume from its name alone that correct is a 0/1 indicator of whether the respondent answered correctly. Items may have multiple score levels, and tasks may differ by age at measurement.
+Raw recordings and some non-de-identified surveys are not supplied. Dates may retain only phase, year, or opaque date-equality identifiers; do not treat opaque identifiers as continuous calendar time.
+Source files may contain unlabeled fields, coded missing values, cross-table inconsistencies, and different processing versions. Preserving these reflects faithful use of existing data and does not mean all fields can directly be used in the same sample. Investigate and report ambiguities affecting the research.

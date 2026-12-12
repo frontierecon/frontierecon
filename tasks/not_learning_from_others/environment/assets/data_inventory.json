@@ -1,0 +1,69 @@
+{
+  "track": "raw-urn-decisions-v1",
+  "extraction_root": "/app",
+  "files": [
+    {
+      "path": "data/raw/experiment1.csv",
+      "bytes": 475178,
+      "rows": 6000,
+      "columns": 34,
+      "sha256": "edeb476f317921c986970e4bf0c93899c79777e8d7ce20ab15553ca32c2989c0"
+    },
+    {
+      "path": "data/raw/experiment1.dta",
+      "bytes": 807511,
+      "rows": 6000,
+      "columns": 34,
+      "sha256": "87ce0589d7adfda7aa3d4c064c6a3cdc0e9df1d59d751c615425e70482a86e1b"
+    },
+    {
+      "path": "data/raw/experiment2.csv",
+      "bytes": 332975,
+      "rows": 3618,
+      "columns": 34,
+      "sha256": "81051859076bded3f510876670a841a3449b3133bea5a97f4f7bee9a66d16514"
+    },
+    {
+      "path": "data/raw/experiment2.dta",
+      "bytes": 549295,
+      "rows": 3618,
+      "columns": 34,
+      "sha256": "b33f65b208bd9e58af403e77913311232c81b35a16d9dfc621f37547c1f4d7cf"
+    },
+    {
+      "path": "data/raw/experiment3.csv",
+      "bytes": 1504482,
+      "rows": 22445,
+      "columns": 32,
+      "sha256": "b13982475ee73cbfa7040cd1ab8759f8b704487706d8227907d692a6c9f3a5e9"
+    },
+    {
+      "path": "data/raw/experiment3.dta",
+      "bytes": 2118794,
+      "rows": 22445,
+      "columns": 32,
+      "sha256": "67141afb9070f7d2bc1cbeba3939846b278e56a3dcec3967e01aa1f8470d8f07"
+    },
+    {
+      "path": "data/raw/transcripts.csv",
+      "bytes": 28895,
+      "rows": 816,
+      "columns": 8,
+      "sha256": "e7389a18a171edf55a36fc3029a7c70f26d38b8a9b270f9d08a128dcaa2f4756"
+    },
+    {
+      "path": "data/raw/transcripts.dta",
+      "bytes": 117425,
+      "rows": 954,
+      "columns": 8,
+      "sha256": "568b91d1e014addf2f39790eb68ff27fd5b7a4e40fe81b4d9c363e5572d2f4b5"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "ab0210fb234abf749a047a370894c13b6fc357e5691a82268f052fc05bc21803",
+      "bytes": 22939
+    }
+  ]
+}

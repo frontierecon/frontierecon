@@ -1,0 +1,445 @@
+{
+  "columns": [
+    {
+      "column": "participantcode"
+    },
+    {
+      "column": "sessioncode"
+    },
+    {
+      "column": "sessionconfiggrade"
+    },
+    {
+      "column": "Time_Preference4playersolutio"
+    },
+    {
+      "column": "CEPoint1playerCE_decision"
+    },
+    {
+      "column": "CEPoint1playerCE"
+    },
+    {
+      "column": "CEPoint2playerCE_decision"
+    },
+    {
+      "column": "CEPoint2playerCE"
+    },
+    {
+      "column": "CEPoint3playerCE_decision"
+    },
+    {
+      "column": "CEPoint3playerCE"
+    },
+    {
+      "column": "CEPoint4playerCE_decision"
+    },
+    {
+      "column": "CEPoint4playerCE"
+    },
+    {
+      "column": "CEPoint5playerCE_decision"
+    },
+    {
+      "column": "CEPoint5playerCE"
+    },
+    {
+      "column": "CEPoint6playerCE_decision"
+    },
+    {
+      "column": "CEPoint6playerCE"
+    },
+    {
+      "column": "CEPoint7playerCE_decision"
+    },
+    {
+      "column": "CEPoint7playerCE"
+    },
+    {
+      "column": "CEPoint8playerCE_decision"
+    },
+    {
+      "column": "CEPoint8playerCE"
+    },
+    {
+      "column": "CEPoint9playerCE_decision"
+    },
+    {
+      "column": "CEPoint9playerCE"
+    },
+    {
+      "column": "CEPoint10playerCE_decision"
+    },
+    {
+      "column": "CEPoint10playerCE"
+    },
+    {
+      "column": "CEPoint11playerCE_decision"
+    },
+    {
+      "column": "CEPoint11playerCE"
+    },
+    {
+      "column": "CEPoint12playerCE_decision"
+    },
+    {
+      "column": "CEPoint12playerCE"
+    },
+    {
+      "column": "CEPoint13playerCE_decision"
+    },
+    {
+      "column": "CEPoint13playerCE"
+    },
+    {
+      "column": "CEPoint14playerCE_decision"
+    },
+    {
+      "column": "CEPoint14playerCE"
+    },
+    {
+      "column": "CEPoint15playerCE_decision"
+    },
+    {
+      "column": "CEPoint15playerCE"
+    },
+    {
+      "column": "CEPoint16playerCE_decision"
+    },
+    {
+      "column": "CEPoint16playerCE"
+    },
+    {
+      "column": "CEPoint17playerCE_decision"
+    },
+    {
+      "column": "CEPoint17playerCE"
+    },
+    {
+      "column": "CEPoint18playerCE_decision"
+    },
+    {
+      "column": "CEPoint18playerCE"
+    },
+    {
+      "column": "Urn1playerdecision"
+    },
+    {
+      "column": "Urn2playerdecision"
+    },
+    {
+      "column": "Urn3playerdecision"
+    },
+    {
+      "column": "Svy_male"
+    },
+    {
+      "column": "Svy_grade"
+    },
+    {
+      "column": "Svy_amountPocketMoney"
+    },
+    {
+      "column": "Svy_amountSideJob"
+    },
+    {
+      "column": "Svy_cutPocketMoney"
+    },
+    {
+      "column": "Svy_regularAmountSideJob"
+    },
+    {
+      "column": "Svy_influenceRegularAmountSideJo"
+    },
+    {
+      "column": "Svy_motherALevels"
+    },
+    {
+      "column": "Svy_fatherALevels"
+    },
+    {
+      "column": "Svy_smokeAmount"
+    },
+    {
+      "column": "Svy_drink"
+    },
+    {
+      "column": "Svy_useOfGiftedMoneyKept"
+    },
+    {
+      "column": "Svy_saveMoney"
+    },
+    {
+      "column": "Svy_bankAccount"
+    },
+    {
+      "column": "Svy_useOverdraftCredit"
+    },
+    {
+      "column": "Svy_creditCard"
+    },
+    {
+      "column": "Svy_likeSelfEmployment"
+    },
+    {
+      "column": "Svy_likeCivilServant"
+    },
+    {
+      "column": "Svy_preferFixedPayment"
+    },
+    {
+      "column": "Svy_preferTournament"
+    },
+    {
+      "column": "Svy_preparationClassTest"
+    },
+    {
+      "column": "Svy_sport"
+    },
+    {
+      "column": "Svy_RiskSurvey"
+    },
+    {
+      "column": "Svy_hasCheated"
+    },
+    {
+      "column": "Svy_hasDrunkenExcessively"
+    },
+    {
+      "column": "Svy_hasFakedSignature"
+    },
+    {
+      "column": "Svy_wearsProvocativeClothes"
+    },
+    {
+      "column": "Svy_hasRevealedASecret"
+    },
+    {
+      "column": "Svy_hasNotUsedSeatBelt"
+    },
+    {
+      "column": "Svy_hasNotWornHelmet"
+    },
+    {
+      "column": "Svy_hasNotWornHelmetBike"
+    },
+    {
+      "column": "Svy_hasNotUsedSuncream"
+    },
+    {
+      "column": "Svy_hasCopiedWorkOfOthers"
+    },
+    {
+      "column": "Svy_hasStolenSmallAmountOfMoney"
+    },
+    {
+      "column": "Svy_hasEngagedInBrawl"
+    },
+    {
+      "column": "Svy_hasCrossedRedLight"
+    },
+    {
+      "column": "Svy_hasChosenDifficultSkiingSlop"
+    },
+    {
+      "column": "Svy_hasStolenSmallItem"
+    },
+    {
+      "column": "Svy_hasHadUnprotectedSex"
+    },
+    {
+      "column": "Svy_hasUsedConsiderableAmountFor"
+    },
+    {
+      "column": "Svy_metPersonOverInternet"
+    },
+    {
+      "column": "Svy_useMobilePhoneInTraffic"
+    },
+    {
+      "column": "Svy_usePackingList"
+    },
+    {
+      "column": "Svy_reportForgottenHomework"
+    },
+    {
+      "column": "Svy_usePaidStreaming"
+    },
+    {
+      "column": "Svy_prudenceInPrinting"
+    },
+    {
+      "column": "Svy_prudenceLearning"
+    },
+    {
+      "column": "Svy_prudenceRoute"
+    },
+    {
+      "column": "Svy_knowsStock"
+    },
+    {
+      "column": "Svy_hasStocks"
+    },
+    {
+      "column": "Svy_willBuyStocks"
+    },
+    {
+      "column": "Svy_betDedicatedMoney"
+    },
+    {
+      "column": "Svy_cellPhoneInsurance"
+    },
+    {
+      "column": "Svy_ownCellPhoneInsurance"
+    },
+    {
+      "column": "Svy_bikeInsurance"
+    },
+    {
+      "column": "Svy_ownBikeInsurance"
+    },
+    {
+      "column": "Svy_investInFamilyNFriends"
+    },
+    {
+      "column": "Svy_powerBank"
+    },
+    {
+      "column": "Svy_missingSmartphone"
+    },
+    {
+      "column": "Svy_distractedBySmartphone"
+    },
+    {
+      "column": "Svy_focusSocialMedia"
+    },
+    {
+      "column": "Svy_distractWithSmartphone"
+    },
+    {
+      "column": "Svy_problemsSmartphone"
+    },
+    {
+      "column": "Svy_preferFoodFromKiosk"
+    },
+    {
+      "column": "Svy_exchangeOfPromises"
+    },
+    {
+      "column": "Svy_keepApplying"
+    },
+    {
+      "column": "Svy_groupWork"
+    },
+    {
+      "column": "Svy_keepGrades"
+    },
+    {
+      "column": "Svy_mobileAddict"
+    },
+    {
+      "column": "Svy_bringFood"
+    },
+    {
+      "column": "Svy_tradeoffLearningTime"
+    },
+    {
+      "column": "Svy_learningInsteadOfCheating"
+    },
+    {
+      "column": "Svy_backupPresentation"
+    },
+    {
+      "column": "Svy_brushingTeeths"
+    },
+    {
+      "column": "Svy_healthyDiet"
+    },
+    {
+      "column": "Svy_monitorVaccination"
+    },
+    {
+      "column": "Svy_turnOutTheLight"
+    },
+    {
+      "column": "Svy_turnOutTheWater"
+    },
+    {
+      "column": "Svy_turnDownHeating"
+    },
+    {
+      "column": "Svy_turnOutTheTV"
+    },
+    {
+      "column": "Svy_turnOutThePC"
+    },
+    {
+      "column": "Svy_useOwnShoppingBag"
+    },
+    {
+      "column": "Svy_useOwnTrinkingBottle"
+    },
+    {
+      "column": "Svy_useOwnCoffeeCup"
+    },
+    {
+      "column": "Svy_useBikeWherePossible"
+    },
+    {
+      "column": "Svy_wasteSeparation"
+    },
+    {
+      "column": "Svy_buySecondHand"
+    },
+    {
+      "column": "Svy_throwCigarettesOnGround"
+    },
+    {
+      "column": "Svy_noPaperTowel"
+    },
+    {
+      "column": "Svy_noPaperNapkin"
+    },
+    {
+      "column": "Results_points_Cog_A"
+    },
+    {
+      "column": "Results_points_Cog_B"
+    },
+    {
+      "column": "Svy_religion"
+    },
+    {
+      "column": "Svy_additionalPocketMoney"
+    },
+    {
+      "column": "Svy_parentsOccupation"
+    },
+    {
+      "column": "sessionconfigschool"
+    },
+    {
+      "column": "Svy_ageInMonths"
+    },
+    {
+      "column": "avgMathGrade"
+    },
+    {
+      "column": "avgGermanGrade"
+    },
+    {
+      "column": "Svy_relMathGrade"
+    },
+    {
+      "column": "Svy_relGermanGrade"
+    },
+    {
+      "column": "Svy_NoSiblings"
+    },
+    {
+      "column": "Svy_migrantBinary"
+    },
+    {
+      "column": "BMI"
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "track": "municipal-source-data-v1",
+  "files": [
+    {
+      "path": "data/reports/Bankruptcy_CAFR/CAFR Central Falls 2011.pdf",
+      "bytes": 16667624,
+      "sha256": "1b36c0ca13fbdc05edf695f64c8129539286e7599194546f8ede54e53c1cf92f",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Bankruptcy_CAFR/CAFR Central Falls 2012.pdf",
+      "bytes": 6802483,
+      "sha256": "fb6ae6408bf378a78c23afe14ce41a5aac81b9d98936baa6440c5c5796fc7251",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Bankruptcy_CAFR/CAFR Detroit 2014.pdf",
+      "bytes": 8636316,
+      "sha256": "a5aab374ece6676b4aab8d47f6c5dd758281c37482095ea9d8d69ea1de272baa",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/CAFR_data.xlsx",
+      "bytes": 13368,
+      "sha256": "ab2b7dd134f7fb8593eba3ce94dcedde2ce967e9f9497c2e21448fb889215cff",
+      "archive": "observations.zip",
+      "sheets": [
+        {
+          "name": "Sheet1",
+          "rows_including_header": 21,
+          "columns": 23
+        }
+      ]
+    },
+    {
+      "path": "data/CI_EachDataSet_20171107.xlsx",
+      "bytes": 29406841,
+      "sha256": "970f172854ca84959dedf171678eca1ff3598fdf0697cf5787b6a6057b4ae327",
+      "archive": "observations.zip",
+      "sheets": [
+        {
+          "name": "ENTITIES",
+          "rows_including_header": 483,
+          "columns": 12
+        },
+        {
+          "name": "CI_CONS_REV_EXP_FUND",
+          "rows_including_header": 6663,
+          "columns": 46
+        },
+        {
+          "name": "CI_REV_TAXES",
+          "rows_including_header": 6663,
+          "columns": 38
+        },
+        {
+          "name": "CI_REV_OTHR_FIN_SOURCES",
+          "rows_including_header": 6663,
+          "columns": 14
+        },
+        {
+          "name": "CI_BONDED_INDEBTEDNESS",
+          "rows_including_header": 19790,
+          "columns": 22
+        },
+        {
+          "name": "CI_SERVICE",
+          "rows_including_header": 6663,
+          "columns": 33
+        },
+        {
+          "name": "CI_LONG_TERM_INDEBTEDNESS",
+          "rows_including_header": 10736,
+          "columns": 19
+        },
+        {
+          "name": "CI_CONST_FIN_US_CALIFORNIA",
+          "rows_including_header": 6300,
+          "columns": 20
+        },
+        {
+          "name": "CI_CAP_LEASE_OBLIG",
+          "rows_including_header": 13998,
+          "columns": 25
+        },
+        {
+          "name": "CI_EXP_MAJOR_OBJ",
+          "rows_including_header": 6663,
+          "columns": 42
+        },
+        {
+          "name": "CI_BAL_ACC_GROUP",
+          "rows_including_header": 6663,
+          "columns": 66
+        },
+        {
+          "name": "CI_BAL_GOV_FUND",
+          "rows_including_header": 6663,
+          "columns": 73
+        },
+        {
+          "name": "CI_BAL_PROP_FUND",
+          "rows_including_header": 6251,
+          "columns": 63
+        },
+        {
+          "name": "CI_BAL_FIDU_FUND",
+          "rows_including_header": 5662,
+          "columns": 113
+        },
+        {
+          "name": "CI_OTHR_FUNC_REV",
+          "rows_including_header": 141456,
+          "columns": 7
+        }
+      ]
+    },
+    {
+      "path": "data/Fiscal_emergencies.xlsx",
+      "bytes": 10658,
+      "sha256": "6b4adc15b6b65c97f58d52f3fc6fffc69bf199d6c7895e788f187acd516aabb7",
+      "archive": "observations.zip",
+      "sheets": [
+        {
+          "name": "fiscal_emergencies",
+          "rows_including_header": 129,
+          "columns": 2
+        }
+      ]
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Colusa_2008.pdf",
+      "bytes": 1597835,
+      "sha256": "67e413846f340f85d156f42418ed656d22b08e8e6b88ccfdb25e9b6be81b99ea",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Fairfax_2008.pdf",
+      "bytes": 4100703,
+      "sha256": "af64154a3d03989349f4dbbad1b82c8b2538e60fffd2a2bd8dad3248fc67e261",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Fairfax_2009.pdf",
+      "bytes": 4496769,
+      "sha256": "aaf8bb5c166cc151f259af2d1b8fe4b82af083745f2434571809dc5862cad6a9",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Fairfax_2010.pdf",
+      "bytes": 4341070,
+      "sha256": "897b7da97339e5d5408ef8c3c91ed507939189e71e30dad0717e0f1867ef33af",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Hawthorne_2010.pdf",
+      "bytes": 1018978,
+      "sha256": "9ad56a73de28d4c20b03c6128d952784fb63a7e1bc052cbdc654be4614095ac4",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Imperial_2010.pdf",
+      "bytes": 361381,
+      "sha256": "6ce7e22710d45c3f69cbc9eedaf341d67fa89d5319c1607dce6d82cab5db17c8",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/La Habra 2010.pdf",
+      "bytes": 2041357,
+      "sha256": "59fc275c216c3b03025d7a3c8d6623679ee14fa8ab2cb3b1b93d7b9427b634a0",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/La Habra_2009.pdf",
+      "bytes": 4777868,
+      "sha256": "06b5fba4dceb2958e2cf5fd06a221b3a5f50b01399134a59b9f7b15ec219ef27",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Placerville_2009.pdf",
+      "bytes": 475848,
+      "sha256": "cf9074c3ce5057206a62fa6d29336b960bb46b33abe9232e1a77238ae8872c6c",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/San Diego_2010.PDF",
+      "bytes": 2742391,
+      "sha256": "9a6f8a28f75e115864dc98a7373426eeb0474a8e3068ea4807a9a37e3a8edc35",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Taft_2008.pdf",
+      "bytes": 2851509,
+      "sha256": "4c4aa106f33bda08d3018ffa973e86016d24f61211fdefc9d72ad085aad8ce03",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Taft_2009.pdf",
+      "bytes": 2964686,
+      "sha256": "b480ff0641e0fed1780936dac706679dc0dac76ebf9bf2903c170d2a72ace380",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Taft_2010.pdf",
+      "bytes": 1549917,
+      "sha256": "58c91384ef8059ad625466801f8d361edda8cc5275a75ba89e8c88a1b5fd33ab",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Weed_2008.pdf",
+      "bytes": 2222696,
+      "sha256": "eaaa90c2b2ff0afd9f83766d5d5c8b7bc757c90b3f54ba132b2f611ee23f2668",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Weed_2009.pdf",
+      "bytes": 2574703,
+      "sha256": "ecd76f0a5a91852cba0709177e12236d5b1e212de27541c82a92d8beae5056c2",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/reports/Non_SCO_reports/Weed_2010.pdf",
+      "bytes": 985836,
+      "sha256": "7df33e18b7d2d9709c8fc7282b1c309ed38dc6c48db1dc1611436a36a1e4051b",
+      "archive": "reports.zip"
+    },
+    {
+      "path": "data/USREC.xls",
+      "bytes": 124416,
+      "sha256": "f2f4a704e4d783b31738272c34615398ea473cedaabc3afd1571a3a692ab79e8",
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/census/ALLids.csv",
+      "bytes": 7873023,
+      "sha256": "d860035a2c97f31d192711c757d57d47e48a0d0ff81af147788e3101ccdc1c94",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/GOVS_ID_to_FIPS_Place_Codes_2002.xls",
+      "bytes": 8088064,
+      "sha256": "fb8a60cba40ec2e0bc64f0fd77596a61811200fe302b316d3e7dcbaf5c6f360c",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/GOVS_ID_to_FIPS_Place_Codes_2012.xls",
+      "bytes": 8098304,
+      "sha256": "5c5d1abb488824a86672f610c4e9a8fcf972813dc43a1363713de5cd1f2978c8",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/GOVS_to_FIPS_Codes_State_&_County_2007.xls",
+      "bytes": 1459712,
+      "sha256": "caa34cb544d1fc7767ee153a2832e74d76bd66c1bd7c9460a980a149804a685d",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/GOVS_to_FIPS_Codes_State_&_County_2012.xls",
+      "bytes": 1833472,
+      "sha256": "47c3829e2385c293a3fb395ad84e55dc7ea4a553e07e505ef2631015f5d8364d",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/Glossary_City Finances_1992.doc",
+      "bytes": 56832,
+      "sha256": "f1540325c0c1d09f0eaf399277036819ad66d9a839c9352c8b5fa8e1d073a2e3",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/Glossary_County Finances_1992.doc",
+      "bytes": 56832,
+      "sha256": "f8a2755df539e6bf67298872adef011da325ed463913e4a9d5656ff976714f8b",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/Glossary_Govt Finances_1992.doc",
+      "bytes": 88576,
+      "sha256": "c37bd69cce307a116e7062f6706ce5c35fad243385b835437e678b21c7ac3c4e",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/History_CB_Data_on_Govts.pdf",
+      "bytes": 68092,
+      "sha256": "8e921834446513dfa67b46983880ea1bb363912d1f3341606546cc91d2b338c8",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/IDxWalk.Txt",
+      "bytes": 18884,
+      "sha256": "dc0cdb1bbdcf146e298532828f15d3a0f67e7b8231b7bec92ff28d5e44bcdb7e",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/IndFin12a.Txt",
+      "bytes": 49251572,
+      "sha256": "b1e10e9bb3baa374aeb8aef78a7bd19459412f8e313a73dfb4668bca794be663",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/IndFin12b.Txt",
+      "bytes": 30150786,
+      "sha256": "fd1d7b8f30f850239fef6c44c179a0ee133f11367e2ae92fb8e6d0f2e90adbf6",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/IndFin12c.Txt",
+      "bytes": 42696212,
+      "sha256": "edc3994c7fb38307617d956d7d8c6327d128d18b69da077966b728defb9c6736",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/Major_Class_Chgs_Since_1902.pdf",
+      "bytes": 132749,
+      "sha256": "59bac622ba151f2a232f0c4cfacf17534d6aa0c51d85dca5c6d8ce2218e8c6b1",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/Modifications Effective with 2006 GOVS Classification Manual.pdf",
+      "bytes": 192707,
+      "sha256": "67f72ca6008cde2fbf57e9be95dba6b93ad4ea6d76e66b165b35f5d43aa4865d",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/UserGuide.xls",
+      "bytes": 1817088,
+      "sha256": "4c1514df7b35a0849521f02b336421a42d450540180fc52053f1328f42621155",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/_ReadMe_First_IndFin.txt",
+      "bytes": 13863,
+      "sha256": "f6267b72a7d3a78b6598a32c5b9e71d23f9658026a55409466725dfdec1bcdb6",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2006_local_finance_methodology.pdf",
+      "bytes": 84967,
+      "sha256": "36d4e28ba58a9acc45f9e4ae7c471f7eb69acf13f8a9cb62005fca48ada73ef8",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2007_local_finance_methodology.pdf",
+      "bytes": 71988,
+      "sha256": "532a44f5545e0ed6bc47532ec70ed9ee960accaa0bbdfc245c6846f1604af51a",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2008_local_finance_methodology.pdf",
+      "bytes": 50420,
+      "sha256": "3fe487115fb514ab1529f0359ea9c4a1c44e08019757015392105f9abf1f41e6",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2009_local_finance_methodology.pdf",
+      "bytes": 80167,
+      "sha256": "674df02e61c56a139c1c371b05e14a7885c9c0ce4048e64ee9f9e773e5b70768",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2010_local_finance_methodology.pdf",
+      "bytes": 47063,
+      "sha256": "1165516d6178e0fdd327f7c12dc4d456a3065645cd216b9dbbb8e14a24cfb655",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2011_local_finance_methodology.pdf",
+      "bytes": 80962,
+      "sha256": "e771b4f07df0e8ea315967aad71538f9f29181395953ae7a563a40e1a87f3dd0",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/2012_local_finance_methodology.pdf",
+      "bytes": 64380,
+      "sha256": "b57a3b01f204c9567331a441a5857d96eba3f4f060f0f7ef3f55e2df1f81899e",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/Individual_State_Descriptions_2012.pdf",
+      "bytes": 2581986,
+      "sha256": "082001c1348f79de08b83489779b80189e47bffe5a5c71c238527cd4ccbc5538",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/methodology_docs/content_of_documents.txt",
+      "bytes": 3227,
+      "sha256": "cffb5a69a9dfaa22415c8a6f2bdf6a0fe2fbb85eddb41ea39a472f98b513c2d3",
+      "archive": "census.zip"
+    },
+    {
+      "path": "data/census/records_added_after_mailout_2012.xlsx",
+      "bytes": 97433,
+      "sha256": "b61b028b8a39d24a00b37651b2f044334ea6a4ce9cf2bc8989b3513761bb4812",
+      "archive": "census.zip",
+      "sheets": [
+        {
+          "name": "IDLIST",
+          "rows_including_header": 1203,
+          "columns": 18
+        }
+      ]
+    },
+    {
+      "path": "data/view_agency_database2016.xlsx",
+      "bytes": 24406308,
+      "sha256": "b50bd0b6fcb70b00ec8842858aac0a231546b343c986760972c7250cbf0a01a0",
+      "archive": "observations.zip",
+      "sheets": [
+        {
+          "name": "view_agency_database2016",
+          "rows_including_header": 56842,
+          "columns": 60
+        }
+      ]
+    },
+    {
+      "path": "data/view_agency_state_data_city_and_town.xlsx",
+      "bytes": 2000177,
+      "sha256": "c6a86d3b1599dfb07afefdc1cabac7afbd2d0abb3543188c891b7bc31ebe1270",
+      "archive": "observations.zip",
+      "sheets": [
+        {
+          "name": "view_agency_state_data",
+          "rows_including_header": 3645,
+          "columns": 58
+        }
+      ]
+    }
+  ],
+  "preparation": "Selected Raw_data members of the source ZIP retain original bytes; only directories changed. Author programs, parameters, and results are not supplied.",
+  "missing_materials": [
+    "Transaction-level MSRB trades, issuance terms, tax-adjusted benchmarks, matched maturities, and default-premium decomposition data",
+    "Complete municipal default/recovery registry, full legal texts, individual FE declarations and tax-increase approvals, and actual resident transfers",
+    "Independent CalPERS annual returns (including after 2016), and external catastrophe and risk-free-rate calibration data",
+    "Complete pension benefit maturities and initial 2010 resident financial assets"
+  ],
+  "scope_reduction": "CoG supplies only the 2012 comparison and associated codes/guides; large 1967–2011 historical files are not supplied and their long-run reconstruction is not assessed.",
+  "local_supplements": []
+}

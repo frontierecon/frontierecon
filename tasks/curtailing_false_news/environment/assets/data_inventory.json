@@ -1,0 +1,36 @@
+{
+  "track": "wave1-survey-v1",
+  "files": [
+    {
+      "path": "data/DATA_FIRST_EXPERIMENT_SURVEY.csv",
+      "bytes": 12099607,
+      "sha256": "ad320af76d423addec4bce8d12c8b6469b4ddb0e7cbffee17cdd018b4b2942c3",
+      "archive": "observations.zip",
+      "rows_including_description": 10870,
+      "columns": 528,
+      "duplicate_header_groups": 88,
+      "delimiter": ";",
+      "description_rows": 1
+    },
+    {
+      "path": "data/Wave1.qsf",
+      "bytes": 507389,
+      "sha256": "ada17536d1c3d81a9fdc7c442b2a305485cb3cf9cd320107838b446f8d2a86fc",
+      "archive": "observations.zip",
+      "description": "Raw survey items, export labels, and branch definitions; not the paper or author analysis code."
+    },
+    {
+      "path": "data/WAVE_1.pdf",
+      "bytes": 7639683,
+      "sha256": "d614b33c67b9f31a885229c27112e45d17fd55922a226a10ec2ddbc4d589e485",
+      "archive": "observations.zip",
+      "description": "Actual first-wave questionnaire screens and incentive rules; not the paper appendix."
+    }
+  ],
+  "missing_materials": [
+    "External random invitation/sending logs and individual final Twitter retweet match records",
+    "Independent Pew calibration table and actual intervention data for long-term literacy training"
+  ],
+  "preparation": "Only original bytes of first-wave 2022 raw responses and measurement instruments are supplied. The CSV contains a description row and duplicate headers; check column positions against the QSF.",
+  "local_supplements": []
+}

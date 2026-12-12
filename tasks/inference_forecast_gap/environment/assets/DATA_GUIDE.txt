@@ -1,0 +1,31 @@
+Supplied observation files and field entry points
+
+Data are packaged in environment/data/observations.zip and extracted to /app/data at build time.
+Workbooks, CSV, DTA, and text retain their source formats. Experimental data exclude backend normative answers, author classifications, and bonus columns; all source rows and retained cells are preserved.
+Identify pairs in wide tables by participant, part, round, and DGP; comprehension records and actual responses are retained. The dictionary lists sheet names, original headers, row and column counts, and conversion records.
+
+data/CPI.xlsx  352,583 bytes
+data/Individual_CPI.xlsx  420,959 bytes
+data/Individual_PGDP.xlsx  576,194 bytes
+data/Individual_RGDP.xlsx  784,607 bytes
+data/Individual_UNEMP.xlsx  608,395 bytes
+data/PGDP.xlsx  270,176 bytes
+data/RGDP.xlsx  257,597 bytes
+data/UNEMP.xlsx  630,203 bytes
+data/baseline_wave1.xlsx  921,865 bytes
+data/baseline_wave2.xlsx  317,690 bytes
+data/baseline_wave3.xlsx  654,243 bytes
+data/baseline_wave4.csv  4,786,404 bytes
+data/binary_signal_wave1.xlsx  442,041 bytes
+data/binary_signal_wave2.xlsx  979,357 bytes
+data/deterministic_outcome.xlsx  916,575 bytes
+data/less_similar_wave1.xlsx  289,597 bytes
+data/less_similar_wave2.xlsx  377,431 bytes
+data/marketret_q.dta  49,914 bytes
+data/more_similar_wave1.xlsx  420,913 bytes
+data/more_similar_wave2.xlsx  384,763 bytes
+data/more_similar_wave3.csv  1,076,769 bytes
+data/nudge.xlsx  537,932 bytes
+data/timing_wave1.csv  864,449 bytes
+data/timing_wave2.csv  160,091 bytes
+data/ubs.txt  3,215,247 bytes

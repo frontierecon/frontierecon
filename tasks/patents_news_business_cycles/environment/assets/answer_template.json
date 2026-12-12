@@ -1,0 +1,795 @@
+{
+  "nodes": [
+    {
+      "id": "n001",
+      "type": "QUESTION",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n002",
+      "type": "HYPOTHESIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n003",
+      "type": "HYPOTHESIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n004",
+      "type": "ESTIMAND",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n005",
+      "type": "DESIGN",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n006",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n007",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n008",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n009",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n010",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n011",
+      "type": "DESIGN",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n012",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n013",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n014",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n015",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n016",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n017",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n018",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n019",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n020",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n021",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n022",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n023",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n024",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n025",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n026",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n027",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n028",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n029",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n030",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n031",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n032",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n033",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n034",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n035",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n036",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n037",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n038",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n039",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n040",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n041",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n042",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n043",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n044",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n045",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n046",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n047",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n048",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n049",
+      "type": "DIAGNOSTIC",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n050",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n051",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n052",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n053",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n054",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n055",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n056",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n057",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n058",
+      "type": "DATA",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n059",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n060",
+      "type": "ANALYSIS",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    },
+    {
+      "id": "n061",
+      "type": "CLAIM",
+      "title": "",
+      "content": "",
+      "status": "limited",
+      "evidence": [],
+      "uses_nodes": []
+    }
+  ],
+  "edges": [
+    [
+      "n001",
+      "n002"
+    ],
+    [
+      "n002",
+      "n003"
+    ],
+    [
+      "n003",
+      "n004"
+    ],
+    [
+      "n004",
+      "n005"
+    ],
+    [
+      "n005",
+      "n006"
+    ],
+    [
+      "n006",
+      "n007"
+    ],
+    [
+      "n007",
+      "n008"
+    ],
+    [
+      "n004",
+      "n009"
+    ],
+    [
+      "n009",
+      "n010"
+    ],
+    [
+      "n005",
+      "n011"
+    ],
+    [
+      "n011",
+      "n012"
+    ],
+    [
+      "n012",
+      "n013"
+    ],
+    [
+      "n013",
+      "n014"
+    ],
+    [
+      "n012",
+      "n015"
+    ],
+    [
+      "n015",
+      "n016"
+    ],
+    [
+      "n014",
+      "n017"
+    ],
+    [
+      "n017",
+      "n018"
+    ],
+    [
+      "n017",
+      "n019"
+    ],
+    [
+      "n016",
+      "n020"
+    ],
+    [
+      "n020",
+      "n021"
+    ],
+    [
+      "n021",
+      "n022"
+    ],
+    [
+      "n020",
+      "n023"
+    ],
+    [
+      "n020",
+      "n024"
+    ],
+    [
+      "n020",
+      "n025"
+    ],
+    [
+      "n014",
+      "n026"
+    ],
+    [
+      "n026",
+      "n027"
+    ],
+    [
+      "n016",
+      "n028"
+    ],
+    [
+      "n028",
+      "n029"
+    ],
+    [
+      "n007",
+      "n030"
+    ],
+    [
+      "n030",
+      "n031"
+    ],
+    [
+      "n030",
+      "n032"
+    ],
+    [
+      "n007",
+      "n033"
+    ],
+    [
+      "n033",
+      "n034"
+    ],
+    [
+      "n033",
+      "n035"
+    ],
+    [
+      "n009",
+      "n036"
+    ],
+    [
+      "n036",
+      "n037"
+    ],
+    [
+      "n036",
+      "n038"
+    ],
+    [
+      "n017",
+      "n039"
+    ],
+    [
+      "n007",
+      "n040"
+    ],
+    [
+      "n017",
+      "n041"
+    ],
+    [
+      "n020",
+      "n042"
+    ],
+    [
+      "n020",
+      "n043"
+    ],
+    [
+      "n004",
+      "n044"
+    ],
+    [
+      "n044",
+      "n045"
+    ],
+    [
+      "n045",
+      "n046"
+    ],
+    [
+      "n046",
+      "n047"
+    ],
+    [
+      "n047",
+      "n048"
+    ],
+    [
+      "n047",
+      "n049"
+    ],
+    [
+      "n009",
+      "n050"
+    ],
+    [
+      "n012",
+      "n051"
+    ],
+    [
+      "n051",
+      "n052"
+    ],
+    [
+      "n052",
+      "n053"
+    ],
+    [
+      "n012",
+      "n054"
+    ],
+    [
+      "n054",
+      "n055"
+    ],
+    [
+      "n054",
+      "n056"
+    ],
+    [
+      "n056",
+      "n057"
+    ],
+    [
+      "n012",
+      "n058"
+    ],
+    [
+      "n058",
+      "n059"
+    ],
+    [
+      "n059",
+      "n060"
+    ],
+    [
+      "n060",
+      "n061"
+    ]
+  ]
+}

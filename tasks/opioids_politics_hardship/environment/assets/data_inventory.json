@@ -1,0 +1,84 @@
+{
+  "task_id": "opioids_politics_hardship",
+  "files": [
+    {
+      "path": "data/cz_year.dta",
+      "bytes": 18246533,
+      "sha256": "3b9b66579ddcddaf4f1d20f5b978fd8801a0ef0244314875bac661e128047127",
+      "rows": 30478,
+      "columns": 102,
+      "description": "Author-harmonized commuting-zone annual outcomes, population, total supply, and historical controls",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/cw_cty_czone.dta",
+      "bytes": 26963,
+      "sha256": "936f1c763d08474b058014effab14ff54dffcf14c3e15c5c83b1a3388fc87c23",
+      "rows": 3141,
+      "columns": 2,
+      "description": "Published county FIPS to commuting-zone crosswalk",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/cw_czone_state.dta",
+      "bytes": 4315,
+      "sha256": "3a6ca4a6a1667bb9ef54ebd952650f243d04842f6bd4f2076933cd6ced507cd8",
+      "rows": 741,
+      "columns": 2,
+      "description": "Published commuting-zone to primary-state crosswalk",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/sdud.dta",
+      "bytes": 52911,
+      "sha256": "803e2f3222753b38dcaeb2596ed47edfbf02387360502cca416c02ce9980809d",
+      "rows": 408,
+      "columns": 12,
+      "description": "State-year early prescription supply, population, cancer counts, and Medicaid denominators",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/guber_czone_1973_2024.dta",
+      "bytes": 1503533,
+      "sha256": "d9a4d361084fce6df472f2777baef13a959769787e2093fc91b7567f29190555",
+      "rows": 43717,
+      "columns": 6,
+      "description": "Gubernatorial vote counts by commuting zone, state, and year",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/Marijuana_CZ.dta",
+      "bytes": 7455,
+      "sha256": "c047d3ba867daec4a2cca6f8d14d6a724859723316f7bd82bf1a71015a20975d",
+      "rows": 249,
+      "columns": 3,
+      "description": "Public commuting-zone marijuana referendum vote counts and results",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/cces.dta",
+      "bytes": 39635069,
+      "sha256": "0927555325dd9ebb7e7095b9ab797c4587ebbe6c208b1c79784d267d19ed910c",
+      "rows": 417045,
+      "columns": 17,
+      "description": "Public repeated-cross-section votes, demographics, geography, and weights",
+      "layer": "author_linked_source"
+    },
+    {
+      "path": "data/cces2020.dta",
+      "bytes": 8372959,
+      "sha256": "fe297da31e363e4f0682d651009a350301dd86b1237d47b5a7ee40d27ba1cdf2",
+      "rows": 61000,
+      "columns": 18,
+      "description": "Public social-attitude and media question excerpts retaining county and selection denominators",
+      "layer": "author_linked_source"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "73450b730a63c1d80203f05f069dd7137fa207f53cc4f39ab7d82e8137c54e78",
+      "bytes": 22688
+    }
+  ]
+}

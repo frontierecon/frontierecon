@@ -1,0 +1,80 @@
+{
+  "track": "chile-ui-2020-historical-firm-samples-v1",
+  "files": [
+    {
+      "path": "data/1perc/1_afiliados.csv",
+      "bytes": 20156264,
+      "rows": 530428,
+      "columns": 8,
+      "sha256": "8b4ca5345d10bb101d202bcd3982e32d9ae3d93fb5c3f3fd67f00335e23595f4",
+      "header": false,
+      "delimiter": ";",
+      "sample": "1perc"
+    },
+    {
+      "path": "data/1perc/2_cuentas.csv",
+      "bytes": 19625836,
+      "rows": 530428,
+      "columns": 8,
+      "sha256": "e12def52b60c9aabb15858030aa405b7b54696af7d75640de5719d139513ae5d",
+      "header": false,
+      "delimiter": ";",
+      "sample": "1perc"
+    },
+    {
+      "path": "data/1perc/3_rentas_imponibles.csv",
+      "bytes": 2904133370,
+      "rows": 52802425,
+      "columns": 11,
+      "sha256": "808a2859d539276e0f80083e58c516ea7e1697698fe73d4c25b70fb2ff691e2c",
+      "header": false,
+      "delimiter": ";",
+      "sample": "1perc"
+    },
+    {
+      "path": "data/3perc/1_afiliados.csv",
+      "bytes": 57638276,
+      "rows": 1516797,
+      "columns": 8,
+      "sha256": "b0adbf6ae64a9e72015a932890f595f3ed5fb79b6eb9145a9f44d3e530e9ef1e",
+      "header": false,
+      "delimiter": ";",
+      "sample": "3perc"
+    },
+    {
+      "path": "data/3perc/2_cuentas.csv",
+      "bytes": 56121489,
+      "rows": 1516797,
+      "columns": 8,
+      "sha256": "b74e64743aa797c42236fdbefd30fe178e20da06b276977c2e4b818941d7de8c",
+      "header": false,
+      "delimiter": ";",
+      "sample": "3perc"
+    },
+    {
+      "path": "data/3perc/3_rentas_imponibles.csv",
+      "bytes": 8186144995,
+      "rows": 148839000,
+      "columns": 11,
+      "sha256": "2b9f0c9c37c985665b68ce781fcf0228a1c9d3a95a6fffa4fad40365db5ed893",
+      "header": false,
+      "delimiter": ";",
+      "sample": "3perc"
+    }
+  ],
+  "total_uncompressed_bytes": 11243820230,
+  "preservation": "Only paths and filenames restored. CSV contents byte-preserved.",
+  "validation": "Full source SHA-256 and ZIP CRC, record counts and aggregate delimiter counts. Per-row schema is checked by the container import smoke.",
+  "local_supplements": [
+    {
+      "path": "DATA_MANUAL.pdf",
+      "sha256": "e5ae472f5cc3ab8a9886171109f37d7aa9fb1d2ce916452431e730187b62cbd0",
+      "bytes": 234693
+    },
+    {
+      "path": "data_dictionary.json",
+      "sha256": "1d450db4c860c29f6ed4839b3f204b298b93485a10568dc00514a2fc804908a3",
+      "bytes": 7529
+    }
+  ]
+}

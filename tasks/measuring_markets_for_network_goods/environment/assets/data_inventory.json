@@ -1,0 +1,95 @@
+{
+  "files": [
+    {
+      "path": "data/apps_list.xlsx",
+      "bytes": 49863,
+      "sha256": "9cfb27174d958a4a537c3350050735a116f08327c2b7d5ea9acbaf541e2aa048",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/apps_list__s_6a38e80131ea.xlsx",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/markets-ban-launch_anonymized.csv",
+      "bytes": 7616213,
+      "sha256": "31322f59fd18c9cf6d0a9ac91189d8437b8bd08dfeb292467ea32a14014cd117",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/markets-ban-launch_anonymized__s_601786335a8d.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/markets-mechanism-launch_anonymized.csv",
+      "bytes": 1219358,
+      "sha256": "a723d51674731976bb7ba0df9057aa1b962b4bd420a5903ac0d246030f21e02c",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/markets-mechanism-launch_anonymized__s_5fe0fc771f45.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/uchicago-pilot_anonymized.csv",
+      "bytes": 244426,
+      "sha256": "e562e15c2b8745856674f091f883efb853c37b0c356cc0f5b6a9cc256d3b8d95",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/uchicago-pilot_anonymized__s_e7e3052d10d0.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/extracted_screen_time_week_pre.csv",
+      "bytes": 160251,
+      "sha256": "5c2a4ad52e76660e261fe7598522513c7f555d079c15a34a0f6fbdbe3b8d3a98",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/extracted_screen_time_week_pre__s_50c8b6c0f512.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/extracted_screen_time_week_tw1.csv",
+      "bytes": 163433,
+      "sha256": "45d3cffcbc00c18b90d05c11e7bbf528245d2127032ee64b5d68f280667039a4",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/extracted_screen_time_week_tw1__s_f34ac4a94f4b.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/extracted_screen_time_week_tw2.csv",
+      "bytes": 160073,
+      "sha256": "ed92391d0aababaacbc01b4a65447acff53aaa2f7948e25ddaba9963449f395a",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/extracted_screen_time_week_tw2__s_c2457b6138a4.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/screenshot_classification_week_pre_anonymized.csv",
+      "bytes": 47094,
+      "sha256": "263cab4c51e915b8d3141626d9845bd1ee13880af976ffaec73597d406ecc102",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/screenshot_classification_week_pre_anonymized__s_f98a0a047f70.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/screenshot_classification_week_tw1_anonymized.csv",
+      "bytes": 47030,
+      "sha256": "a59808983d96af6abbc3dd42d07b6a51c156427082949841389df5a374813552",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/screenshot_classification_week_tw1_anonymized__s_3603207af216.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/screenshot_classification_week_tw2_anonymized.csv",
+      "bytes": 47016,
+      "sha256": "9fcbcc883747440ec3f1b94564064a1f2d4fb5a0c16781a095d8922f97f3ceb4",
+      "source_path": "paper_003_Measuring_Network_Markets/02_Data/Raw/screenshot_classification_week_tw2_anonymized__s_6b18c012f274.csv",
+      "byte_preserved": true,
+      "archive": "observations.zip"
+    }
+  ],
+  "total_uncompressed_bytes": 9754757,
+  "preparation": "Input member bytes are unchanged. File names are restored and duplicate byte-identical IPUMS copies are omitted.",
+  "readiness": "input_bytes_verified_domain_and_runtime_review_pending",
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "5e802c69c8a4c2df1d7eec4b8003753905a7940887130785616f85ecde285ad3",
+      "bytes": 67731
+    }
+  ]
+}

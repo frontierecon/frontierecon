@@ -1,0 +1,31 @@
+Data guide: California city finance and pension source data v1
+
+data/CI_EachDataSet_20171107.xlsx
+State Controller's Office city finance workbook. Fifteen sheets cover ENTITIES, revenues and expenditures, borrowing proceeds, bonds and long-term borrowing, service categories, and assets and liabilities. Rows and periods vary by sheet; sheets may be city-year or finer records, so do not join directly by row number. ENTITIES contains city identifiers. Check FiscalYear, EntityID, monetary units, and meanings of blanks, zero, and NA. Financing proceeds and recurring fiscal revenue cannot simply be combined.
+
+data/view_agency_database2016.xlsx
+PensionTracker actuarial-report measures, 56,841 records and 60 columns, covering various agencies and plans, not just cities. Plan and total rows may coexist; audit double counting.
+data/view_agency_state_data_city_and_town.xlsx
+The city/town subset of that source, 3,644 records and 58 columns, with assets, liabilities under different valuations, liability gaps, population, payroll, contributions, and benefits. It overlaps the full database and must not be stacked and summed with it. Agency IDs cannot be assumed identical to SCO city codes. Distinguish actuarial from market-valued liabilities, ratios from percentage points, and annual contributions from present value of lifetime benefits; do not directly add ratios. Not every city-year has complete fields.
+
+data/CAFR_data.xlsx
+Supplementary excerpts from city financial reports, 20 records and 23 columns. Includes city name, code, year, and financial and pension fields; not model estimates. Check which records supplement the main table when joining to avoid duplicating city-years. Fields can be cross-checked against reports in data/reports/Non_SCO_reports/; do not assume all blanks are zero.
+
+data/Fiscal_emergencies.xlsx
+Compiled fiscal emergency declaration records, 128 rows and two columns: year and city entity code. This is not a full city-year panel and lacks individual declaration texts, exact dates, tax-increase approvals, and actual transfers; multiple records do not mean multiple cities. Do not turn counts directly into incidence before joining the main sample. Source documentation states 2002–2018 coverage, but the file contains 2019 records; verify and state the window used.
+
+data/USREC.xls
+FRED recession indicator with source metadata and FRED Graph sheet; read and verify actual frequency, dates, values, and available window. It contains no annual fund returns.
+
+data/reports/Non_SCO_reports/: 16 city financial reports for checking missing records.
+data/reports/Bankruptcy_CAFR/: Central Falls 2011/2012 and Detroit 2014 financial reports for case checks. These are original city reports, not complete court decisions, legal texts, or bankruptcy registers; do not derive a complete default/recovery panel from them.
+
+data/census/: 2012 Census of Governments IndFin12a/b/c.Txt, code crosswalks, government directory, UserGuide, classification descriptions, historical data formats, and supporting materials. Read _ReadMe_First_IndFin.txt and the guide first; distinguish file structures, government levels, fiscal years, and revenue/liability definitions before comparable checks against SCO. Earlier IndFin observations are out of scope. Years in historical code files do not imply complete corresponding annual finance panels are supplied.
+
+Supplied files retain all bytes of corresponding Raw_data members in the source ZIP; only directories were changed, without recalculation. The Raw_data folder name does not prove every table is unprocessed: finance, pension, and declaration tables include upstream aggregation or excerpts. See data_inventory.json for the full file list, workbook dimensions, byte counts, and SHA-256.
+
+Missing boundaries: transaction-level MSRB trades, complete bond terms, tax-adjusted and maturity benchmarks, and default-risk-premium decomposition are unavailable; so are complete default/recovery records, full legal and declaration texts, and actual transfers. There is no independent CalPERS annual return series (including after 2016), complete benefit maturities, or initial resident financial assets. Individual financial reports may contain local fields, which after verification can support only explicitly covered measures. Do not claim to reconstruct complete series from existing materials or insert remembered author-program numbers.
+
+Estimate income and financial relationships using actual data. When external calibration is missing, clearly label assumptions, construct conditional model environments, and perform sensitivity analysis. Author estimated parameters, policy functions, and simulations are not supplied and are not raw observations. Unknown model parameters are themselves a research task; do not abandon feasible structural work because author answers are absent. For infeasible specific empirical goals provide a concrete audit, computable conditional expressions, and remaining missing evidence; assumed scenarios cannot be called historical results.
+
+Python includes Excel/PDF reading, statistics, and accelerated numerical tools. Read financial PDFs with pdftotext or pypdf and binary .doc guides with antiword. Licensed MATLAB and Stata are unavailable. Put processed copies in /app/work and preserve inputs.

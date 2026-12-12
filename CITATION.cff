@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the FrontierEcon paper and the studies and data used in your experiment."
+title: "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?"
+authors:
+  - family-names: Duan
+    given-names: Yi
+  - family-names: Zhang
+    given-names: Haoran
+  - family-names: Wang
+    given-names: Jingwen
+  - family-names: Guo
+    given-names: Fulin
+  - family-names: Su
+    given-names: Bing
+url: "https://arxiv.org/abs/2612.12909"
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2612.12909"
+    description: "FrontierEcon paper"

@@ -1,0 +1,62 @@
+{
+  "watchtower": {
+    "url": "https://zenodo.org/api/records/15801749/files/Watchtower%20Replication%20files.zip/content",
+    "bytes": 14084589,
+    "sha256": "c160721c05ea0fbcb717cdc9ff5c3edf6663a57e3a3f9edb81b91054703f1d95"
+  },
+  "public_employee_pensions_and_municipal_insolvency": {
+    "url": "https://zenodo.org/api/records/21540536/files/Replication_package_Myers.zip/content",
+    "bytes": 431097462,
+    "sha256": "a3d6af04b0ff6265c7eb934adb9e78dadd8fe89be05106def5dd355dcd64329a"
+  },
+  "measuring_markets_for_network_goods": {
+    "url": "https://zenodo.org/api/records/21419250/files/MS37335.zip/content",
+    "bytes": 2759009,
+    "sha256": "fed74f35582a5a7c59d05b956cc67d0c12de366faa34d0327294a2f12264742c"
+  },
+  "curtailing_false_news": {
+    "url": "https://zenodo.org/api/records/18432755/files/RP_MS_22524_RP_250.zip/content",
+    "bytes": 118018682,
+    "sha256": "4c743a33896af9f3c063a1aa0cc05380f6ea9a45469dc0a43727cca2f17d9ebd"
+  },
+  "inference_forecast_gap": {
+    "url": "https://zenodo.org/api/records/18928459/files/Replication%20Package.zip/content",
+    "bytes": 69311457,
+    "sha256": "c177fcc299a308dcf2bb746821d6136f2cd2dc084db001367bafccfeb0c6da29"
+  },
+  "gendered_learning_fertility": {
+    "url": "https://zenodo.org/api/records/18274236/files/Replication_Package_RESTUD.zip/content",
+    "bytes": 4917588,
+    "sha256": "e7945c63d3461b8284c02ef8a05cd2c8d319bd0f55c4b235b6a6c9326bcdc6cf"
+  },
+  "income_inequality_job_creation": {
+    "url": "https://zenodo.org/api/records/18611450/files/DDL_replication_kit_23mar2026.zip/content",
+    "bytes": 216560247,
+    "sha256": "0e5d9aeaaccb10a5011ae8e09c3c956cf0224ee8c1614bf2d2025314463e541f"
+  },
+  "narratives_macroeconomy": {
+    "url": "https://zenodo.org/api/records/15311300/files/narratives_replication.zip/content",
+    "bytes": 44242264,
+    "sha256": "88064ca96747255697e518f9ea6b4267b3c0a0a3271dd9c0deb679ea0c46e8e0"
+  },
+  "patents_news_business_cycles": {
+    "url": "https://zenodo.org/api/records/15298755/files/Miranda-Agrippino,%20Hacioglu-Hoke,%20Bluwstein_Replication%20Package_July2025.zip/content",
+    "bytes": 6601180,
+    "sha256": "9f5a7e03653114aeaadd0e27ba17962780f09877eca8125c55fc712eff0f1f05"
+  },
+  "paying_to_match": {
+    "url": "https://zenodo.org/api/records/19486751/files/ReplicationPackage.zip/content",
+    "bytes": 8341299,
+    "sha256": "5453792ead8bfa366ca7b457196f5a4051a7ad32694f837caa2fdbebada60b00"
+  },
+  "political_pressure_fed": {
+    "url": "https://zenodo.org/api/records/18166303/files/Replication%20package.zip/content",
+    "bytes": 13158008,
+    "sha256": "5e17c1d3382bd2944c8d17190d0ab2517980bc553168aa6bb2e7f3571227c795"
+  },
+  "retractions_complex_information": {
+    "url": "https://zenodo.org/api/records/15044955/files/Data%20Package.zip/content",
+    "bytes": 46697227,
+    "sha256": "2daaf605d6d66fd3256c66f50807848f4d7e3dc87bae67bbfb31c24e952b0bef"
+  }
+}

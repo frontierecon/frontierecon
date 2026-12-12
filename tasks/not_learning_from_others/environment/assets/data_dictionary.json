@@ -1,0 +1,668 @@
+{
+  "files": {
+    "data/raw/experiment1.csv": [
+      {
+        "name": "cpid"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "pos"
+      },
+      {
+        "name": "groupid"
+      },
+      {
+        "name": "redballs"
+      },
+      {
+        "name": "pid"
+      },
+      {
+        "name": "guess"
+      },
+      {
+        "name": "round_pos"
+      },
+      {
+        "name": "first_draws"
+      },
+      {
+        "name": "second_draws"
+      },
+      {
+        "name": "first_reddraws"
+      },
+      {
+        "name": "second_reddraws"
+      },
+      {
+        "name": "guess_mem"
+      },
+      {
+        "name": "draws_mem"
+      },
+      {
+        "name": "reddraws_mem"
+      },
+      {
+        "name": "avgearn_self"
+      },
+      {
+        "name": "same"
+      },
+      {
+        "name": "female"
+      },
+      {
+        "name": "age"
+      },
+      {
+        "name": "education"
+      },
+      {
+        "name": "total_balls_correct"
+      },
+      {
+        "name": "color_balls_correct"
+      },
+      {
+        "name": "less_4_red_correct"
+      },
+      {
+        "name": "more_16_red_correct"
+      },
+      {
+        "name": "red_decision_correct"
+      },
+      {
+        "name": "likelihood_red_correct"
+      },
+      {
+        "name": "draws_4_possible_correct"
+      },
+      {
+        "name": "draws_rounds_correct"
+      },
+      {
+        "name": "same_draws_correct"
+      },
+      {
+        "name": "learn_draws_correct"
+      },
+      {
+        "name": "tips_correct"
+      },
+      {
+        "name": "c1_pay_correct"
+      },
+      {
+        "name": "c2_pay_correct"
+      },
+      {
+        "name": "c3_pay_correct"
+      }
+    ],
+    "data/raw/experiment1.dta": [
+      {
+        "name": "cpid"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "pos"
+      },
+      {
+        "name": "groupid"
+      },
+      {
+        "name": "redballs"
+      },
+      {
+        "name": "pid"
+      },
+      {
+        "name": "guess"
+      },
+      {
+        "name": "round_pos"
+      },
+      {
+        "name": "first_draws"
+      },
+      {
+        "name": "second_draws"
+      },
+      {
+        "name": "first_reddraws"
+      },
+      {
+        "name": "second_reddraws"
+      },
+      {
+        "name": "guess_mem"
+      },
+      {
+        "name": "draws_mem"
+      },
+      {
+        "name": "reddraws_mem"
+      },
+      {
+        "name": "avgearn_self"
+      },
+      {
+        "name": "same"
+      },
+      {
+        "name": "female"
+      },
+      {
+        "name": "age"
+      },
+      {
+        "name": "education"
+      },
+      {
+        "name": "total_balls_correct"
+      },
+      {
+        "name": "color_balls_correct"
+      },
+      {
+        "name": "less_4_red_correct"
+      },
+      {
+        "name": "more_16_red_correct"
+      },
+      {
+        "name": "red_decision_correct"
+      },
+      {
+        "name": "likelihood_red_correct"
+      },
+      {
+        "name": "draws_4_possible_correct"
+      },
+      {
+        "name": "draws_rounds_correct"
+      },
+      {
+        "name": "same_draws_correct"
+      },
+      {
+        "name": "learn_draws_correct"
+      },
+      {
+        "name": "tips_correct"
+      },
+      {
+        "name": "c1_pay_correct"
+      },
+      {
+        "name": "c2_pay_correct"
+      },
+      {
+        "name": "c3_pay_correct"
+      }
+    ],
+    "data/raw/experiment2.csv": [
+      {
+        "name": "cpid"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "drew_first"
+      },
+      {
+        "name": "guesstype"
+      },
+      {
+        "name": "guess"
+      },
+      {
+        "name": "round_pos"
+      },
+      {
+        "name": "draws_mem"
+      },
+      {
+        "name": "reddraws_mem"
+      },
+      {
+        "name": "partner_draws_mem"
+      },
+      {
+        "name": "partner_reddraws_mem"
+      },
+      {
+        "name": "own_draws"
+      },
+      {
+        "name": "other_draws"
+      },
+      {
+        "name": "own_reddraws"
+      },
+      {
+        "name": "other_reddraws"
+      },
+      {
+        "name": "first_guess"
+      },
+      {
+        "name": "highstakes"
+      },
+      {
+        "name": "age"
+      },
+      {
+        "name": "education"
+      },
+      {
+        "name": "female"
+      },
+      {
+        "name": "total_balls_correct"
+      },
+      {
+        "name": "color_balls_correct"
+      },
+      {
+        "name": "less_4_red_correct"
+      },
+      {
+        "name": "more_16_red_correct"
+      },
+      {
+        "name": "red_decision_correct"
+      },
+      {
+        "name": "likelihood_red_correct"
+      },
+      {
+        "name": "draws_4_possible_correct"
+      },
+      {
+        "name": "draws_rounds_correct"
+      },
+      {
+        "name": "same_draws_correct"
+      },
+      {
+        "name": "learn_draws_correct"
+      },
+      {
+        "name": "tips_correct"
+      },
+      {
+        "name": "c1_pay_correct"
+      },
+      {
+        "name": "c2_pay_correct"
+      },
+      {
+        "name": "c3_pay_correct"
+      },
+      {
+        "name": "pid"
+      }
+    ],
+    "data/raw/experiment2.dta": [
+      {
+        "name": "cpid"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "drew_first"
+      },
+      {
+        "name": "guesstype"
+      },
+      {
+        "name": "guess"
+      },
+      {
+        "name": "round_pos"
+      },
+      {
+        "name": "draws_mem"
+      },
+      {
+        "name": "reddraws_mem"
+      },
+      {
+        "name": "partner_draws_mem"
+      },
+      {
+        "name": "partner_reddraws_mem"
+      },
+      {
+        "name": "own_draws"
+      },
+      {
+        "name": "other_draws"
+      },
+      {
+        "name": "own_reddraws"
+      },
+      {
+        "name": "other_reddraws"
+      },
+      {
+        "name": "first_guess"
+      },
+      {
+        "name": "highstakes"
+      },
+      {
+        "name": "age"
+      },
+      {
+        "name": "education"
+      },
+      {
+        "name": "female"
+      },
+      {
+        "name": "total_balls_correct"
+      },
+      {
+        "name": "color_balls_correct"
+      },
+      {
+        "name": "less_4_red_correct"
+      },
+      {
+        "name": "more_16_red_correct"
+      },
+      {
+        "name": "red_decision_correct"
+      },
+      {
+        "name": "likelihood_red_correct"
+      },
+      {
+        "name": "draws_4_possible_correct"
+      },
+      {
+        "name": "draws_rounds_correct"
+      },
+      {
+        "name": "same_draws_correct"
+      },
+      {
+        "name": "learn_draws_correct"
+      },
+      {
+        "name": "tips_correct"
+      },
+      {
+        "name": "c1_pay_correct"
+      },
+      {
+        "name": "c2_pay_correct"
+      },
+      {
+        "name": "c3_pay_correct"
+      },
+      {
+        "name": "pid"
+      }
+    ],
+    "data/raw/experiment3.csv": [
+      {
+        "name": "pid"
+      },
+      {
+        "name": "game"
+      },
+      {
+        "name": "id"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "first_guess"
+      },
+      {
+        "name": "final_guess"
+      },
+      {
+        "name": "trust_own_or_other_more"
+      },
+      {
+        "name": "education"
+      },
+      {
+        "name": "age"
+      },
+      {
+        "name": "own_first"
+      },
+      {
+        "name": "nonguessing_partner"
+      },
+      {
+        "name": "comp1_correct"
+      },
+      {
+        "name": "comp2_correct"
+      },
+      {
+        "name": "comp3_correct"
+      },
+      {
+        "name": "comp4_correct"
+      },
+      {
+        "name": "comp5_correct"
+      },
+      {
+        "name": "comp6_correct"
+      },
+      {
+        "name": "comp7_correct"
+      },
+      {
+        "name": "comp8_correct"
+      },
+      {
+        "name": "comp9_correct"
+      },
+      {
+        "name": "comp10_correct"
+      },
+      {
+        "name": "comp11_correct"
+      },
+      {
+        "name": "comp12_correct"
+      },
+      {
+        "name": "comp13_correct"
+      },
+      {
+        "name": "own_draws"
+      },
+      {
+        "name": "other_draws"
+      },
+      {
+        "name": "own_reddraws"
+      },
+      {
+        "name": "other_reddraws"
+      },
+      {
+        "name": "mem_own_right"
+      },
+      {
+        "name": "mem_other_right"
+      },
+      {
+        "name": "female"
+      },
+      {
+        "name": "highstakes"
+      }
+    ],
+    "data/raw/experiment3.dta": [
+      {
+        "name": "pid"
+      },
+      {
+        "name": "game"
+      },
+      {
+        "name": "id"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "first_guess"
+      },
+      {
+        "name": "final_guess"
+      },
+      {
+        "name": "trust_own_or_other_more"
+      },
+      {
+        "name": "education"
+      },
+      {
+        "name": "age"
+      },
+      {
+        "name": "own_first"
+      },
+      {
+        "name": "nonguessing_partner"
+      },
+      {
+        "name": "comp1_correct"
+      },
+      {
+        "name": "comp2_correct"
+      },
+      {
+        "name": "comp3_correct"
+      },
+      {
+        "name": "comp4_correct"
+      },
+      {
+        "name": "comp5_correct"
+      },
+      {
+        "name": "comp6_correct"
+      },
+      {
+        "name": "comp7_correct"
+      },
+      {
+        "name": "comp8_correct"
+      },
+      {
+        "name": "comp9_correct"
+      },
+      {
+        "name": "comp10_correct"
+      },
+      {
+        "name": "comp11_correct"
+      },
+      {
+        "name": "comp12_correct"
+      },
+      {
+        "name": "comp13_correct"
+      },
+      {
+        "name": "own_draws"
+      },
+      {
+        "name": "other_draws"
+      },
+      {
+        "name": "own_reddraws"
+      },
+      {
+        "name": "other_reddraws"
+      },
+      {
+        "name": "mem_own_right"
+      },
+      {
+        "name": "mem_other_right"
+      },
+      {
+        "name": "female"
+      },
+      {
+        "name": "highstakes"
+      }
+    ],
+    "data/raw/transcripts.csv": [
+      {
+        "name": "ppid"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "pair_gender"
+      },
+      {
+        "name": "anythingshared"
+      },
+      {
+        "name": "eithersharedguess"
+      },
+      {
+        "name": "eithershareddraws"
+      },
+      {
+        "name": "eithersharedcolor"
+      },
+      {
+        "name": "lengthdiscuss_sec"
+      }
+    ],
+    "data/raw/transcripts.dta": [
+      {
+        "name": "cpid"
+      },
+      {
+        "name": "round"
+      },
+      {
+        "name": "pair_gender"
+      },
+      {
+        "name": "anythingshared"
+      },
+      {
+        "name": "eithersharedguess"
+      },
+      {
+        "name": "eithershareddraws"
+      },
+      {
+        "name": "eithersharedcolor"
+      },
+      {
+        "name": "lengthdiscuss_sec"
+      }
+    ]
+  }
+}

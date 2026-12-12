@@ -1,0 +1,31 @@
+Inputs: paired household surveys and administrative records, Lusaka, Zambia.
+
+This directory supplies 15 source tables, not a final analysis dataset. No author programs, paper, appendix, regression tables or completed research tree are supplied. Read EXPERIMENT_PROTOCOL.txt and measurement_metadata.json (source variable labels, response value labels and original display formats). Labels may be truncated or inconsistent; validate actual coding and distributions.
+
+File families under /app/data/:
+- baseline_household.dta: 2014 individual baseline, two spouses per household; hhid household, resid person, spouse string. A shared household treatment field uses 1 wife MM, 2 husband MM, 3 control. Assignment was added after this survey; it is not a baseline response or outcome.
+- husband_children_roster.dta, wife_children_roster.dta: child records nested within parent's hhid/resid, not one observation per parent. No certified cross-parent child key; avoid summing duplicate reports as distinct births.
+- rerecruited.dta: abbreviated wife pre-intervention questions for additional households, with treatment. Full male baseline is absent for these couples.
+- invitation.dta: invitation and screening/status records; repeated hhid can occur. Invitations are not the final estimation roster.
+- intervention.dta: individual attendance, curriculum, updated demographic and WTP measurements; hhid/resid, spouse, husband/wife and meeting/week/slot identifiers. Curriculum field I_meetingtype: 1 FP, 2 MM. MM includes the common FP section. Distinguish household assignment from realized attendance/curriculum.
+- meeting.dta: household meeting supplement; blocksize.dta: person-linked block size; supplementary.dta: person-linked administrative corrections/participation and education measurements; admin_form.dta: household age confirmation. Repeated records and unmatched keys require documented resolution.
+- endline_husband.dta and endline_wife.dta: follow-up with h_/w_ prefixes and string person identifiers. Person/spouse keys may have formatting or reconciliation issues; do not indiscriminately coerce all unmatched keys or discard them without accounting. Date display formats are in the dictionary.
+- classify_complications.csv: existing upstream classification of reported complications by hhid/spouse. It is a coded measurement, not a fitted effect or an independent validation dataset. Original narrative questions remain where supplied.
+- DHS_2013_data.csv and zambia_dhs_2013_2014_ideal_children_data.csv: seven-row external aggregate summaries, not survey microdata. Their percentages/cumulative series and denominators must be checked. No external couples microdata are supplied.
+
+Coding and measurement:
+- Read with pandas.read_stata(..., convert_categoricals=False) to audit numeric storage and dictionary categories; tagged Stata missing values need deliberate handling. Negative -888/-999 or other survey special codes are not real ages, amounts or times. Some dictionary special values reflect Stata tag storage. Blank, not asked, don't know and zero are different states.
+- Baseline risk-factor answers often use 1 spontaneous, 2 prompted, 3 no; endline counterparts often use 1 spontaneous, 2 prompted, 0 no. Preserve distinctions rather than applying one binary rule across waves. Age/parity vignette answer categories and stated recovery time are separate measures from named risk factors.
+- Risk ladders and own/spouse future fertility expectations are on 0–10 scales. Recovery and ideal spacing questions have month/year or string unit fields. Numeric raw dates may use source Stata formats; see dictionary and audit units before converting.
+- Self-reported preferences, beliefs about partner preferences and partner's own responses are different. The source records several distinct intention questions. Document any pretreatment proxy you construct, its respondent and coverage; these are survey answers, not directly observed structural parameters.
+- Communication includes both reporting having conveyed risk to partner and reporting partner conveyed it. Question direction and reporter matter. These are not measured knowledge transmission itself.
+- Current pregnancy at endline, births since an earlier date and likelihood of another child are distinct outcomes. Contraceptive use and consistent use have eligibility/skip rules; traditional use and modern use need separate direction choices.
+- Gifts have past-month incidence and monetary value; wife relationship measures include stored diagram IDs and categorical marriage/sex-life satisfaction. Original IOS diagrams and a certified ID-to-closeness ordering are not supplied: do not infer an ordered emotional-support score from Figure 1–7 labels alone. Categorical analysis or a scoped limitation is appropriate for this measurement. Baseline monetary labels use ZMW and endline labels use ZMK/kwacha; inputs do not establish a price base or conversion for real cross-wave values. Declare original units and any assumption; do not invent an exchange rate.
+- If constructing indices, declare components, reversals, standardization reference group (including gender), partial missingness and final estimation sample. A mixed gift/relationship index does not measure complete household resources or welfare.
+
+Field removal:
+endline_wife.dta omits w_fpcard_number (clinic card number).
+wife_children_roster.dta omits cld_deliverydriver and cld_deliverwhopaid (open-text identity-sensitive transport/payment descriptions).
+These two DTA files were re-encoded with other observed cells unchanged on numeric readback; tagged missing reasons are collapsed to NaN but original value-label dictionaries are retained. Other 13 files preserve source bytes under renamed filenames. No author-generated regression variables or analysis snapshots are included.
+
+Integrity/readability: python /app/check_environment.py. This does not estimate effects or validate research conclusions. Inventory lists actual source-table dimensions and SHA256, not asserted regression sample sizes.

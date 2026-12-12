@@ -1,0 +1,150 @@
+{
+  "track": "bank-source-data-v1",
+  "files": [
+    {
+      "path": "data/A939RX0Q048SBEA.xlsx",
+      "archive": "observations.zip",
+      "bytes": 11454,
+      "sha256": "22bae2e9f92bfec3fe01f4fa028b61a2865c572f52240a7a1bab85d0c69f2d39"
+    },
+    {
+      "path": "data/FDIC_ftdb_deposits_assets_failure.dta",
+      "archive": "observations.zip",
+      "bytes": 52605,
+      "sha256": "fcc60f3cedfdfed6fe62b3f91bca29c0d44ff9d8cba9bf19d489a234c6d4ae5b",
+      "rows": 3535,
+      "columns": 4
+    },
+    {
+      "path": "data/GFD_US_Yields.dta",
+      "archive": "observations.zip",
+      "bytes": 35773,
+      "sha256": "8ec77f307091c9e67060c9751bb8b8887df228a36473240dd536cac46825cc70",
+      "rows": 239,
+      "columns": 13
+    },
+    {
+      "path": "data/GFD_Yields.xlsx",
+      "archive": "observations.zip",
+      "bytes": 1233633,
+      "sha256": "7da9c370330c4640499745d0f8d42521768fe7f2d89d9e9ad1c1acf5b784c191"
+    },
+    {
+      "path": "data/JSTdatasetR6.dta",
+      "archive": "observations.zip",
+      "bytes": 1098335,
+      "sha256": "22805654ad9a0d6a4b98549153a296679278d1d71d08a214d09b6af7c96386cd",
+      "rows": 2718,
+      "columns": 59
+    },
+    {
+      "path": "data/US_CPI_GFD.csv",
+      "archive": "observations.zip",
+      "bytes": 54815,
+      "sha256": "843ac3b9bd472870d4964c10ebb7ef8e2e23ae63d8879a10a6cd56c1a9ed9410"
+    },
+    {
+      "path": "data/US_CPI_GFD_202504.csv",
+      "archive": "observations.zip",
+      "bytes": 66572,
+      "sha256": "ec8c5c7d8f59356227854bfa36480d2b56d09ed842349e8d5b662db10e0d5f29"
+    },
+    {
+      "path": "data/US_CPI_GFD_annual.dta",
+      "archive": "observations.zip",
+      "bytes": 11561,
+      "sha256": "186942597a8be198057db8d8aca0f19398822f4fbb63dd2e9e1b4b137f225ff1",
+      "rows": 236,
+      "columns": 4
+    },
+    {
+      "path": "data/all_bank_statistics.dta",
+      "archive": "observations.zip",
+      "bytes": 2646425,
+      "sha256": "f7b76905eca15c613fd71d4dba79ef5329551e42ddd50f40bb48e0404aef717c",
+      "rows": 3420,
+      "columns": 200
+    },
+    {
+      "path": "data/barro_ursua_macrodataset_1110.xls",
+      "archive": "observations.zip",
+      "bytes": 7516672,
+      "sha256": "cf526eb4b3e463ee393c3b038bc156f1c0acd6c8c78e87bf8fc4ccecb618f3ca"
+    },
+    {
+      "path": "data/call-reports-historical.dta",
+      "archive": "historical.zip",
+      "bytes": 232183862,
+      "sha256": "92a2a5950d77d06b4829c5a07c8ebaf6915731253d03a0b223cac644d97e9ce5",
+      "rows": 339850,
+      "columns": 97
+    },
+    {
+      "path": "data/call-reports-modern.dta",
+      "archive": "modern.zip",
+      "bytes": 343401549,
+      "sha256": "45fbbd35b13ce78c5340fe529fc7bbe1ecb4b170b3737e5b705751fc0274b1b1",
+      "rows": 2530565,
+      "columns": 33
+    },
+    {
+      "path": "data/eugene_white_book.xlsx",
+      "archive": "observations.zip",
+      "bytes": 13580,
+      "sha256": "0db434fdb7bd8ba209cb83a27866229de4634ef9516e5e0be9709f520b6f09fc"
+    },
+    {
+      "path": "data/fixed_dates.dta",
+      "archive": "observations.zip",
+      "bytes": 35655,
+      "sha256": "c74cfa028561215e30005023e554b60061ec1cb11e1b55663be35ed761e047d4",
+      "rows": 1691,
+      "columns": 2
+    },
+    {
+      "path": "data/jst_cpi_crisis.dta",
+      "archive": "observations.zip",
+      "bytes": 57358,
+      "sha256": "4508b07a1524cc999e595325166e2a3edfe9c0500e739d464ef6629fb74b7246",
+      "rows": 165,
+      "columns": 29
+    },
+    {
+      "path": "data/number_of_banks_FDIC.csv",
+      "archive": "observations.zip",
+      "bytes": 5905,
+      "sha256": "ee9afe2203903701c15ea9af87b14f8f9988041d7cacf735c552ccce8cd53e3a"
+    },
+    {
+      "path": "data/public-bank-data.dta",
+      "archive": "observations.zip",
+      "bytes": 560493,
+      "sha256": "4fbec263789f2709700fee1487a5cc8df1464ae9d004cf61c2bc959436bc6aa7",
+      "rows": 4107,
+      "columns": 15
+    },
+    {
+      "path": "data/receiverships_all.dta",
+      "archive": "observations.zip",
+      "bytes": 1833252,
+      "sha256": "6589411c3caa03d881624332be4a0af18345fd39973ca5048700e0c55c091cd4",
+      "rows": 2977,
+      "columns": 68
+    },
+    {
+      "path": "data/receiverships_panel.dta",
+      "archive": "observations.zip",
+      "bytes": 9234463,
+      "sha256": "e2e8addd218d29aa323d91ef2beea53cfeab05cc8ba9b95e132bf10f915b45de",
+      "rows": 15092,
+      "columns": 67
+    }
+  ],
+  "missing_materials": [
+    "Bank-level original OCC cause text, archive pages, and original cause coverage records",
+    "Actual bank deposit offer rates, Cox external study microdata, and depositor information/attention observations",
+    "Complete public availability/release calendar and continuous individual bank reports for 1936–1958"
+  ],
+  "preparation": "17 files byte-preserved; two receivership files preserve rows/remaining values and delete only author cause classification; no analysis results.",
+  "local_supplements": []
+}

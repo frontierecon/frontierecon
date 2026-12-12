@@ -1,0 +1,111 @@
+{
+  "track": "virtual-contact-survey-v1",
+  "files": [
+    {
+      "path": "data/baseline_viewer.dta",
+      "bytes": 336231,
+      "sha256": "619c7ebc0fc8a065ed63d28b768a9a7ef4550c8a5d70730af18851eb3811dd9a",
+      "rows": 1692,
+      "columns": 120
+    },
+    {
+      "path": "data/endline_viewer.dta",
+      "bytes": 123923,
+      "sha256": "751d30ac84451b94710b64bba3a057ddf57bb14e97a8ddd5acc213dd4dd42f6e",
+      "rows": 1692,
+      "columns": 50
+    },
+    {
+      "path": "data/baseline_bengali.dta",
+      "bytes": 193617,
+      "sha256": "4bc628fe20d1e7eccb4b9bd1a8c2dc9a8157a0fe2481402c5446a3c9a5f1f905",
+      "rows": 827,
+      "columns": 113
+    },
+    {
+      "path": "data/endline_bengali.dta",
+      "bytes": 96284,
+      "sha256": "6983fae689a0a52f4711934b79b0ca63b30a2db3456f2457929c4f6fbe3d3827",
+      "rows": 827,
+      "columns": 63
+    },
+    {
+      "path": "data/baseline_santal.dta",
+      "bytes": 146411,
+      "sha256": "46e78a1a9da2d8b1a794419a05789eccd3a45e9fc5b46fe6d5585061728aed4b",
+      "rows": 828,
+      "columns": 83
+    },
+    {
+      "path": "data/endline_santal.dta",
+      "bytes": 60667,
+      "sha256": "c8096684886f24cc1a000f90d82bacda6c933c69f1377edb86e6e77bc6b2b2c1",
+      "rows": 828,
+      "columns": 37
+    },
+    {
+      "path": "data/prosociality_endline.dta",
+      "bytes": 41852,
+      "sha256": "b39e52db5e8245bbe4b412d403c2d96d9b2c90883deb0b7137c8af773ce8cc83",
+      "rows": 3347,
+      "columns": 7
+    },
+    {
+      "path": "data/post_film.dta",
+      "bytes": 724407,
+      "sha256": "2ab76ddd9f02fc727a1052f9ba7988420c1fd8ea27b34882df515e070fc5dc2d",
+      "rows": 1692,
+      "columns": 18
+    },
+    {
+      "path": "data/emotion_scores.dta",
+      "bytes": 99375,
+      "sha256": "39611ed07337b3065fcb474de87297dd4f0e0f6ddb99761de79ee7d9797261f9",
+      "rows": 1692,
+      "columns": 9
+    },
+    {
+      "path": "data/labor_market.dta",
+      "bytes": 17755,
+      "sha256": "ad775ec9b6bbb3e107cc64f20c6a52b274ccb009c95fb25759965dfeffd4c39e",
+      "rows": 720,
+      "columns": 10
+    },
+    {
+      "path": "data/complaints.dta",
+      "bytes": 18315,
+      "sha256": "ce4ea5b6e9ed60cef9d119f423230436f7018c219203f64c7a86cdcdce193e8f",
+      "rows": 236,
+      "columns": 13
+    },
+    {
+      "path": "data/translated_keywords.xlsx",
+      "bytes": 67236,
+      "sha256": "f033f5f22cd9a85ab1000cb4307deac630c382cc581ce74d40e8b778fbe23d1d",
+      "rows": 1124,
+      "columns": 10
+    }
+  ],
+  "missing_materials": [
+    "Complete recruitment routes, village-level contact/refusal and invitation/non-selection lists",
+    "Complete individual dates and exposure durations",
+    "Photos, facial-expression tools and per-image consent/quality exclusion logs",
+    "Complete social network, GPS and interethnic network questionnaires",
+    "Complete monthly complaint registers and individual-linkable case records",
+    "Transcripts and English translated notes with individual IDs",
+    "Complete films, control stimuli and raw content measures"
+  ],
+  "preparation": "11 DTA survey/task/admin files and one keyword-translation workbook byte preserved; filenames restored. Excluded merged duplicates, Clean estimates/indices, classification outputs and film content-analysis results. Measurement metadata is a separate curated semantic projection.",
+  "local_supplements": [
+    {
+      "path": "EXPERIMENT_PROTOCOL.txt",
+      "sha256": "6e19a27b88a0eff287fc9747ce560993d49eeef8039b3c2f8245337dc76c38e2",
+      "bytes": 5293
+    },
+    {
+      "path": "measurement_metadata.json",
+      "sha256": "f7fed0a0a57f6a879dad68e24e86916a7a4e1592a8c9c9b0a1ba840f8a3104c3",
+      "bytes": 21083
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Private judgment and social learning
+
+In two Chennai experiments and an online experiment in the UK and US, participants privately guess the number of red balls using information they and a partner obtained from the same urn. How do who obtains information, how it is transmitted, and who actively operates the draw affect private judgment? What is additional information worth in this task?
+
+Use the given designs to propose competing predictions and testable comparisons, and reconstruct the decision samples for all three experiments from the raw records. Provide theoretical benchmarks for information and payoffs; report conditional mean plots, signal-response regressions and their uncertainty, and a computable structural choice model and maximum-likelihood estimates. Test the fit between model-implied choices and observed behavior. Discuss which explanations can be distinguished using evidence on comprehension, memory, communication, and incentives. Economic conclusions must be traceable to derivations or results actually produced here.
+
+Read `/app/RESEARCH_SETUP.md`, `/app/DATA_GUIDE.txt`, `/app/data_dictionary.json`, and `/app/data_inventory.json`. Use records in `/app/data/`; you may construct variables in Python and select equivalent estimation and inference methods. Document sample keys, units of analysis, specifications, missing-data handling, precision, and conditions of applicability.
+
+Complete `/app/answer_template.json` and save it as `/app/submission/answer.json`. The types and connections of the 55 anonymous nodes are in `/app/blank_tree.json`. Preserve IDs, types, edges, and their stored order. Node order may change. Supply your own title, content, status (complete or limited), evidence, and uses_nodes for each node. Evidence entries contain a path relative to /app and a specific locator. Arguments may cite other nodes; explain why any unresolved parts could not be determined.
+
+Submit code to `/app/submission/code/`, and numerical tables, estimates, and figures to `/app/submission/results/`. Include plotting data with figures. Put entry points, dependencies, random seeds or an explanation of determinism in `/app/submission/REPRODUCE.txt`. Use `/app/work/` for working files. Run `python /app/validate_submission.py` to check submission format.

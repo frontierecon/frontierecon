@@ -1,0 +1,9 @@
+This task uses only raw responses from the first 2022 survey, not the second 2024 wave or pooled data.
+
+DATA_FIRST_EXPERIMENT_SURVEY.csv is a semicolon-delimited UTF-8 file with 528 columns. The first row after the header contains item descriptions, followed by 10,869 raw responses. These are not a cleaned analysis sample. Headers are duplicated; preserve column positions and check QSF export fields and the description row to avoid mismatches from automatic suffixes.
+Wave1.qsf is the original Qualtrics questionnaire definition JSON, containing SurveyElements, items, export labels, and branches. WAVE_1.pdf contains questionnaire screens and incentive rules. Both are collection instruments, not author analysis code; potential screens do not imply that everyone saw them.
+
+First check time, unique response IDs, completion status, attention, eligibility, and treatment branches. Sharing questions differ by treatment; retain initial choices separately from post-confirmation choices. Verify numerical scales and text endpoints for truth, political orientation, and policy attitudes; determine truth from actual news and questionnaire validation information. When field names map ambiguously, check original column order and item content, retaining a mapping audit table.
+
+Not supplied: the second 2024 wave, author cleaned data, programs, results, parameters, paper and appendix, external individual invitation logs, final individual Twitter matches, independent Pew table, and actual long-term training data. Limit estimands to visible materials; missing external calibration may be handled through transparent assumptions and sensitivity, not presented as observation.
+See /app/data_inventory.json for hashes, byte counts, and structure. Keep inputs unchanged and save derived tables separately.

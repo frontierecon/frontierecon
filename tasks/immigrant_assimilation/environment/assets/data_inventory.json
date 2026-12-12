@@ -1,0 +1,145 @@
+{
+  "files": [
+    {
+      "path": "data/geography/cb_2018_us_state_500k.prj",
+      "bytes": 165,
+      "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/cb_2018_us_state_500k__s_04daae14d5ed.prj",
+      "source_sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/cb_2018_us_state_500k.dbf",
+      "bytes": 9058,
+      "sha256": "89eb50d0ae403c7d2efef682b4fb7e70842056935e5afd1e0e889d79f5ad4da8",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/cb_2018_us_state_500k__s_613c61dc717d.dbf",
+      "source_sha256": "89eb50d0ae403c7d2efef682b4fb7e70842056935e5afd1e0e889d79f5ad4da8",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/cb_2018_us_state_500k.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/cb_2018_us_state_500k__s_74263c011474.cpg",
+      "source_sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/cb_2018_us_state_500k.shp",
+      "bytes": 4721868,
+      "sha256": "910ca4d7d6490ce286800ac857fcd384e001b140bc59b5c2c363c065645209c7",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/cb_2018_us_state_500k__s_8a706fe9fc67.shp",
+      "source_sha256": "910ca4d7d6490ce286800ac857fcd384e001b140bc59b5c2c363c065645209c7",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/cb_2018_us_state_500k.shx",
+      "bytes": 548,
+      "sha256": "81917f840e9868d2eda20e38b3922a67f1c709112f7efe58402337d50e8afd5f",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/cb_2018_us_state_500k__s_a5a87d51b509.shx",
+      "source_sha256": "81917f840e9868d2eda20e38b3922a67f1c709112f7efe58402337d50e8afd5f",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/ipums_usa_1970_county_group_composition.xls",
+      "bytes": 462848,
+      "sha256": "f53729496bbea421a3b6e7a84b3b1751db828727838094ce98c20c65c1980261",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/ipums_usa_1970_county_group_composition__s_6d7a986bf8f0.xls",
+      "source_sha256": "f53729496bbea421a3b6e7a84b3b1751db828727838094ce98c20c65c1980261",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/mex_admbnda_adm0_govmex_20210618.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/mex_admbnda_adm0_govmex_20210618__s_285eabc6a722.prj",
+      "source_sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/mex_admbnda_adm0_govmex_20210618.CPG",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/mex_admbnda_adm0_govmex_20210618__s_476c740bf3d2.CPG",
+      "source_sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/mex_admbnda_adm0_govmex_20210618.dbf",
+      "bytes": 667,
+      "sha256": "18b6ed94eb0985d79a52e211d4fad1d1558c50750546be0b5967eae0ad80da62",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/mex_admbnda_adm0_govmex_20210618__s_58ddc683afcb.dbf",
+      "source_sha256": "18b6ed94eb0985d79a52e211d4fad1d1558c50750546be0b5967eae0ad80da62",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/mex_admbnda_adm0_govmex_20210618.shx",
+      "bytes": 108,
+      "sha256": "2cb1d6dc6d04d2dfe2b5274b4cadc7c47ea21b1b18b7ebc03f9ab9cdb67a1a3a",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/mex_admbnda_adm0_govmex_20210618__s_7734505311a8.shx",
+      "source_sha256": "2cb1d6dc6d04d2dfe2b5274b4cadc7c47ea21b1b18b7ebc03f9ab9cdb67a1a3a",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/geography/mex_admbnda_adm0_govmex_20210618.shp",
+      "bytes": 5891412,
+      "sha256": "b87f8374a6d32220a144ec6097bef5444eb1666075cd9b09e616a84783a985ef",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/mex_admbnda_adm0_govmex_20210618__s_94c9b69418c4.shp",
+      "source_sha256": "b87f8374a6d32220a144ec6097bef5444eb1666075cd9b09e616a84783a985ef",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/usa_00156.dat",
+      "bytes": 3181751430,
+      "sha256": "7823d0aa494c9dffd2b55c2197973f8ecad70fadbbb3f18a73b7b933d731291e",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/usa_00156__s_6e2a46c0ba2f.dat",
+      "source_sha256": "7823d0aa494c9dffd2b55c2197973f8ecad70fadbbb3f18a73b7b933d731291e",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/usa_00158.dat",
+      "bytes": 523008449,
+      "sha256": "c39a0e836571ee339433af852079a2622ad4d6521b96bd96338c572ad766d623",
+      "source_path": "paper_009_Competition_Immigrant_Assimilation/02_Data/Raw/usa_00158__s_721f1076004f.dat",
+      "source_sha256": "c39a0e836571ee339433af852079a2622ad4d6521b96bd96338c572ad766d623",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    }
+  ],
+  "total_uncompressed_bytes": 3715846708,
+  "preparation": "Restored source names and frozen member hashes. Experimental exports remove backend answers and payoffs, retain all source rows and record every transformation.",
+  "readiness": "input_bytes_verified_domain_and_runtime_review_pending",
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "66a328dcc0c54515e7636a91f44edff4c8197ae1cdce20cc9b36b2734e2a816a",
+      "bytes": 134965
+    }
+  ]
+}

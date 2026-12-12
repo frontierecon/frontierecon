@@ -1,0 +1,147 @@
+{
+  "track": "retrieval-consumption-smoothing-raw-v1",
+  "files": [
+    {
+      "path": "data/field_baseline.dta",
+      "bytes": 177918,
+      "sha256": "f3fb5cdf35502cf02878e23a383fe983bd0be882a9796bc73f4e421b52a43ea3",
+      "rows": 837,
+      "columns": 40
+    },
+    {
+      "path": "data/field_label.dta",
+      "bytes": 161588,
+      "sha256": "69408dfe07e3cdedf3ccda4b49440cf472e312f93e0d07a993b57caad451e8ac",
+      "rows": 826,
+      "columns": 50
+    },
+    {
+      "path": "data/field_nov.dta",
+      "bytes": 348980,
+      "sha256": "e0e1ca0ee5408fc56ec864e52a57b63194825703da601ac25d78e302635fde48",
+      "rows": 831,
+      "columns": 103
+    },
+    {
+      "path": "data/field_jan.dta",
+      "bytes": 301555,
+      "sha256": "9868cc556df19adc58382356116236e8289581e1831ba46e655f8e2a018c2777",
+      "rows": 823,
+      "columns": 91
+    },
+    {
+      "path": "data/field_harvest.dta",
+      "bytes": 269636,
+      "sha256": "e569eb8c718dd28a550a654c1aec454673d29efe48dd38361d9bd7fd58d5d009",
+      "rows": 815,
+      "columns": 85
+    },
+    {
+      "path": "data/field_lbl2.dta",
+      "bytes": 176846,
+      "sha256": "d24b06eeaf189ed1497d4597a91103b628727aba6ab9f7594d8b12d0a83678d2",
+      "rows": 801,
+      "columns": 51
+    },
+    {
+      "path": "data/field_randomization_raw.dta",
+      "bytes": 16229,
+      "sha256": "7dd10733139ddb3e129f519f0face5bf3d5cf8c3097363594d39a016e8478011",
+      "rows": 891,
+      "columns": 5
+    },
+    {
+      "path": "data/maize_prices_raw.dta",
+      "bytes": 11815,
+      "sha256": "0448d0a1d7f9dbec0e0414144b9dc7b766384092a3186befde9657c72e18e834",
+      "rows": 998,
+      "columns": 2
+    },
+    {
+      "path": "data/mechanism_survey_raw.dta",
+      "bytes": 898049,
+      "sha256": "ebc5cfe67c7c33a703a815cce35b27a1952669e4b5bb934a937244e2c1f90dc3",
+      "rows": 197,
+      "columns": 235
+    },
+    {
+      "path": "data/prolific_round1.dta",
+      "bytes": 57581,
+      "sha256": "f54d9c7e27180efbb4dc6755b07e04e092996fb3eac8c55ebbb274a79bb4ac4c",
+      "rows": 58,
+      "columns": 64
+    },
+    {
+      "path": "data/prolific_round2.dta",
+      "bytes": 52531,
+      "sha256": "b1d11a7a11f93b94c3c9b5f125ecb634b2f106d0140a0ee0ffb461e0d75b08df",
+      "rows": 36,
+      "columns": 64
+    },
+    {
+      "path": "data/prolific_round3.dta",
+      "bytes": 91223,
+      "sha256": "bbfbb92e86c74207a1bc03b4eaa7b1e3d125bcb9d3b493e77fc19f9a63e469e3",
+      "rows": 141,
+      "columns": 65
+    },
+    {
+      "path": "data/prolific_round4.dta",
+      "bytes": 101241,
+      "sha256": "534d58244d932a93390885ddbeb747e64967b8781ca98553d4d39e459ebfdfbd",
+      "rows": 191,
+      "columns": 66
+    },
+    {
+      "path": "data/prolific_round5.dta",
+      "bytes": 101304,
+      "sha256": "05598f886ce221218e24f74d57e52f76826274ff49ee207b850f6a22917d6102",
+      "rows": 197,
+      "columns": 66
+    },
+    {
+      "path": "data/prolific_round6.dta",
+      "bytes": 99923,
+      "sha256": "9beec28e572a68c0abf77f63b1ea4d4b5b5e3cc6370d3fb0f53992ada18617f9",
+      "rows": 193,
+      "columns": 66
+    },
+    {
+      "path": "data/prolific_round7.dta",
+      "bytes": 113042,
+      "sha256": "97fd2700c1f416ef0e70da7e73c2c948226cc99a83c9e5a5d31b359ed29b47da",
+      "rows": 199,
+      "columns": 66
+    },
+    {
+      "path": "data/prolific_round8.dta",
+      "bytes": 108219,
+      "sha256": "2f2346c56ad73670deb943f41ad8894be57f781da64352425e636b12b98fb1a9",
+      "rows": 188,
+      "columns": 66
+    }
+  ],
+  "missing_materials": [
+    "Household-level initial V1 label choices",
+    "Complete bids by returning participants",
+    "Original food security items",
+    "Complete asset purchase and sale inventory (only some animals and other_assets are supplied)",
+    "First sale date and transaction price",
+    "Reasons for US revisions and final published sample list",
+    "Complete screening refusal and assignment-generation logs",
+    "Data underlying external Fink study figures"
+  ],
+  "preparation": "17 DTA inputs from source Raw directory, byte preserved. No Clean or source outputs supplied. Read semantic overrides for mislabeled branches.",
+  "local_supplements": [
+    {
+      "path": "EXPERIMENT_PROTOCOL.txt",
+      "sha256": "5cce6c82276ccd15cd2e2138cf566f89b423e337eb79aeff34284862a908efea",
+      "bytes": 9602
+    },
+    {
+      "path": "measurement_metadata.json",
+      "sha256": "564fe38fad6b92bb1e6a5af2fb85ee4d3fc98cc6419347cedbb3d05722aaf09d",
+      "bytes": 115578
+    }
+  ]
+}

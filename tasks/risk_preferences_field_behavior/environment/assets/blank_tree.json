@@ -1,0 +1,570 @@
+{
+  "nodes": [
+    {
+      "id": "n001",
+      "type": "QUESTION"
+    },
+    {
+      "id": "n002",
+      "type": "ESTIMAND"
+    },
+    {
+      "id": "n003",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n004",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n005",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n006",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n007",
+      "type": "DATA"
+    },
+    {
+      "id": "n008",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n009",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n010",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n011",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n012",
+      "type": "DATA"
+    },
+    {
+      "id": "n013",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n014",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n015",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n016",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n017",
+      "type": "QUESTION"
+    },
+    {
+      "id": "n018",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n019",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n020",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n021",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n022",
+      "type": "DATA"
+    },
+    {
+      "id": "n023",
+      "type": "ESTIMAND"
+    },
+    {
+      "id": "n024",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n025",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n026",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n027",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n028",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n029",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n030",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n031",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n032",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n033",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n034",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n035",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n036",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n037",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n038",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n039",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n040",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n041",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n042",
+      "type": "CLAIM"
+    },
+    {
+      "id": "n043",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n044",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n045",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n046",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n047",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n048",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n049",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n050",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n051",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n052",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n053",
+      "type": "HYPOTHESIS"
+    },
+    {
+      "id": "n054",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n055",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n056",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n057",
+      "type": "DIAGNOSTIC"
+    },
+    {
+      "id": "n058",
+      "type": "DESIGN"
+    },
+    {
+      "id": "n059",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n060",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n061",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n062",
+      "type": "QUESTION"
+    },
+    {
+      "id": "n063",
+      "type": "DATA"
+    },
+    {
+      "id": "n064",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n065",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n066",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n067",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n068",
+      "type": "ANALYSIS"
+    },
+    {
+      "id": "n069",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n070",
+      "type": "SYNTHESIS"
+    },
+    {
+      "id": "n071",
+      "type": "SYNTHESIS"
+    }
+  ],
+  "edges": [
+    [
+      "n001",
+      "n002"
+    ],
+    [
+      "n002",
+      "n003"
+    ],
+    [
+      "n002",
+      "n004"
+    ],
+    [
+      "n004",
+      "n005"
+    ],
+    [
+      "n002",
+      "n006"
+    ],
+    [
+      "n006",
+      "n007"
+    ],
+    [
+      "n007",
+      "n008"
+    ],
+    [
+      "n008",
+      "n009"
+    ],
+    [
+      "n007",
+      "n010"
+    ],
+    [
+      "n010",
+      "n011"
+    ],
+    [
+      "n007",
+      "n012"
+    ],
+    [
+      "n012",
+      "n013"
+    ],
+    [
+      "n007",
+      "n014"
+    ],
+    [
+      "n013",
+      "n015"
+    ],
+    [
+      "n006",
+      "n016"
+    ],
+    [
+      "n012",
+      "n017"
+    ],
+    [
+      "n017",
+      "n018"
+    ],
+    [
+      "n017",
+      "n019"
+    ],
+    [
+      "n019",
+      "n020"
+    ],
+    [
+      "n020",
+      "n021"
+    ],
+    [
+      "n012",
+      "n022"
+    ],
+    [
+      "n022",
+      "n023"
+    ],
+    [
+      "n023",
+      "n024"
+    ],
+    [
+      "n024",
+      "n025"
+    ],
+    [
+      "n025",
+      "n044"
+    ],
+    [
+      "n036",
+      "n043"
+    ],
+    [
+      "n007",
+      "n049"
+    ],
+    [
+      "n049",
+      "n050"
+    ],
+    [
+      "n049",
+      "n051"
+    ],
+    [
+      "n051",
+      "n052"
+    ],
+    [
+      "n049",
+      "n053"
+    ],
+    [
+      "n053",
+      "n054"
+    ],
+    [
+      "n049",
+      "n055"
+    ],
+    [
+      "n049",
+      "n056"
+    ],
+    [
+      "n056",
+      "n057"
+    ],
+    [
+      "n049",
+      "n058"
+    ],
+    [
+      "n058",
+      "n059"
+    ],
+    [
+      "n049",
+      "n060"
+    ],
+    [
+      "n012",
+      "n062"
+    ],
+    [
+      "n062",
+      "n063"
+    ],
+    [
+      "n063",
+      "n064"
+    ],
+    [
+      "n063",
+      "n065"
+    ],
+    [
+      "n065",
+      "n066"
+    ],
+    [
+      "n064",
+      "n067"
+    ],
+    [
+      "n067",
+      "n068"
+    ],
+    [
+      "n066",
+      "n069"
+    ],
+    [
+      "n062",
+      "n070"
+    ],
+    [
+      "n062",
+      "n071"
+    ],
+    [
+      "n024",
+      "n026"
+    ],
+    [
+      "n026",
+      "n027"
+    ],
+    [
+      "n045",
+      "n028"
+    ],
+    [
+      "n031",
+      "n029"
+    ],
+    [
+      "n046",
+      "n030"
+    ],
+    [
+      "n024",
+      "n031"
+    ],
+    [
+      "n046",
+      "n032"
+    ],
+    [
+      "n046",
+      "n033"
+    ],
+    [
+      "n024",
+      "n034"
+    ],
+    [
+      "n034",
+      "n035"
+    ],
+    [
+      "n047",
+      "n036"
+    ],
+    [
+      "n047",
+      "n037"
+    ],
+    [
+      "n047",
+      "n038"
+    ],
+    [
+      "n024",
+      "n039"
+    ],
+    [
+      "n039",
+      "n040"
+    ],
+    [
+      "n048",
+      "n041"
+    ],
+    [
+      "n048",
+      "n042"
+    ],
+    [
+      "n027",
+      "n045"
+    ],
+    [
+      "n029",
+      "n046"
+    ],
+    [
+      "n035",
+      "n047"
+    ],
+    [
+      "n040",
+      "n048"
+    ],
+    [
+      "n049",
+      "n061"
+    ]
+  ]
+}

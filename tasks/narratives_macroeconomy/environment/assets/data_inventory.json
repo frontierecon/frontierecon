@@ -1,0 +1,178 @@
+{
+  "track": "narratives-raw-surveys-v1",
+  "files": [
+    {
+      "path": "data/attention_experiment.dta",
+      "bytes": 6758311,
+      "sha256": "3649a278fa2787c586d0b06bd3385918344b350a418738cf3ce3c06e805e5b30",
+      "rows": 1283,
+      "columns": 82
+    },
+    {
+      "path": "data/dag_updating_govspend.dta",
+      "bytes": 4537958,
+      "sha256": "d093fe2d643d935d70591949205f294041eedf75f7482465f8dab4d3d1e4c927",
+      "rows": 1118,
+      "columns": 99
+    },
+    {
+      "path": "data/dag_wave1.dta",
+      "bytes": 9521535,
+      "sha256": "8345d29bd122dc2d60a4502c49e8f6c138f8126d9bbc6f8eb901a551459bd4ab",
+      "rows": 2701,
+      "columns": 85
+    },
+    {
+      "path": "data/dag_wave2.dta",
+      "bytes": 4416903,
+      "sha256": "2cf4d08b4b40c9a1dd19136158a8e2b61bda88ecbd9aaff38749c495a258f449",
+      "rows": 1330,
+      "columns": 48
+    },
+    {
+      "path": "data/expert_demo.dta",
+      "bytes": 7885,
+      "sha256": "06c837ae19f380e4da0bafd42642f08f1bd966c8f9df0887099ffb49c02fb688",
+      "rows": 111,
+      "columns": 4
+    },
+    {
+      "path": "data/expert_survey.dta",
+      "bytes": 436386,
+      "sha256": "763aab01ca9b1c78f7dfe64f45ed3eddd50bc0e6202efe726352ecbd500a45b9",
+      "rows": 150,
+      "columns": 70
+    },
+    {
+      "path": "data/household_descriptive_dec21.dta",
+      "bytes": 5958742,
+      "sha256": "71298c854448fc8d4f9b425d32b9422043c0087b35f53c137d1542d02a96de4b",
+      "rows": 2586,
+      "columns": 93
+    },
+    {
+      "path": "data/household_descriptive_jan22.dta",
+      "bytes": 11636706,
+      "sha256": "2d637862bb7529d79f19c7674203af0b0d2449679f9673260d73af6f6f237d33",
+      "rows": 3494,
+      "columns": 95
+    },
+    {
+      "path": "data/household_descriptive_march22.dta",
+      "bytes": 8950762,
+      "sha256": "bab20339e153891ab6b6ab41b323766d53b4ed2bd367af142e7949d8961145cf",
+      "rows": 3137,
+      "columns": 94
+    },
+    {
+      "path": "data/household_descriptive_may22.dta",
+      "bytes": 9428111,
+      "sha256": "ee198ddf61585204d111c2a0186edcc69980d36dd60e852dad3e128d3b67301b",
+      "rows": 3350,
+      "columns": 94
+    },
+    {
+      "path": "data/household_descriptive_nov21.dta",
+      "bytes": 9813258,
+      "sha256": "5aad1c54cda66bbf3588573dca3a0eda016f02c0b52491e8345c9c7ee7aca507",
+      "rows": 3266,
+      "columns": 164
+    },
+    {
+      "path": "data/media_wave1.dta",
+      "bytes": 8065590,
+      "sha256": "bef1ada129ce76081c912e563954358f9679a6f04b88fb662b8988a1c56722ad",
+      "rows": 2273,
+      "columns": 105
+    },
+    {
+      "path": "data/media_wave2.dta",
+      "bytes": 4376955,
+      "sha256": "327be50435eea020695e188f01ba37e163b4e92ec20486f4a1d2f285edcccbc7",
+      "rows": 1100,
+      "columns": 34
+    },
+    {
+      "path": "data/media_wave3.dta",
+      "bytes": 1837187,
+      "sha256": "dc135ee362325b136b5105cc4c53764e6b0f821d1071f4b4b8876d393bd18836",
+      "rows": 787,
+      "columns": 46
+    },
+    {
+      "path": "data/mp_dag_wave1.dta",
+      "bytes": 4016921,
+      "sha256": "a1891227c7e97377040faf7779fd75c5cc5d565f87e02d5047b89eca6bf363cc",
+      "rows": 1194,
+      "columns": 85
+    },
+    {
+      "path": "data/mp_dag_wave2.dta",
+      "bytes": 2337800,
+      "sha256": "5a8df46ad8f9d9c44e7b8886e48d0e685580b7124c9ec407d37e5be1bff9d0c3",
+      "rows": 738,
+      "columns": 46
+    },
+    {
+      "path": "data/robustness_structured.dta",
+      "bytes": 1412009,
+      "sha256": "1f4c69c94265043f41354bde2d406e23b603721769bca7ec0a0e966841568be9",
+      "rows": 537,
+      "columns": 101
+    },
+    {
+      "path": "data/test_retest_wave1.dta",
+      "bytes": 1559815,
+      "sha256": "a2cd3efb5168751e6c2ef7c9a394b3a5328ae8938e29d30b55fabe8a86a61869",
+      "rows": 582,
+      "columns": 71
+    },
+    {
+      "path": "data/test_retest_wave2.dta",
+      "bytes": 769222,
+      "sha256": "7dde4a491d98e7cdf44be21fb4eaf966d7668384aa87e2d3ba3e13fe54ce8d45",
+      "rows": 359,
+      "columns": 38
+    },
+    {
+      "path": "data/news/newspapers_1_A.csv",
+      "bytes": 6751,
+      "sha256": "0caa9fa700f26a396b99612cf524f212c4a1abaf1c6cadcb9e6de895bb019f3f",
+      "rows": 60,
+      "columns": 3
+    },
+    {
+      "path": "data/news/newspapers_1_C.csv",
+      "bytes": 7775,
+      "sha256": "f0332e5f2b65554e0ad56e3d0d425ce75174e4ea5a11bdda4ae6e6ff43292f3b",
+      "rows": 54,
+      "columns": 3
+    },
+    {
+      "path": "data/news/newspapers_1_H.csv",
+      "bytes": 1634,
+      "sha256": "04c62eeaff7258090389c0f05dd34e6bdd9e89085034e3db00c387527a36b262",
+      "rows": 15,
+      "columns": 3
+    }
+  ],
+  "missing_materials": [
+    "Independent June policy-awareness supplementary survey (not supplied)",
+    "Full historical news articles and version snapshots",
+    "Author coding, pre-adjudication coding records, code, and outputs (deliberately withheld; code existing responses yourself)",
+    "External expert academic histories, NYFed SCE, and actual consumption and pricing behavior data"
+  ],
+  "preparation": "19 raw DTA observation values and labels preserved; administrative identity in Stata characteristics masked at equal length. 3 news CSV projected to identifiers/URLs. No processed tables, author classifications, analysis code or results.",
+  "local_supplements": [
+    {
+      "path": "scenario_inputs.json",
+      "sha256": "28b76906ed1b9cd9a4db2c1e19fa9c4cb2c07145c6933f65b4bbd76f3ff41183",
+      "bytes": 1167
+    },
+    {
+      "path": "survey_dictionary.json",
+      "sha256": "dee64703fc465dccf664b28e68e0c2d33c840d55359fd08597750c4f0ed4b43b",
+      "bytes": 1131758
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "tasks": [{"path": "tasks/secondary_education_ghana"}],
+  "n_attempts": 1,
+  "n_concurrent_trials": 1,
+  "retry": {"max_retries": 0},
+  "environment": {"type": "docker"},
+  "verifier": {"disable": true}
+}

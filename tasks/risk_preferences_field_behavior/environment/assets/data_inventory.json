@@ -1,0 +1,33 @@
+{
+  "track": "student-choice-survey-v1",
+  "files": [
+    {
+      "path": "data/observations.csv",
+      "sha256": "536a664038911d0850c98fdfdd39053bcaef818815995c843a1a0854d3c6ce29",
+      "bytes": 346536,
+      "rows": 658,
+      "columns": 147
+    }
+  ],
+  "preparation": "Source CSV byte preserved; filename changed only. Contains choices and upstream constructed demographic fields, not preference intensities or regression outputs.",
+  "missing_materials": [
+    "Original-method recovery package and authors' spline knots, penalties and calculated preference measures",
+    "Full text and original simulation records of the external known-function recovery study",
+    "Standard diagnostic evidence package and full-text evidence package",
+    "Separate identification task for individual probability weighting",
+    "Item-level cognitive responses, stepwise time choices and all item-level response times",
+    "Complete cleaning, skip-pattern and manual coding logs before questionnaire export"
+  ],
+  "local_supplements": [
+    {
+      "path": "EXPERIMENT_PROTOCOL.txt",
+      "sha256": "74f3eb153e2c40fd53ac771dc5077e793aac7e6e0c33efdd32b0307deeca0e4e",
+      "bytes": 4591
+    },
+    {
+      "path": "variable_dictionary.json",
+      "sha256": "3f25df54b45cfd2767e9becd946bc861da2e6ee9169dc113067c814537204e1a",
+      "bytes": 63858
+    }
+  ]
+}

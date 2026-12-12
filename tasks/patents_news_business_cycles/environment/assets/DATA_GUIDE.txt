@@ -1,0 +1,26 @@
+# Data entry points
+
+Data come from the original replication ZIP at a pinned HF version. Supplied files retain their original XLSX, XLS, DTA, and text formats; see data_inventory.json for sources and hashes.
+
+## Given conditions and evaluable scope
+
+This is a reconstruction of the full research methods and conclusions. Existing predictions, institutional background, and reference systems are already visible; assess design under the information currently visible. Preserve the correspondence among this exercise's plan, alternatives, implementation, and results.
+
+The original applications table is a monthly aggregate and lacks patent-level publication dates and grant status. KPSS supplies a quarterly aggregate index; patent-level application dates, grant values, and citations are not shared. Audit materials and provide a feasible plan for reconstructing the relevant weights. Supplied monthly TFP supports downstream analysis, but complete growth-accounting inputs are missing. Actual gaps in each part limit only the corresponding outputs.
+
+## File directory
+
+- data/Section 4/Figure 4/MonthlySSKdata_v2024.xlsx　Clean
+- data/Sections 3-5-6/SSKdata_v2024.xlsx　Clean
+- data/Section 2/Instrument Construction Table 1/USPTO_PatentsData.xlsx　Raw
+- data/Section 2/Instrument Construction Table 1/Instrument_Construction_Data.xlsx　Unclassified
+- data/Section 2/Figure 1/KPSS Aggregate Innovation Index.xlsx　Unclassified
+- data/Section 4/Monthly Instrument Construction/MonthlyPatentInstData_2024.xlsx　Unclassified
+- data/Section 2/Instrument Construction Table 1/SPF & Romer-Romer/NarrativeRomerRomerShock.xlsx　Unclassified
+- data/Section 2/Figure 1/USPTO Patent Data.xlsx　Unclassified
+- data/Section 2/Instrument Construction Table 1/SPF & Romer-Romer/medianGrowth.xlsx　Unclassified
+- data/Section 2/Instrument Construction Table 1/SPF & Romer-Romer/medianLevel.xlsx　Unclassified
+
+Formula caches and original retained sheet bytes are preserved in workbooks. Read XLSX dates, label rows, formulas, missing codes, and column names from the original tables. Check DTA variable labels and special missing values; large census files may be read in chunks.
+
+Supplied processed fields support only the research components not currently superseded. Explain the source when copying existing ratios, instruments, or groups; data-construction credit requires actual recalculation or verification.

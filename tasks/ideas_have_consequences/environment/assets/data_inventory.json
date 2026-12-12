@@ -1,0 +1,66 @@
+{
+  "task_id": "ideas_have_consequences",
+  "files": [
+    {
+      "path": "data/ready_circuits.dta",
+      "bytes": 528153457,
+      "sha256": "6e9799f6663d131ca5c340e86606088c490cb3e372bdd0850c42bd1475c8a7d8",
+      "rows": 813718,
+      "columns": 78,
+      "description": "Circuit judge seats, case topics, first training, authorship, votes, language measures, and observable citation proxies. Retain WJT as an upstream weight for verification.",
+      "layer": "author_linked_or_derived_measurements"
+    },
+    {
+      "path": "data/ready_districts.dta",
+      "bytes": 411583025,
+      "sha256": "f3709ff89e704a43efa903c7a02df0906713a2c72dc5e20b910f08fd1c15da4e",
+      "rows": 1031450,
+      "columns": 53,
+      "description": "Linked district court post-conviction records, offenses, source sentence fields, upstream punishment outcomes, tenure, and training information.",
+      "layer": "author_linked_or_derived_measurements"
+    },
+    {
+      "path": "data/_district_econtext.dta",
+      "bytes": 282974272,
+      "sha256": "cae1a0ac9477369a5c4aa0d8e86f49920bfcd47871edb7851f38b0e69bb0bd0b",
+      "rows": 526941,
+      "columns": 10,
+      "description": "Linkage keys, author names, publication information, and upstream text scores for published district court opinions.",
+      "layer": "author_linked_or_derived_measurements"
+    },
+    {
+      "path": "data/ready_elevated.dta",
+      "bytes": 496275,
+      "sha256": "4ab4c9fcf7c9fe5a28833d5560a4b819b4d32a7a39fed7e358e5c9dc4558a3d1",
+      "rows": 2830,
+      "columns": 14,
+      "description": "Court tenure risk sets, observation years, and promotion proxies.",
+      "layer": "author_linked_or_derived_measurements"
+    },
+    {
+      "path": "data/ready_fedsoc.dta",
+      "bytes": 1248993,
+      "sha256": "2a486feacf6101a8eff27212106c96c1e8c4ba81f501ead5fee37d8847baa354",
+      "rows": 3502,
+      "columns": 41,
+      "description": "Processed community membership proxies, judge, court, appointment, and training fields.",
+      "layer": "author_linked_or_derived_measurements"
+    },
+    {
+      "path": "data/ready_lgraphs.dta",
+      "bytes": 111314715,
+      "sha256": "de60ecd622b59fd134f6824c6ef453a68f886e3c275c17c36e85c51310396088",
+      "rows": 927554,
+      "columns": 12,
+      "description": "Originally released longer-period circuit case-vote sample for estimating historical denominators and coverage.",
+      "layer": "author_linked_or_derived_measurements"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "6692f00776d0452e3e79d41529247e8420f3bd4887a9a600122b8cd381d224d0",
+      "bytes": 13269
+    }
+  ]
+}

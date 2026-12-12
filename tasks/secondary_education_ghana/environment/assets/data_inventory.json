@@ -1,0 +1,68 @@
+{
+  "files": [
+    {
+      "path": "data/gys_data_deidentified.dta",
+      "description": "Youth-level education, employment, marriage, fertility and baseline data, including existing cleaned variables.",
+      "bytes": 103204339,
+      "sha256": "c57dfc5d94a446f2c3efe8b77d35ca520875004d556b1561ed09e88195523a58",
+      "rows": 2067,
+      "columns": 21200
+    },
+    {
+      "path": "data/GYSGCCPS_attrition.dta",
+      "description": "Follow-up, eligibility and survey coverage data for youth and their children.",
+      "bytes": 869271,
+      "sha256": "6a13769157f90fa331d82c83d49871598e37525d2af746060c6ac85679d35ce2",
+      "rows": 2067,
+      "columns": 74
+    },
+    {
+      "path": "data/mortality_surveys_u5.dta",
+      "description": "Child-level survival data, including previously constructed survival-to-age indicators.",
+      "bytes": 1491018,
+      "sha256": "4dfc037998153b5bf1dd05e1bf791a8b9e28872aaf0347bb51dff98861b344a6",
+      "rows": 3155,
+      "columns": 87
+    },
+    {
+      "path": "data/cleaned_cg.dta",
+      "description": "Cleaned caregiver interview data with some youth information.",
+      "bytes": 28821316,
+      "sha256": "96a7abf706bd2735806941340b104538dd9ae57fa593d9f349f40a42925e16f2",
+      "rows": 4856,
+      "columns": 2774
+    },
+    {
+      "path": "data/child_games_clean.dta",
+      "description": "Cleaned item-level child game records, including responses and item scores.",
+      "bytes": 58669136,
+      "sha256": "e8faa64d1cbcfc0125ef59dfbf87f48f309c5c6d6894eac3b9da63ab6e0c275d",
+      "rows": 480775,
+      "columns": 21
+    },
+    {
+      "path": "data/lena_ready4merge.dta",
+      "description": "Summary statistics from child recordings, including counts, durations and some normalized measures; no raw audio.",
+      "bytes": 254720,
+      "sha256": "b808916a421cb344116607a6d4e464a88d5c4ca9eec79c2b97f091bc2b558a60",
+      "rows": 973,
+      "columns": 48
+    },
+    {
+      "path": "data/updatedchildid_surveykeys.dta",
+      "description": "Mapping of child and interview identifiers across survey systems.",
+      "bytes": 3484287,
+      "sha256": "5b2889d038a20ddc297e8c2d182041234ad03c2ed5fa9414933c2c9b24aa9350",
+      "rows": 4036,
+      "columns": 17
+    },
+    {
+      "path": "data/child_game_merged.dta",
+      "description": "More upstream child game records; dates are de-identified in the public release.",
+      "bytes": 150699213,
+      "sha256": "ee86864347bac6bcb190f4222d9efc948e2a5020c723d6d2f0b7f5766b47289e"
+    }
+  ],
+  "preparation": "Only original files were extracted from the supplied public package; no rows or columns were removed, variables renamed, values recomputed or file contents modified.",
+  "local_supplements": []
+}

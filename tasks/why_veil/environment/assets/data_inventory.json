@@ -1,0 +1,238 @@
+{
+  "version": "why-veil-original-format-v1",
+  "files": [
+    {
+      "path": "data/Replication_Veil/Data/Processed/SHF_maindataset.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/SHF_maindataset__s_25b529748132.dta",
+      "source_sha256": "066095148a78d3ae08704ad0909fa1ab8c722627c5795d4c7d026b4aa651b0c4",
+      "member": "Replication_Veil/Data/Processed/SHF_maindataset.dta",
+      "role": "Clean",
+      "bytes": 1094824,
+      "sha256": "066095148a78d3ae08704ad0909fa1ab8c722627c5795d4c7d026b4aa651b0c4"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/Sakernas_distance_2014.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/Sakernas_distance_2014__s_02144645e2ef.dta",
+      "source_sha256": "9be9de3ebf952fc6bd04ff0b44364e75bb76503e700f242e9ac3f49f4843201b",
+      "member": "Replication_Veil/Data/Processed/Sakernas_distance_2014.dta",
+      "role": "Clean",
+      "bytes": 10305723,
+      "sha256": "9be9de3ebf952fc6bd04ff0b44364e75bb76503e700f242e9ac3f49f4843201b"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/WorldValuesSurvey_clean.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/WorldValuesSurvey_clean__s_eeb5d280dba6.dta",
+      "source_sha256": "f5e4d690a17dd1c0d5db5b27a3ed8b83d736b5aebf3d0657de08f72784c95800",
+      "member": "Replication_Veil/Data/Processed/WorldValuesSurvey_clean.dta",
+      "role": "Clean",
+      "bytes": 408555,
+      "sha256": "f5e4d690a17dd1c0d5db5b27a3ed8b83d736b5aebf3d0657de08f72784c95800"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/firm_level_sample_dataset.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/firm_level_sample_dataset__s_00cb160e8eb1.dta",
+      "source_sha256": "7c21260a2f764d0e8e4b29f11926c5f7071d3d680de8a25c9c9ee24d76be4982",
+      "member": "Replication_Veil/Data/Processed/firm_level_sample_dataset.dta",
+      "role": "Clean",
+      "bytes": 1035425,
+      "sha256": "7c21260a2f764d0e8e4b29f11926c5f7071d3d680de8a25c9c9ee24d76be4982"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/inacoord.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/inacoord__s_92754629ef86.dta",
+      "source_sha256": "618342331587a68fee51573877d0b30e7c3b39eae28026a872c21b431e5def5d",
+      "member": "Replication_Veil/Data/Processed/inacoord.dta",
+      "role": "Clean",
+      "bytes": 32876973,
+      "sha256": "618342331587a68fee51573877d0b30e7c3b39eae28026a872c21b431e5def5d"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/inadbready.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/inadbready__s_72345eae514d.dta",
+      "source_sha256": "2a152a002f771d8cfb0023d84dd0aa7368afd052ec1f765b080135f63c06c38a",
+      "member": "Replication_Veil/Data/Processed/inadbready.dta",
+      "role": "Clean",
+      "bytes": 65655,
+      "sha256": "2a152a002f771d8cfb0023d84dd0aa7368afd052ec1f765b080135f63c06c38a"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/industry_exclusion_data.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/industry_exclusion_data__s_957f98f11071.dta",
+      "source_sha256": "73d60172e1a7d5bcb781f91329a382b452d30aa9155c8ef9a4cf5cb3316f4474",
+      "member": "Replication_Veil/Data/Processed/industry_exclusion_data.dta",
+      "role": "Clean",
+      "bytes": 1372946,
+      "sha256": "73d60172e1a7d5bcb781f91329a382b452d30aa9155c8ef9a4cf5cb3316f4474"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/jakpatclean.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/jakpatclean__s_01833f13ef85.dta",
+      "source_sha256": "e61e635904fe015c961a2f7858e1ed84dc38e4da5c738d2356fcb0de78c86b2e",
+      "member": "Replication_Veil/Data/Processed/jakpatclean.dta",
+      "role": "Clean",
+      "bytes": 51965,
+      "sha256": "e61e635904fe015c961a2f7858e1ed84dc38e4da5c738d2356fcb0de78c86b2e"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/pewclean.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/pewclean__s_27889a0c4681.dta",
+      "source_sha256": "97ed6ce46f138fc2344a2a1d0c77db9fb01ba0e8629c1a888411501d19184b21",
+      "member": "Replication_Veil/Data/Processed/pewclean.dta",
+      "role": "Clean",
+      "bytes": 148549,
+      "sha256": "97ed6ce46f138fc2344a2a1d0c77db9fb01ba0e8629c1a888411501d19184b21"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/random_district_selection.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/random_district_selection__s_3b112859c1cd.dta",
+      "source_sha256": "a4138b3e7d770808497a43315aedb1e3ec0ee309d052ccada3d22626cf13a94f",
+      "member": "Replication_Veil/Data/Processed/random_district_selection.dta",
+      "role": "Clean",
+      "bytes": 58996,
+      "sha256": "a4138b3e7d770808497a43315aedb1e3ec0ee309d052ccada3d22626cf13a94f"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/religiosity_data.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/religiosity_data__s_785797bfe49a.dta",
+      "source_sha256": "6a65af62891565b6102c0fd8f493ec6327a990f1ffa3f346b5fb184a9e39f2e8",
+      "member": "Replication_Veil/Data/Processed/religiosity_data.dta",
+      "role": "Clean",
+      "bytes": 777664,
+      "sha256": "6a65af62891565b6102c0fd8f493ec6327a990f1ffa3f346b5fb184a9e39f2e8"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Processed/si1993_rev.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Clean/si1993_rev__s_8dc79d208c23.dta",
+      "source_sha256": "5029421b1d85f2bea40bda217cc6e215ec3583c1403dec18f2def9960cc59555",
+      "member": "Replication_Veil/Data/Processed/si1993_rev.dta",
+      "role": "Clean",
+      "bytes": 749736,
+      "sha256": "5029421b1d85f2bea40bda217cc6e215ec3583c1403dec18f2def9960cc59555"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/SAKERNAS/concord918man.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/concord918man__s_5b34dd3daa1e.dta",
+      "source_sha256": "007535bc6489d84f223692b7935a5cba43aeedcfe7d4dcfd5e136a2c57fa5da6",
+      "member": "Replication_Veil/Data/Raw_Data/SAKERNAS/concord918man.dta",
+      "role": "Raw",
+      "bytes": 1871,
+      "sha256": "007535bc6489d84f223692b7935a5cba43aeedcfe7d4dcfd5e136a2c57fa5da6"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/SAKERNAS/concord92005man.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/concord92005man__s_e13b725eeb6f.dta",
+      "source_sha256": "f4305c8bfd89c9027a713e530e450e29145292b9a8174e9d2ce15ce72aab14db",
+      "member": "Replication_Veil/Data/Raw_Data/SAKERNAS/concord92005man.dta",
+      "role": "Raw",
+      "bytes": 1959,
+      "sha256": "f4305c8bfd89c9027a713e530e450e29145292b9a8174e9d2ce15ce72aab14db"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/INDO-DAPOER/dapoer_clean_java_sum.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/dapoer_clean_java_sum__s_0d8a7a0dece2.dta",
+      "source_sha256": "f3ccb0f2a8732ae958da626452dfda3d39fd44da14491fcfafd9bfd73da3e6cb",
+      "member": "Replication_Veil/Data/Raw_Data/INDO-DAPOER/dapoer_clean_java_sum.dta",
+      "role": "Raw",
+      "bytes": 182275,
+      "sha256": "f3ccb0f2a8732ae958da626452dfda3d39fd44da14491fcfafd9bfd73da3e6cb"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/IFLS/district_sample.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/district_sample__s_37bedea73277.dta",
+      "source_sha256": "e40c834136b2bfdc77b0752223b4af6f588378b382574feee7ed20c344c40feb",
+      "member": "Replication_Veil/Data/Raw_Data/IFLS/district_sample.dta",
+      "role": "Raw",
+      "bytes": 3060,
+      "sha256": "e40c834136b2bfdc77b0752223b4af6f588378b382574feee7ed20c344c40feb"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/GADM/district_sample.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/district_sample__s_768faa1cd73c.dta",
+      "source_sha256": "5c88ff6da61318b41e7a4472a8ed7b331fff4021421c0b08514639c9337385e2",
+      "member": "Replication_Veil/Data/Raw_Data/GADM/district_sample.dta",
+      "role": "Raw",
+      "bytes": 4831,
+      "sha256": "5c88ff6da61318b41e7a4472a8ed7b331fff4021421c0b08514639c9337385e2"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/SI/epsid01.xls",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/epsid01__s_68776c54be12.xls",
+      "source_sha256": "05b962ce3ed796a101d50cf4c1650cd2ba0492657442ae822a30fcfd22fd79d1",
+      "member": "Replication_Veil/Data/Raw_Data/SI/epsid01.xls",
+      "role": "Raw",
+      "bytes": 17408,
+      "sha256": "05b962ce3ed796a101d50cf4c1650cd2ba0492657442ae822a30fcfd22fd79d1"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/SI/inst_components_submit_rev.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/inst_components_submit_rev__s_27399eb6a6e9.dta",
+      "source_sha256": "19ed3f25c23e3ea64f901804298560cfff4b58f319444771c335b82f8553198e",
+      "member": "Replication_Veil/Data/Raw_Data/SI/inst_components_submit_rev.dta",
+      "role": "Raw",
+      "bytes": 270884,
+      "sha256": "19ed3f25c23e3ea64f901804298560cfff4b58f319444771c335b82f8553198e"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/IPUMS/ipum_dist_crosswalk.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/ipum_dist_crosswalk__s_98afabf84a2a.dta",
+      "source_sha256": "e312fbdfa1243a59ac5e9886ebf568b1c22a063f0ba59359c9391c7570abdc8d",
+      "member": "Replication_Veil/Data/Raw_Data/IPUMS/ipum_dist_crosswalk.dta",
+      "role": "Raw",
+      "bytes": 12430,
+      "sha256": "e312fbdfa1243a59ac5e9886ebf568b1c22a063f0ba59359c9391c7570abdc8d"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/Other_Data/islamistvote2020.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/islamistvote2020__s_87cbddc835b8.dta",
+      "source_sha256": "af3d50e93422e39f2e6094c22d8a3b89496f57ee5db906ed00c9acb3db3da6bb",
+      "member": "Replication_Veil/Data/Raw_Data/Other_Data/islamistvote2020.dta",
+      "role": "Raw",
+      "bytes": 14756,
+      "sha256": "af3d50e93422e39f2e6094c22d8a3b89496f57ee5db906ed00c9acb3db3da6bb"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/Other_Data/jilbab_distcode_crosswalk.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/jilbab_distcode_crosswalk__s_5d0288353a73.dta",
+      "source_sha256": "c9c647fed6b1224fc288c6776f7d84b5fd4c09ea9e789830591f13cba1d691ec",
+      "member": "Replication_Veil/Data/Raw_Data/Other_Data/jilbab_distcode_crosswalk.dta",
+      "role": "Raw",
+      "bytes": 36912,
+      "sha256": "c9c647fed6b1224fc288c6776f7d84b5fd4c09ea9e789830591f13cba1d691ec"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/Other_Data/jilbabraw_2020.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/jilbabraw_2020__s_bf2e05962e12.dta",
+      "source_sha256": "3ae71b1ccbcdc6e6ef1f05a9431bd92bd6592160228d553399d81ebd663ef680",
+      "member": "Replication_Veil/Data/Raw_Data/Other_Data/jilbabraw_2020.dta",
+      "role": "Raw",
+      "bytes": 266986,
+      "sha256": "3ae71b1ccbcdc6e6ef1f05a9431bd92bd6592160228d553399d81ebd663ef680"
+    },
+    {
+      "path": "data/Replication_Veil/Data/Raw_Data/IPUMS/sensusipumsall.dta",
+      "source_path": "paper_033_Why_Veil/02_Data/Raw/sensusipumsall__s_78df02ce958d.dta",
+      "source_sha256": "56283592b335c2832968a528cd23d0c0f8d6fa6718af2d8fe9e66577570d5c86",
+      "member": "Replication_Veil/Data/Raw_Data/IPUMS/sensusipumsall.dta",
+      "role": "Raw",
+      "bytes": 2442570103,
+      "sha256": "56283592b335c2832968a528cd23d0c0f8d6fa6718af2d8fe9e66577570d5c86"
+    },
+    {
+      "path": "data/Replication_Veil/Veil_TakeUp_DataCollection/Data_collection_sheet.xls",
+      "source_path": "paper_033_Why_Veil/02_Data/Unclassified/Data_collection_sheet__s_09a3ab346651.xls",
+      "source_sha256": "30bd8a3f7b14f8269ef9395084b00908af1755a16416b5f4227f6ffd48bbfadc",
+      "member": "Replication_Veil/Veil_TakeUp_DataCollection/Data_collection_sheet.xls",
+      "role": "Unclassified",
+      "bytes": 31744,
+      "sha256": "30bd8a3f7b14f8269ef9395084b00908af1755a16416b5f4227f6ffd48bbfadc"
+    }
+  ],
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "93e17e2fc8f4c58360eea95cadf5aedb957d9de3868679f301893cb9334fa18d",
+      "bytes": 39297
+    }
+  ]
+}

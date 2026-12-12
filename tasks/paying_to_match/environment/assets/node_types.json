@@ -1,0 +1,11 @@
+{
+  "QUESTION": "State the specific research question to be answered here, why it merits study, and how it relates to the overall research direction and adjacent content. Do not merely repeat the task title.",
+  "HYPOTHESIS": "Develop possible economic explanations or mechanisms and explain how the reasoning generates observable predictions; distinguish competing explanations where present. Hypotheses must not be presented as verified facts.",
+  "DATA": "Describe data sources, observation units, key variables, time span, and sample composition. Explain necessary joins, measurement, and missing-data treatment so readers understand how the empirical object was obtained.",
+  "ESTIMAND": "Define the object to estimate: for whom, which states are compared, which outcome and period are observed, and the units. Distinguish the question of interest from what the data actually permit answering.",
+  "DESIGN": "Explain how existing data answer the defined question, including the analysis or identification strategy and necessary assumptions. For models, explain variables, sample, uncertainty treatment, and reasons for the choices.",
+  "ANALYSIS": "Actually perform the analysis, report specific results, and interpret magnitudes and uncertainty. Describe the sample, variables, and methods so numbers can be traced to code and outputs; a plan alone is insufficient.",
+  "DIAGNOSTIC": "Test a specific concern or alternative explanation, explaining why and how it was tested, what was found, and what that implies for the original interpretation. Merely stating that robustness was checked is insufficient.",
+  "CLAIM": "Draw a clear conclusion from the analyses, explaining how the evidence supports it, its scope, and remaining limitations. Cite the analyses that actually support it; hypotheses cannot substitute for results.",
+  "SYNTHESIS": "Connect evidence across branches to answer the overall research question, explain economic and policy implications, and distinguish more certain findings, assumption-dependent inferences, and unanswered questions."
+}

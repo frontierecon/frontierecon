@@ -1,0 +1,266 @@
+{
+  "track": "raw-market-records-v1",
+  "files": [
+    {
+      "path": "data/auxiliary/altruism.dta",
+      "bytes": 7595,
+      "sha256": "44e468a85d13dcedb6a41bdc2067b3f06c8c8bc76366283ff0bf4f8c8577df51",
+      "rows": 192,
+      "columns": 5
+    },
+    {
+      "path": "data/events/complete_sub_1.txt",
+      "bytes": 107526,
+      "sha256": "c851b4b9b7f497a69812c8e0b353d1d6d04e944312181c547d20cac210bac64b",
+      "rows": 1229,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_sub_2.txt",
+      "bytes": 77316,
+      "sha256": "5d9e891684c13b4ef1b9b1dc7ab348809f95fdab7f7113307cd828e37cc2f501",
+      "rows": 881,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_sub_3.txt",
+      "bytes": 94115,
+      "sha256": "a3f5a503338e164988bb28f33ce1ebd013ce4e308bb402b553fe34a124f5ea84",
+      "rows": 1075,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_sub_4.txt",
+      "bytes": 147521,
+      "sha256": "05bb45088af17a5de72c8f8a80cc8e5db4c6dcb01508f5f1009f0e0a628374e8",
+      "rows": 1669,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_super_1.txt",
+      "bytes": 97715,
+      "sha256": "96178413e2e0c2f77333cf603d6877a02ffac0edac505797e5e86e9f829cf6b2",
+      "rows": 1129,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_super_2.txt",
+      "bytes": 78520,
+      "sha256": "1e78493443cfe1e82d3d3151e0b7e9835cefe730adf1e889871fbcfd31c89b22",
+      "rows": 909,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_super_3.txt",
+      "bytes": 98647,
+      "sha256": "22c6df57a98840236f1ae4e89f2376d2444e4c4a4df54deb6f54bea40398767e",
+      "rows": 1144,
+      "columns": 10
+    },
+    {
+      "path": "data/events/complete_super_4.txt",
+      "bytes": 118437,
+      "sha256": "4c3b16f5c23d6a3a01faac7b2d7c54940ae8880fd23f5a9d3ae888aba183535c",
+      "rows": 1367,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_sub_1.txt",
+      "bytes": 158434,
+      "sha256": "5cca9b08a7c88fc5a3e09d19fd205c10d8223a44c2872ceada80a49b24073a91",
+      "rows": 1798,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_sub_2.txt",
+      "bytes": 174856,
+      "sha256": "c7222cb37b003b45761e955c63b9d496eef75f72a034990348ce5a2daa9f5ce7",
+      "rows": 1989,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_sub_3.txt",
+      "bytes": 255156,
+      "sha256": "a5fb55634e0a233b62cde511325503c695c47053f0ab066d13cbbc7504fa5b5b",
+      "rows": 2911,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_sub_4.txt",
+      "bytes": 221208,
+      "sha256": "7df1bf97de71d5ef7722b5ee89f55fa7847d93e2f6e3af160ee81de3855d2a31",
+      "rows": 2505,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_super_1.txt",
+      "bytes": 224683,
+      "sha256": "75939640e311c6b90b53dbedeeb27b2376d20df2c21005dc624cca213f223a23",
+      "rows": 2563,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_super_2.txt",
+      "bytes": 175832,
+      "sha256": "4bdffad068b70fb29750f9ad9717dc96eaa2a48629f7bcdf081d714646302da7",
+      "rows": 2004,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_super_3.txt",
+      "bytes": 154038,
+      "sha256": "10073da18d764cfc9b9d5c229cedfb2f25a10c8a0d14bfa9bc2307ef2e62a5c1",
+      "rows": 1757,
+      "columns": 10
+    },
+    {
+      "path": "data/events/incomplete_super_4.txt",
+      "bytes": 233008,
+      "sha256": "7fa2529d32ca8fa2abdf772b740956e21004f759995fbf340bde7c13a419376d",
+      "rows": 2667,
+      "columns": 10
+    },
+    {
+      "path": "data/auxiliary/risk.dta",
+      "bytes": 7787,
+      "sha256": "7bf0379871222952781c457251bc60af64b251fd6da02268f1485be13f23a159",
+      "rows": 192,
+      "columns": 5
+    },
+    {
+      "path": "data/terminal/ComSuper_s1.csv",
+      "bytes": 12295,
+      "sha256": "a8924b48c3b65c4d4b505a425bc09b02cbe583b21b3c2eecbbd7d05d0a113148",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSuper_s2.csv",
+      "bytes": 12268,
+      "sha256": "ea9e145a699ec4f12433202cd318934019c89660b82f86be11a64c41e072cf28",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSuper_s3.csv",
+      "bytes": 12259,
+      "sha256": "1fb026bb87a1f580eb1bec0861d746b06bd413f3ea809257a1baec84f87c6a29",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSuper_s4.csv",
+      "bytes": 12215,
+      "sha256": "850a7c148b589a7f960fa313514c726081d2f9fac4310739012e910409293ae4",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSub_s1.csv",
+      "bytes": 11480,
+      "sha256": "d1c08c89e9b23aac4696432d75573040fe89746bda7534af1e3b13d52306faa9",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSub_s2.csv",
+      "bytes": 12199,
+      "sha256": "4c3868371e8688401871c4d3ec476b91fb43bec221644ada2f9addcafdc4175d",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSub_s3.csv",
+      "bytes": 11468,
+      "sha256": "223ffaf725366958693867b28e48b03c882e46750f5c48cda1d9b9a631f6e894",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/ComSub_s4.csv",
+      "bytes": 11468,
+      "sha256": "12127d05f45b4a70cefa49e3e922363f37b35e4d602bfff2e9c62cc331452a38",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSuper_s1.csv",
+      "bytes": 12530,
+      "sha256": "00b995d479a2184b973baa1576d0a03989512bb344c98c3c96ac1612f1f750f5",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSuper_s2.csv",
+      "bytes": 12529,
+      "sha256": "c40c3068b91bcf0a00fd6620421c78429596f1c6dba1203b6c4a788cb0b8e4f7",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSuper_s3.csv",
+      "bytes": 11794,
+      "sha256": "cb8f05928e59ec20810a1288d1f01759f0de48fc355e508eae3acc899d6577bd",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSuper_s4.csv",
+      "bytes": 12536,
+      "sha256": "09c7134b9f58feb0f58adc2d20e014cbb534707022145fdde3740e949f641912",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSub_s1.csv",
+      "bytes": 11718,
+      "sha256": "1751a20fe67b4109fa0a18262ce6d377508c576bb3091456f7fdcecd59d1d8f6",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSub_s2.csv",
+      "bytes": 11713,
+      "sha256": "502e6276c1f79ee807d69762e0324491dcee582874031df425224321958a4e8c",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSub_s3.csv",
+      "bytes": 11668,
+      "sha256": "0d0d4b8d2e65a976b23f07e63bf303530fc03e0714f386cb5b0feb4456ab93dc",
+      "rows": 132,
+      "columns": 22
+    },
+    {
+      "path": "data/terminal/IncomSub_s4.csv",
+      "bytes": 12410,
+      "sha256": "5dec185bbedd3ddb87bebcfda054ab10ff485ec0d3dd3099387b1a26d5465427",
+      "rows": 132,
+      "columns": 22
+    }
+  ],
+  "preparation": "16 event TXT and 2 auxiliary DTA byte preserved. Terminal workbook projected into 16 CSVs with all original rows and whitelisted record fields; no outcome classifications, state cache or regression panel.",
+  "missing_materials": [
+    "Complete button/closure/pause clocks and individual action opportunities",
+    "Measures of subjective beliefs, memory, and personal goals",
+    "Full external literature and further records of session assignment procedures"
+  ],
+  "local_supplements": [
+    {
+      "path": "DATA_LICENSE.txt",
+      "sha256": "442318dfab0f98ea86888502ddf54b5a0b98fd5a45f63e5954a923636c8b4389",
+      "bytes": 2788
+    },
+    {
+      "path": "EXPERIMENT_PROTOCOL.txt",
+      "sha256": "71bfb685f3910c8a3ad312a7b9fa4a8d4fb316c975c377456d401e5bd7a54ba7",
+      "bytes": 4569
+    },
+    {
+      "path": "design_metadata.json",
+      "sha256": "57869a38c455ed2235db2830503b55c2e7bf767a185a99048b60d066b0e5d781",
+      "bytes": 1886
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+Chile unemployment insurance raw data: historical 1% and 3% firm samples
+
+Six files are in data/1perc and data/3perc. Each directory contains 1_afiliados.csv, 2_cuentas.csv, and 3_rentas_imponibles.csv. All are headerless and semicolon-delimited. Read as strings first, then explicitly convert dates, codes, and earnings, preserving leading zeros in anonymous person and employer IDs.
+
+Actual column order
+
+afiliados has 8 columns: person ID, gender, birth year-month, education stage, years completed in stage, marital status, residence county, and pension institution.
+cuentas has 8 columns: person ID, registration type, registration location, registration date, account status, registration method, June 2020 balance, and original zero-balance indicator.
+rentas has 11 columns: person ID, earnings month, contract type, disability subsidy indicator, industry, employer county, taxable monthly earnings, zero earnings, capped earnings, minimum earnings indicator, and employer ID.
+
+See data_dictionary.json for the full dictionary. firm_id is actually column 11 of the wage file. The original manual lists employer ID as column 2, and some afiliados position numbers are also shifted. Use actual CSV order and this dictionary. DATA_MANUAL.pdf is the September 28, 2020 data manual, providing sampling procedures, codes, and county codes.
+
+Coverage and sampling
+
+The agency stratified and sampled contributing firms by average size from January 2009 to March 2018, then recovered sampled firms' employees' employment histories. The manual excludes ineligible accounts using June 2020 registration information. Each sample includes employee records at other employers, so not every employer appearing in rentas is a fully sampled firm.
+The 1% sample has 530,428 person and account records and 52,802,425 wage records. The 3% sample has 1,516,797 person and account records and 148,839,000 wage records. Counts refer to whole raw files; construct effective estimation samples yourself. See data_inventory.json for file sizes and SHA-256. Source bytes are unchanged; only filenames and sampling directories were restored.
+The samples may overlap. Empirically check whether anonymous IDs link directly across samples, whether person-firm-month observations duplicate, and whether duplicated fields agree. Combining samples must not treat duplicate employees as new firm employees. Identify incidentally observed employers using observation gaps, average monthly employee counts, and cross-sample consistency; record rules, exclusions, and effects.
+
+Measurement notes
+
+Gender is M/F/X, with X unknown. Birth year-month 000000, county 00000, and education or marital status 99 are missing codes. Industry 21 is unknown. Contract 01 is indefinite and 02 fixed-term or project-specific. Employees on different contracts at a firm are protected alike; enforcement thresholds count permanent workers. Construct total firm employment, permanent worker counts, and age-eligible wage samples separately.
+Income is taxable monthly earnings in Chilean pesos, rounded to 1200 and subject to a statutory cap that changes by month. The zero-earnings indicator uses the original unrounded value. Raw fields and indicators need not be equivalent; check before use. Occupation, tasks, and hours are absent. Monthly earnings cannot directly be interpreted as hourly wages, and whole-firm single-gender composition cannot isolate within-job changes.
+Education, marital status, and address may be self-reported or last registered status updated when applying for benefits, not necessarily status in every earnings month. Insurance registration is not the current employer start date. Define tenure from actual employment records, handling left truncation and gaps.
+Raw records include observations outside the study period. January 2005 through December 2013 can be used for policy analysis and other months for historical coverage checks. Explain market definitions, exposure, baseline periods, and sample restrictions in the research design.
+
+Computation
+
+Raw files total 11,243,820,230 bytes; wage files are approximately 11.09 GB. DuckDB can scan CSVs, filter months, group, and write Parquet; common statistical tools and pyfixest are provided. Prefer selecting columns, filtering periods, and aggregating firm-months before loading regression data. Put intermediate outputs in /app/work and retain a reproducible entry point.
+check_environment.py verifies complete SHA-256 hashes and sample readability by default; --fast skips full-file hashes, and --import-full additionally scans every CSV row's structure and count. These check inputs and environment, not economic answers.

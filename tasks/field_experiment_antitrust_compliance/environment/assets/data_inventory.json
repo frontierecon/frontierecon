@@ -1,0 +1,49 @@
+{
+  "track": "procurement-records-v1",
+  "total_uncompressed_bytes": 384047100,
+  "files": [
+    {
+      "path": "data/historical_bids.csv",
+      "rows": 683698,
+      "bytes": 173026920,
+      "sha256": "01d5d2161bbb51c2e218316a24665156439a67775cd2fc73ebd8355682463646"
+    },
+    {
+      "path": "data/market_bids.csv",
+      "rows": 356811,
+      "bytes": 120160346,
+      "sha256": "f2ea755ef8bdf8b0a7662bb86f0a985b48d174ade2128f632f2e18f867d0b853"
+    },
+    {
+      "path": "data/historical_identity.csv",
+      "rows": 374456,
+      "bytes": 31038573,
+      "sha256": "542c98f30fe0a3e57092931048f209eab9e61c285584f5c9639b92da2fa560dd"
+    },
+    {
+      "path": "data/license_registry.csv",
+      "rows": 509911,
+      "bytes": 59807986,
+      "sha256": "ba9d21d4aa3d978677081c6b0131a03830b0df99adabedebcccfb41e325ccc8f"
+    },
+    {
+      "path": "data/dispatch_roster.csv",
+      "rows": 242,
+      "bytes": 13129,
+      "sha256": "f09894f1f5048eac97dc33ef57649bac2efe095e7f080d863fbc7bd83528a082"
+    },
+    {
+      "path": "data/matched_pairs.csv",
+      "rows": 26,
+      "bytes": 146,
+      "sha256": "df9a9d34b32644b9d5caa9f18b7305bc93f70f890ead4c9cfc0432ca5fb7785a"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "b9ad9bfca776022cfba951013df9a9322a95a368d807d88ad45b77f98bf94307",
+      "bytes": 6901
+    }
+  ]
+}

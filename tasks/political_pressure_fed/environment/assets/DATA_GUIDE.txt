@@ -1,0 +1,33 @@
+# Data entry points
+
+Data come from the original replication ZIP at a pinned HF version. Supplied files retain their original XLSX, XLS, DTA, and text formats; see data_inventory.json for sources and hashes.
+
+## Reference specifications and source differences
+
+The paper, DAT, and 2025 replication code differ in some horizons, lags, and normalizations. Evaluate validity using specifications you explicitly declare and actually implement, compare sources item by item, and save differences. The reference PP display scale is ten additional contemporaneous interactions; other shocks are matched by their respective initial values. Responses and historical innovations must use compatible scales. Livingston uses six- and twelve-month forecasts in annualized percentage points; record forecast and LP response horizons separately.
+
+The source DAT is a revised draft. Complete archival pages, original recordings, and books are not shared. The event table supports normalization and aggregation; historical leads support conditional comparison of evidence. State what was supplied and what research outputs were newly produced here.
+
+## File directory
+
+- data/Data_macro/macro_data_construction.xlsx　Clean
+- data/Data_macro/oil_data_spliced_construction.xlsx　Clean
+- data/Data_macro/unemployment_rate_data_construction.xlsx　Clean
+- data/Data_calendars/data_calendars_full.xlsx　Raw
+- data/Data_narrative/FOMC_Dissents_Data_Thornton-Wheelock.xlsx　Unclassified
+- data/Data_newspapers/ProQuest_query_results/ProQuestDocuments-2024-08-12 - query1 - part 1 1000.xls　Unclassified
+- data/Data_newspapers/ProQuest_query_results/ProQuestDocuments-2024-08-12 - query1 - part 2 890.xls　Unclassified
+- data/Data_newspapers/ProQuest_query_results/ProQuestDocuments-2025-06-02 - query2.xls　Unclassified
+- data/Data_newspapers/ProQuest_query_results/ProQuest_query1.txt　Unclassified
+- data/Data_newspapers/ProQuest_query_results/ProQuest_query2.txt　Unclassified
+- data/Data_newspapers/ProQuest_query_results_normalization/ProQuest_query_for_all_articles.txt　Unclassified
+- data/Table_D1/MP_shocks_prepared/RR_shocks_original.dta　Unclassified
+- data/Data_macro/RZDAT.xlsx　Unclassified
+- data/Data_narrative/RomerandRomerDataAppendix.xls　Unclassified
+- data/Data_surveys/data_LP_Livingston.xlsx　Unclassified
+- data/Data_newspapers/ProQuest_query_results_normalization/normalize_counts.dta　Unclassified
+- data/Figure_E1/polling_data_for_plot.xlsx　Unclassified
+
+Formula caches and original retained sheet bytes are preserved in workbooks. Read XLSX dates, label rows, formulas, missing codes, and column names from the original tables. Check DTA variable labels and special missing values; large census files may be read in chunks.
+
+Supplied processed fields support only the research components not currently superseded. Explain the source when copying existing ratios, instruments, or groups; data-construction credit requires actual recalculation or verification.

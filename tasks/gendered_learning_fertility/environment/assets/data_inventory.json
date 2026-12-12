@@ -1,0 +1,138 @@
+{
+  "version": "gendered-learning-fertility-raw-v1",
+  "track": "raw-couple-surveys-with-measurement-dictionary",
+  "files": [
+    {
+      "path": "data/admin_form.dta",
+      "bytes": 32899,
+      "sha256": "05e448e56a24c0c32002bd59d147eb32f7f240f4c79e59a3ec11c376b4754fba",
+      "rows": 564,
+      "columns": 10,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/baseline_household.dta",
+      "bytes": 3955905,
+      "sha256": "107effa7229ebd101ae5ca2c9fde28862c7ac637b37f8a672be323ed7acb5204",
+      "rows": 1430,
+      "columns": 232,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/blocksize.dta",
+      "bytes": 27724,
+      "sha256": "1271be0ff28fff847379062e6d91c0e3030e8972f340251b279933cc5e176d17",
+      "rows": 2062,
+      "columns": 2,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/endline_husband.dta",
+      "bytes": 1125073,
+      "sha256": "a941dc171627417d833cfe27c28cc5db619e2a1c140eee810b93f3a370bd6ce1",
+      "rows": 516,
+      "columns": 263,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/endline_wife.dta",
+      "bytes": 1210134,
+      "sha256": "cdccef01530ecd713a228a77e60d2009461249ea8d462a4001ac2897712949f7",
+      "rows": 534,
+      "columns": 269,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/husband_children_roster.dta",
+      "bytes": 834064,
+      "sha256": "c5b64910c1453cd8e3f5a79f140d0887a30571069ac93dbeb60880c25c6b3a15",
+      "rows": 2194,
+      "columns": 19,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/intervention.dta",
+      "bytes": 172311,
+      "sha256": "06c9b76375905a29af3f6e59ed2f74ef8706f61c3f39df08641e5db8f01e6cad",
+      "rows": 1112,
+      "columns": 33,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/invitation.dta",
+      "bytes": 11305,
+      "sha256": "19cd47aa11d5a55542c88a1bdc4d1d4c8ef6564e1b6e56ba25953a5f68dce9ee",
+      "rows": 1170,
+      "columns": 4,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/meeting.dta",
+      "bytes": 6339,
+      "sha256": "25c7f654043e55101bf42bc494a35b6271c7e6f0aa521d399cef19c24f0d3884",
+      "rows": 563,
+      "columns": 2,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/rerecruited.dta",
+      "bytes": 37144,
+      "sha256": "aabd0f4bf9ec2e95854df9aa69c717a4b012e68e18878c5e6af34552796f417c",
+      "rows": 422,
+      "columns": 15,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/supplementary.dta",
+      "bytes": 50678,
+      "sha256": "934b2b8b9d172774b53f234c176f5a110332dbd375348ed4edc3467ce069f80d",
+      "rows": 2068,
+      "columns": 4,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/wife_children_roster.dta",
+      "bytes": 1413713,
+      "sha256": "d977983482a7e6a03475d23d3bf96b6a1d0062c0f385352dc424ffb7b892d5db",
+      "rows": 2002,
+      "columns": 24,
+      "kind": "raw_survey_or_admin"
+    },
+    {
+      "path": "data/classify_complications.csv",
+      "bytes": 37897,
+      "sha256": "973990db60543b4ffb5f6b3715f4ec3909b0e1a3821c3ee260d3b49cdb4e6e95",
+      "rows": 1430,
+      "columns": 16,
+      "kind": "upstream_coded_measurement"
+    },
+    {
+      "path": "data/DHS_2013_data.csv",
+      "bytes": 135,
+      "sha256": "b1892d9031eac1bd960446a5f5c7d2f18dc18641f8759b7c03b12d2d77e49280",
+      "rows": 7,
+      "columns": 4,
+      "kind": "published_aggregate"
+    },
+    {
+      "path": "data/zambia_dhs_2013_2014_ideal_children_data.csv",
+      "bytes": 113,
+      "sha256": "90dc0eac545697147e9e68f1ce51fd7a76da97e4cd930dffa89e07292cf2a2fb",
+      "rows": 7,
+      "columns": 3,
+      "kind": "published_aggregate"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "EXPERIMENT_PROTOCOL.txt",
+      "sha256": "b380b514bcd960efd29ceba72d09d17c83b7b9833a70514eff7b1f812a2f93e9",
+      "bytes": 4808
+    },
+    {
+      "path": "measurement_metadata.json",
+      "sha256": "c5c846d187169ec3f2e3a1f0453e12e52b27a091d79f60881c5eae62dc645314",
+      "bytes": 211044
+    }
+  ]
+}

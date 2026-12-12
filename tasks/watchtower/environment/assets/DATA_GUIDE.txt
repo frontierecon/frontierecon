@@ -1,0 +1,16 @@
+Data guide: historical county-level measurement data, version v1
+
+data/serfdom_1678_1719.dta: 179 rows, 259 columns. Primarily early county population, status, estates, occupations, and geography; coverage differs across rows.
+data/serfdom_1795_1858.dta: 505 rows, 91 columns. Later population, private peasant shares, and geographic measures; counties differ from the earlier file.
+data/geography/RusFlowAcc.tif: hydrological raster.
+data/geography/{Moscow,Perekop,Kalmyk}.*: Point layers for three locations. Read shp, shx, dbf, prj, and other components together; these are not county polygons.
+
+The file bytes retain source-package contents. Only filenames were restored to allow matching geographic components to be read together.
+DTA files contain digitized and prepared measurements, including raw counts and constructed shares, densities, sample flags, geographic indicators, and interactions; they are not original household registers. Check values, labels, units, denominators, and dates independently; variable labels may be incomplete and do not replace consistency checks.
+Early occupation and population data need not be from the same year: records span 1651 and 1678–1700. Columns in the same table cannot automatically be interpreted as same-year individuals.
+Check years of later shares and population denominators against actual file labels, especially 1858-related measures. Row counts do not equal valid regression sample sizes. Do not assume identical IDs across the two files imply unchanged county boundaries.
+
+Complete historical county boundaries, actual defense-line geometry, ecological classification maps, full texts of petitions and codes, an itemized petition catalog, and complete decrees and local governance records are unavailable. The hydrological raster and location layers cannot replace them. Existing county geographic indicators may be used, but do not claim independent reconstruction from missing maps.
+When research steps cannot be completed, provide a specific material audit, feasible limited checks, and conditional analysis, marked limited. Do not add results from the hidden article, internet, or memory.
+Author code, derived cost raster, original paper, appendix, tables and figures, and source-package index were not supplied.
+See /app/data_inventory.json for the complete file list, byte counts, and SHA-256. Treat inputs as read-only and put processing copies in /app/work.

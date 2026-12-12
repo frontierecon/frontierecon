@@ -1,0 +1,530 @@
+{
+  "files": [
+    {
+      "path": "data/CDC_tap_water_2021.xlsx",
+      "bytes": 34117,
+      "sha256": "44ac6f92154f313dc0841a03fefc2dea7d6159c5e8b6097a45b0ab02c6dc8a28",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/CDC_tap_water_2021__s_ce76b1d1638e.xlsx",
+      "source_sha256": "44ac6f92154f313dc0841a03fefc2dea7d6159c5e8b6097a45b0ab02c6dc8a28",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Copy of Water Taste Test (Responses).xlsx",
+      "bytes": 9292,
+      "sha256": "4a2133b733165f69c6908361faec1101d2e2f64989443a13d960b0750f1360f4",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/Copy of Water Taste Test (Responses)__s_0f9fe2cefb08.xlsx",
+      "source_sha256": "4a2133b733165f69c6908361faec1101d2e2f64989443a13d960b0750f1360f4",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/EPIC HFS Endline_Main Data_29082023.xlsx",
+      "bytes": 7062501,
+      "sha256": "41c2d46319f740d88718fcc28efcdcf93a86109b0635dc593c4fcaa68682c9f7",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/EPIC HFS Endline_Main Data_29082023__s_8e47146daba7.xlsx",
+      "source_sha256": "41c2d46319f740d88718fcc28efcdcf93a86109b0635dc593c4fcaa68682c9f7",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/ER spot checks - Spot check data.csv",
+      "bytes": 6480,
+      "sha256": "fa3bb8113401617f81c9d056b8eb6aff17f25723dcc376b42a39a432aaa89044",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/ER spot checks - Spot check data__s_dfda01583614.csv",
+      "source_sha256": "fa3bb8113401617f81c9d056b8eb6aff17f25723dcc376b42a39a432aaa89044",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Principal source of drinking water by state (2021).csv",
+      "bytes": 1635,
+      "sha256": "c33cdbdd81b747a8c37afd9d6bb33ee9cde26504e84601ff4ca4f88ca5b6fca7",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/Principal source of drinking water by state (2021)__s_384e06b007b8.csv",
+      "source_sha256": "c33cdbdd81b747a8c37afd9d6bb33ee9cde26504e84601ff4ca4f88ca5b6fca7",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/SH_cost_info.xlsx",
+      "bytes": 10180,
+      "sha256": "88034156289939e24d844574576e872d3da7c7b04da9ca6d5cd9be1c8ee7162c",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/SH_cost_info__s_e856e5ffdbfa.xlsx",
+      "source_sha256": "88034156289939e24d844574576e872d3da7c7b04da9ca6d5cd9be1c8ee7162c",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Water Sample Results_SH.xlsx",
+      "bytes": 10965,
+      "sha256": "5279426a9ab5076d97fd6d3a53a2210b36d0510a7d852db4249eb71505496944",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/Water Sample Results_SH__s_dacd980e6366.xlsx",
+      "source_sha256": "5279426a9ab5076d97fd6d3a53a2210b36d0510a7d852db4249eb71505496944",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/Water Sample Results.xlsx",
+      "bytes": 21594,
+      "sha256": "bf2d5fb7ea2579047b91d697d8c8c5fbd8c5b223a1b78da9acd106b84ae8b103",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/Water Sample Results__s_a3ba064f45ff.xlsx",
+      "source_sha256": "bf2d5fb7ea2579047b91d697d8c8c5fbd8c5b223a1b78da9acd106b84ae8b103",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/asset_codes.xlsx",
+      "bytes": 9049,
+      "sha256": "a56b5b141ea234fb781c65007e184f26f5862f56ac12379e03f54dabad846c06",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/asset_codes__s_6626bef52742.xlsx",
+      "source_sha256": "a56b5b141ea234fb781c65007e184f26f5862f56ac12379e03f54dabad846c06",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/district.dbf",
+      "bytes": 154611,
+      "sha256": "63a0b46fec6646ef2278cd63f5750804f48df149e544f1f81d0f53058ab74152",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/district__s_4410f8e9152e.dbf",
+      "source_sha256": "63a0b46fec6646ef2278cd63f5750804f48df149e544f1f81d0f53058ab74152",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/district.cpg",
+      "bytes": 10,
+      "sha256": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/district__s_a3980758ba98.cpg",
+      "source_sha256": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/district.shx",
+      "bytes": 5228,
+      "sha256": "5ec682c9e3f07d102c3ff08afe9469c299a304e3add45bf7f6df18aca42f9da4",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/district__s_a53abede9726.shx",
+      "source_sha256": "5ec682c9e3f07d102c3ff08afe9469c299a304e3add45bf7f6df18aca42f9da4",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/district.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/district__s_cf948b62fe63.prj",
+      "source_sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/district.shp",
+      "bytes": 30988608,
+      "sha256": "ce0a9e8720058053278bd57e045cc85e31e8d4170114a48b81ec5ae01098bb21",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/district__s_f31de51c15ae.shp",
+      "source_sha256": "ce0a9e8720058053278bd57e045cc85e31e8d4170114a48b81ec5ae01098bb21",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/districts_id_list.csv",
+      "bytes": 770,
+      "sha256": "2d8c0d2a1b237d517a759cd912d7e77df8742a7a61ea12e35f3d7ae5dee31c26",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/districts_id_list__s_c3db5e869c6d.csv",
+      "source_sha256": "2d8c0d2a1b237d517a759cd912d7e77df8742a7a61ea12e35f3d7ae5dee31c26",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/fuel_codes.xlsx",
+      "bytes": 9674,
+      "sha256": "c1cc2f66be4124c922a4bc4aadcc2ef16ebe062d3af84e10927f3ee04a1aeb14",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/fuel_codes__s_3e5bea25e1fb.xlsx",
+      "source_sha256": "c1cc2f66be4124c922a4bc4aadcc2ef16ebe062d3af84e10927f3ee04a1aeb14",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/goods_codes.xlsx",
+      "bytes": 8860,
+      "sha256": "b569cbf700947d12e3d0b4813ef29f4c1368da0ec70066d4517987520e840f85",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/goods_codes__s_56b8caa424a6.xlsx",
+      "source_sha256": "b569cbf700947d12e3d0b4813ef29f4c1368da0ec70066d4517987520e840f85",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_baseline_r1.xlsx",
+      "bytes": 2068353,
+      "sha256": "2759eb3fda6a7747ef616ca884b1bcece1bb2501c47c2d93eb26edd9974f83bf",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_baseline_r1__s_f2abcea307b6.xlsx",
+      "source_sha256": "2759eb3fda6a7747ef616ca884b1bcece1bb2501c47c2d93eb26edd9974f83bf",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r10.xlsx",
+      "bytes": 441809,
+      "sha256": "cad9fd049729194685f8e2139dabc8c86521f7da846d0d3ee559361b7a65ef19",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r10__s_8eedbadd38d2.xlsx",
+      "source_sha256": "cad9fd049729194685f8e2139dabc8c86521f7da846d0d3ee559361b7a65ef19",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r11.xlsx",
+      "bytes": 434678,
+      "sha256": "9cfa58d40cc9619e977a3336c17f8b3472bfc8c85ecaf481ea259af011b32acd",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r11__s_e192a5493433.xlsx",
+      "source_sha256": "9cfa58d40cc9619e977a3336c17f8b3472bfc8c85ecaf481ea259af011b32acd",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r12.xlsx",
+      "bytes": 456818,
+      "sha256": "7b06d2394d97122f8112b9fc82a2e56a0e376fbed110bc6d9eef1b2693ec798a",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r12__s_93dc3fb56663.xlsx",
+      "source_sha256": "7b06d2394d97122f8112b9fc82a2e56a0e376fbed110bc6d9eef1b2693ec798a",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r2.xlsx",
+      "bytes": 634495,
+      "sha256": "9578efa7f59fd560e0460b08f3edb9783f136641eb673ff657acc26d599eb42b",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r2__s_f0aef4250ac7.xlsx",
+      "source_sha256": "9578efa7f59fd560e0460b08f3edb9783f136641eb673ff657acc26d599eb42b",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r3.xlsx",
+      "bytes": 544399,
+      "sha256": "10ef350bb63f7ea1cb62f1955f1bb20da2b22398fef08a4f3b136e85ae989011",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r3__s_9df2ad60cdae.xlsx",
+      "source_sha256": "10ef350bb63f7ea1cb62f1955f1bb20da2b22398fef08a4f3b136e85ae989011",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r4.xlsx",
+      "bytes": 448071,
+      "sha256": "335d0f474f234beb76c7c14795579be51641520c185ae5ba61e765f704b974fb",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r4__s_f7f932f2d25f.xlsx",
+      "source_sha256": "335d0f474f234beb76c7c14795579be51641520c185ae5ba61e765f704b974fb",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r5.xlsx",
+      "bytes": 219841,
+      "sha256": "0b85536fce5fa8119642c541001442ef891bf1db06f03fc4b192a0a46e5301f7",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r5__s_7753b248eec3.xlsx",
+      "source_sha256": "0b85536fce5fa8119642c541001442ef891bf1db06f03fc4b192a0a46e5301f7",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r6.xlsx",
+      "bytes": 280342,
+      "sha256": "132ff1aa9a9bdc5cc9fe6e0131ad0f4a6af44d69068a9879ea97f0cb590133c6",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r6__s_6499d725f01c.xlsx",
+      "source_sha256": "132ff1aa9a9bdc5cc9fe6e0131ad0f4a6af44d69068a9879ea97f0cb590133c6",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r7.xlsx",
+      "bytes": 240933,
+      "sha256": "9c80214f0460663e6ab620c902c4c8f2d5437e3bd20a7282acdcb0a64e997287",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r7__s_b31b534dc059.xlsx",
+      "source_sha256": "9c80214f0460663e6ab620c902c4c8f2d5437e3bd20a7282acdcb0a64e997287",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r8.xlsx",
+      "bytes": 234352,
+      "sha256": "699991b9ec59640eb17e10ff94550db08351f881b5b067afba25db2cdc73eff9",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r8__s_c4c12cc2c132.xlsx",
+      "source_sha256": "699991b9ec59640eb17e10ff94550db08351f881b5b067afba25db2cdc73eff9",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_midline_r9.xlsx",
+      "bytes": 322825,
+      "sha256": "f8ea677f4714e5cbafba129f65f8208588d963f81d78628923e28cb772a1bd44",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_midline_r9__s_9aa979af8a7e.xlsx",
+      "source_sha256": "f8ea677f4714e5cbafba129f65f8208588d963f81d78628923e28cb772a1bd44",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_replacement_r2.xlsx",
+      "bytes": 74778,
+      "sha256": "af89dbb4fc0a8732d54d9e76853736399400a2c18e47a98fa40b4262e883e9f6",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_replacement_r2__s_e73ae87050f1.xlsx",
+      "source_sha256": "af89dbb4fc0a8732d54d9e76853736399400a2c18e47a98fa40b4262e883e9f6",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_replacement_r3.xlsx",
+      "bytes": 44933,
+      "sha256": "facc3151570b4ae0773131ca949f3a7a401c276ea8842286badce2bddba4be49",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_replacement_r3__s_dae695bbb4c3.xlsx",
+      "source_sha256": "facc3151570b4ae0773131ca949f3a7a401c276ea8842286badce2bddba4be49",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/hfs_village_codes.xlsx",
+      "bytes": 11464,
+      "sha256": "8c47b5d99b0ffd2488d8f141a938663f26582f1449cf263a67ac9508bf1ac295",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/hfs_village_codes__s_f0d0bdb99fe7.xlsx",
+      "source_sha256": "8c47b5d99b0ffd2488d8f141a938663f26582f1449cf263a67ac9508bf1ac295",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/listing_randomnames.csv",
+      "bytes": 29126275,
+      "sha256": "9633743b4ac6b0edb2cb335e06e0acebfcfbc8a496c64032acc45aeefc92b12f",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/listing_randomnames__s_1ae4e6f87d3a.csv",
+      "source_sha256": "9633743b4ac6b0edb2cb335e06e0acebfcfbc8a496c64032acc45aeefc92b12f",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/nk_recorded_payouts.csv",
+      "bytes": 49314,
+      "sha256": "144bfcdc3db5f0e62b6cef025d10303b8d2c8426705f3c459f6b5efc09524383",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/nk_recorded_payouts__s_51e2910f4947.csv",
+      "source_sha256": "144bfcdc3db5f0e62b6cef025d10303b8d2c8426705f3c459f6b5efc09524383",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/np_recorded_payouts.csv",
+      "bytes": 32718,
+      "sha256": "4e957afbff1239d0fcba90987073c3011c9882f6bd65de743c2c952fb5dd0e39",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/np_recorded_payouts__s_050d42a9c3c6.csv",
+      "source_sha256": "4e957afbff1239d0fcba90987073c3011c9882f6bd65de743c2c952fb5dd0e39",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/sales_randomnames.csv",
+      "bytes": 197579085,
+      "sha256": "f36dba0373e3cd91e3e2a9da94ea5e2732a91806243c9b7ab29b74728fe36d95",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/sales_randomnames__s_613d93e1dac0.csv",
+      "source_sha256": "f36dba0373e3cd91e3e2a9da94ea5e2732a91806243c9b7ab29b74728fe36d95",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/sales_tracker.xlsx",
+      "bytes": 28774,
+      "sha256": "1a50887d400b9cc4229dab7be7053745672345c2c194808117c4841a76e157a7",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/sales_tracker__s_0b3d3673a94d.xlsx",
+      "source_sha256": "1a50887d400b9cc4229dab7be7053745672345c2c194808117c4841a76e157a7",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/sales_village_reference.csv",
+      "bytes": 5848,
+      "sha256": "5428c613bee3f12f38c6d2ba158f367a86d9825819fab5ac670ed65789517b35",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/sales_village_reference__s_f0bcd82d2728.csv",
+      "source_sha256": "5428c613bee3f12f38c6d2ba158f367a86d9825819fab5ac670ed65789517b35",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/salestracker_nowaterflag.xlsx",
+      "bytes": 100198,
+      "sha256": "4042adebf3a1ed9d497eb0e664e2f1ad09496db432f7a81413fff2aaffa59944",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/salestracker_nowaterflag__s_239b3a00225e.xlsx",
+      "source_sha256": "4042adebf3a1ed9d497eb0e664e2f1ad09496db432f7a81413fff2aaffa59944",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/scratchcard_ranges.csv",
+      "bytes": 6606,
+      "sha256": "39a62a0d5f10540ac866ff2631d8d348acc840dc2b6d3de380cbfe5e8ef4b8c5",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/scratchcard_ranges__s_057f6be8164d.csv",
+      "source_sha256": "39a62a0d5f10540ac866ff2631d8d348acc840dc2b6d3de380cbfe5e8ef4b8c5",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/sm_recorded_payouts.csv",
+      "bytes": 4265,
+      "sha256": "2b383e300199b9c528998102e505460e2650685e3b47ecc7122d1a907775d626",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/sm_recorded_payouts__s_6d856d94a202.csv",
+      "source_sha256": "2b383e300199b9c528998102e505460e2650685e3b47ecc7122d1a907775d626",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/state.shx",
+      "bytes": 380,
+      "sha256": "a16efcd56a64413a470863088905882e2e1dcc7ce21d733af8ae0d0b2d5c42b7",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/state__s_326bee7611e8.shx",
+      "source_sha256": "a16efcd56a64413a470863088905882e2e1dcc7ce21d733af8ae0d0b2d5c42b7",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/state.dbf",
+      "bytes": 5733,
+      "sha256": "f7f80c4b6729b9c150c4d2623eb1229353527679a75d5d7f0b34bf092f2c991c",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/state__s_91463ca00662.dbf",
+      "source_sha256": "f7f80c4b6729b9c150c4d2623eb1229353527679a75d5d7f0b34bf092f2c991c",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/state.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/state__s_a58f6cdfc069.prj",
+      "source_sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/state.shp",
+      "bytes": 8464972,
+      "sha256": "b48c0ea75d0accb3c0e6507958be5bb046afe218ea9b5bad4868fdb62f1907a3",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/state__s_cda627918575.shp",
+      "source_sha256": "b48c0ea75d0accb3c0e6507958be5bb046afe218ea9b5bad4868fdb62f1907a3",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/state.cpg",
+      "bytes": 10,
+      "sha256": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/state__s_ce497439e95a.cpg",
+      "source_sha256": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/village_codes.csv",
+      "bytes": 5577,
+      "sha256": "b9724c5d8ad77c54771087e9c13710baea7514439bbeaea88fdf62084f7a0fa9",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/village_codes__s_db8f41151f83.csv",
+      "source_sha256": "b9724c5d8ad77c54771087e9c13710baea7514439bbeaea88fdf62084f7a0fa9",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/village_treatments.csv",
+      "bytes": 8212,
+      "sha256": "cbe2dcaa55e7782b0fcc29a580fe57e05bb03b49da32a30c9cfa021215eefb21",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/village_treatments__s_7abbbf8604a8.csv",
+      "source_sha256": "cbe2dcaa55e7782b0fcc29a580fe57e05bb03b49da32a30c9cfa021215eefb21",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/villages_id_list.csv",
+      "bytes": 5112,
+      "sha256": "c54ddb0c7718e19ad624a0280e5c25fcb87e83a224505d563314f3cd6e82edea",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/villages_id_list__s_7dccb004f640.csv",
+      "source_sha256": "c54ddb0c7718e19ad624a0280e5c25fcb87e83a224505d563314f3cd6e82edea",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/water_source_codes.xlsx",
+      "bytes": 9922,
+      "sha256": "ceba10ae2980fadd46bdd2748a8291c0637187d3e36096f13ec2fca1fea4e48b",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/water_source_codes__s_5e03b72bc96b.xlsx",
+      "source_sha256": "ceba10ae2980fadd46bdd2748a8291c0637187d3e36096f13ec2fca1fea4e48b",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    },
+    {
+      "path": "data/waveone_scards.csv",
+      "bytes": 24027,
+      "sha256": "d8a1253f3bf4afade3c5df46bc8a135a8c2b820ac9012a329159ce74a9bec66b",
+      "source_path": "paper_011_Value_Of_Clean_Water/02_Data/Raw/waveone_scards__s_89781d3cdc43.csv",
+      "source_sha256": "d8a1253f3bf4afade3c5df46bc8a135a8c2b820ac9012a329159ce74a9bec66b",
+      "byte_preserved": true,
+      "transformation": null,
+      "archive": "observations.zip"
+    }
+  ],
+  "total_uncompressed_bytes": 280248983,
+  "preparation": "Restored source names and frozen member hashes. Experimental exports remove backend answers and payoffs, retain all source rows and record every transformation.",
+  "readiness": "input_bytes_verified_domain_and_runtime_review_pending",
+  "distribution": "local_verified_inputs",
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "ce9724ecedba39206e93240089daf7149c80cf5e1408f8a640ad5905cb26cba4",
+      "bytes": 447006
+    },
+    {
+      "path": "external_calibration.json",
+      "sha256": "37f3b1d4485735afa00c54f67d9823b2e4478cb40095e49718722bc4addaf937",
+      "bytes": 2048
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "task_id": "future_in_mind",
+  "files": [
+    {
+      "path": "data/householddatawide_replication.dta",
+      "bytes": 3206002,
+      "sha256": "e8ee1e048af455cf4adfaa9d4a33999b5958b42a2200792054a59910ebaf9965",
+      "rows": 1332,
+      "columns": 453,
+      "description": "Published household wide table with main survey waves, original invitations, and attendance",
+      "layer": "author_measurement_wide"
+    },
+    {
+      "path": "data/indivdatawide_replication.dta",
+      "bytes": 6103582,
+      "sha256": "6d3bd626e7d3b927d7ea05e2b7569845e84b2d3e9977ed642e1e9b948d3ee50d",
+      "rows": 2634,
+      "columns": 453,
+      "description": "Published individual wide table retaining household and village keys and individual measures",
+      "layer": "author_measurement_wide"
+    }
+  ],
+  "local_supplements": [
+    {
+      "path": "data_dictionary.json",
+      "sha256": "2b69cbc7e36e79f85fe3ab3290e6a5ec98d83d32b0cbcf5517590a733b7ec1dd",
+      "bytes": 121132
+    }
+  ]
+}

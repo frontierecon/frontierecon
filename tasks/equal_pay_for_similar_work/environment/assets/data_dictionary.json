@@ -1,0 +1,97 @@
+{
+  "files": {
+    "1_afiliados.csv": {
+      "columns": [
+        {
+          "name": "person_id"
+        },
+        {
+          "name": "sex"
+        },
+        {
+          "name": "birth_yyyymm"
+        },
+        {
+          "name": "education_level"
+        },
+        {
+          "name": "years_completed"
+        },
+        {
+          "name": "marital_status"
+        },
+        {
+          "name": "residence_county"
+        },
+        {
+          "name": "pension_institution"
+        }
+      ]
+    },
+    "2_cuentas.csv": {
+      "columns": [
+        {
+          "name": "person_id"
+        },
+        {
+          "name": "affiliation_type"
+        },
+        {
+          "name": "affiliation_location"
+        },
+        {
+          "name": "affiliation_yyyymmdd"
+        },
+        {
+          "name": "account_status"
+        },
+        {
+          "name": "affiliation_mode"
+        },
+        {
+          "name": "balance_june2020"
+        },
+        {
+          "name": "zero_balance"
+        }
+      ]
+    },
+    "3_rentas_imponibles.csv": {
+      "columns": [
+        {
+          "name": "person_id"
+        },
+        {
+          "name": "earnings_yyyymm"
+        },
+        {
+          "name": "contract_type"
+        },
+        {
+          "name": "incapacity_subsidy"
+        },
+        {
+          "name": "industry_code"
+        },
+        {
+          "name": "employer_county"
+        },
+        {
+          "name": "taxable_monthly_income"
+        },
+        {
+          "name": "zero_income"
+        },
+        {
+          "name": "topcoded_income"
+        },
+        {
+          "name": "minimum_income"
+        },
+        {
+          "name": "firm_id"
+        }
+      ]
+    }
+  }
+}
